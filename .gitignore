@@ -13,6 +13,11 @@
 # production
 /build
 
+# opennext / wrangler
+/.open-next/
+/.wrangler/
+/.dev.vars
+
 # misc
 .DS_Store
 *.pem
