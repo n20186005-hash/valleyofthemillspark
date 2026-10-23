@@ -14,6 +14,7 @@ import Reviews from '@/components/Reviews';
 import FAQSection from '@/components/FAQSection';
 import MapEmbed from '@/components/MapEmbed';
 import Footer from '@/components/Footer';
+import TopicLinks from '@/components/TopicLinks';
 
 export default async function HomePage({
   params,
@@ -29,6 +30,7 @@ export default async function HomePage({
       <main>
         <Hero />
         <Intro />
+        <TopicLinks locale={locale as 'ro' | 'en' | 'zh'} />
         <BasicInfo />
         <HoursSection />
         <TicketsSection />

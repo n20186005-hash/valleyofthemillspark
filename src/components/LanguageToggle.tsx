@@ -29,8 +29,21 @@ export default function LanguageToggle() {
 
   function switchLocale(next: string) {
     setOpen(false);
-    
+
     if (next === locale) return;
+
+    // next-intl's usePathname() returns the path WITHOUT the locale prefix.
+    // Topic guides are published only in Romanian and English, so switching to
+    // Chinese on a topic page would 404 — send the visitor to the Chinese home
+    // page instead.
+    const isTopicRoute = /^\/(visit|discover|food|drink|activities|itineraries|nearby)\//.test(
+      pathname,
+    );
+
+    if (next === 'zh' && isTopicRoute) {
+      router.replace('/', { locale: 'zh' });
+      return;
+    }
 
     // Use next-intl router to navigate with locale handling
     router.replace(pathname, { locale: next as 'zh' | 'en' | 'ro' });

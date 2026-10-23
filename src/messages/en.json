@@ -1,7 +1,11 @@
 {
   "meta": {
     "title": "Valley of the Mills Park (Chișinău) - Visitor Guide & Location",
-    "description": "Discover Valley of the Mills Park, the iconic landmark in Chișinău, Moldova. View location map, opening details, nearby Ștefan cel Mare Central Park and Chișinău Botanical Garden, and travel tips."
+    "description": "Discover Valley of the Mills Park, the iconic landmark in Chișinău, Moldova. View location map, opening details, nearby Ștefan cel Mare Central Park and the Chișinău Dendrarium, and travel tips."
+  },
+  "topicLinks": {
+    "heading": "Explore Valea Morilor — the park, food, drinks & itineraries",
+    "subheading": "Practical, independent guides around Valea Morilor Park in Chișinău: how to get here, what to see, where to eat and drink, plus ready-made walking routes."
   },
   "header": {
     "home": "Home",
@@ -14,7 +18,7 @@
     "title": "Valley of the Mills Park (Chișinău)",
     "subtitle": "Park · Chișinău Municipality · Moldova",
     "rating": "4.8",
-    "reviewCount": "16,601 reviews",
+    "reviewCount": "16,765 reviews",
     "type": "Public Park",
     "openMaps": "View on Google Maps",
     "mapsLink": "https://maps.app.goo.gl/nLipr7g9VhagY7TQA"
@@ -22,21 +26,21 @@
   "intro": {
     "title": "About Valley of the Mills Park",
     "breadcrumbs": "Valley of the Mills Park › Chișinău › Chișinău Municipality › Moldova",
-    "description": "Welcome to <strong>Valley of the Mills Park</strong> (Parcul „Valea Morilor”), widely recognized as the central <strong>Mills' Valley Park</strong>. Located in the heart of <strong>Chișinău</strong>, <strong>Chișinău Municipality</strong>, <strong>Moldova</strong>, this destination serves as a primary hub for travelers visiting the region. Valley of the Mills Park is one of the most beautiful and visited parks in Chișinău, located on the banks of the Bâc River. The park offers a peaceful and scenic environment, making it an ideal place for walks, relaxation, and outdoor activities. With its scenic lake, shady alleys, and extensive green spaces, it is a favorite destination for both locals and tourists.",
-    "nearbyCluster": "When visiting <strong>Valley of the Mills Park</strong>, visitors can easily explore surrounding historical landmarks and points of interest, including <strong>Ștefan cel Mare Central Park</strong> and <strong>Chișinău Botanical Garden</strong>.",
+    "description": "Welcome to <strong>Valley of the Mills Park</strong> (Parcul „Valea Morilor”), widely recognized as the central <strong>Mills' Valley Park</strong>. Located in the heart of <strong>Chișinău</strong>, <strong>Chișinău Municipality</strong>, <strong>Moldova</strong>, this destination serves as a primary hub for travelers visiting the region. Valley of the Mills Park is one of the most beautiful and visited parks in Chișinău, built around a large scenic lake. The park offers a peaceful and scenic environment, making it an ideal place for walks, relaxation, and outdoor activities. With its scenic lake, shady alleys, and extensive green spaces, it is a favorite destination for both locals and tourists.",
+    "nearbyCluster": "When visiting <strong>Valley of the Mills Park</strong>, visitors can easily explore surrounding historical landmarks and points of interest, including <strong>Ștefan cel Mare Central Park</strong> and the <strong>Chișinău Dendrarium</strong>.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
         "The park is accessible year-round and admission is free.",
         "Great place for a picnic or a relaxing walk along the shady alleys.",
-        "Provides excellent views of the lake and the central monument."
+        "Provides excellent views of the lake and the Cascade Stairs."
       ]
     },
     "alsoKnownAs": {
       "title": "Highlights",
       "items": [
         "Scenic Lake",
-        "Central Monument",
+        "Cascade Stairs",
         "Shady Alleys",
         "Green Spaces"
       ]
@@ -53,12 +57,12 @@
       {
         "id": "layout",
         "title": "Location & How to Visit Mills' Valley Park in Chișinău",
-        "content": "The park is organized around a scenic lake, which is the central point of attraction. The shady alleys and green spaces offer multiple opportunities for walking and relaxation. In the center stands an emblematic monument, which often hosts cultural and artistic events. Access is easy from multiple points in the city, both on foot and by public transport."
+        "content": "The park is organized around a scenic lake, which is the central point of attraction. The shady alleys and green spaces offer multiple opportunities for walking and relaxation. At the lake shore stands the ornamental Cascade Stairs, and the park often hosts cultural and artistic events. Access is easy from multiple points in the city, both on foot and by public transport."
       },
       {
         "id": "culture",
         "title": "Landmarks & Attractions Around Mills' Valley Park",
-        "content": "As the 'green lung' of Chișinău, the park is not only a place for relaxation but also a hub for public events. During summer, open-air concerts, festivals, and other cultural activities are often organized here, being a favorite meeting place for city residents. Nearby you will find Ștefan cel Mare Central Park, the Chișinău Botanical Garden, and numerous historic buildings in the city center."
+        "content": "As the 'green lung' of Chișinău, the park is not only a place for relaxation but also a hub for public events. During summer, open-air concerts, festivals, and other cultural activities are often organized here, being a favorite meeting place for city residents. Nearby you will find Ștefan cel Mare Central Park, the Chișinău Dendrarium, and numerous historic buildings in the city center."
       },
       {
         "id": "biodiversity",
@@ -78,7 +82,7 @@
     "city": "City / Municipality",
     "cityValue": "Chișinău / Chișinău Municipality",
     "googleRating": "Google Rating",
-    "googleRatingValue": "4.8 (16,601)",
+    "googleRatingValue": "4.8 (16,765)",
     "address": "Address",
     "addressValue": "Strada Grigore Alexandrescu, Chișinău, Moldova",
     "plusCode": "Plus Code",
@@ -124,7 +128,7 @@
     "overview": "Take a leisurely stroll through the park and enjoy the scenery.",
     "steps": [
       "Start at the main entrance of the park",
-      "Admire the scenic lake and the central monument",
+      "Admire the scenic lake and the Cascade Stairs",
       "Walk along the shady alleys",
       "Visit the green spaces and relaxation areas",
       "Enjoy the peaceful atmosphere of the park"
@@ -140,9 +144,9 @@
         "image": "/gallery/valley-of-the-mills-park-2.jpg"
       },
       {
-        "title": "Central Monument",
-        "description": "An emblematic monument that dominates the park center. Photos taken from different angles can be spectacular.",
-        "location": "Park Center",
+        "title": "The Cascade Stairs",
+        "description": "The ornamental Cascade Stairs at the lake shore, lit in the evening — a favourite photo spot from many angles.",
+        "location": "Lake Shore",
         "image": "/gallery/valley-of-the-mills-park-4.jpg"
       },
       {
@@ -191,7 +195,7 @@
       "Lake view",
       "Scenic lake",
       "Shady alleys",
-      "Central monument",
+      "Cascade Stairs",
       "Green spaces",
       "Lawns",
       "Nature",
@@ -215,44 +219,7 @@
     "title": "Visitor Reviews",
     "declaration": "Visitor feedback can be viewed via Google Maps.",
     "moreReviews": "View more reviews on Google Maps",
-    "items": [
-      {
-        "name": "Ion P.",
-        "rating": 5,
-        "date": "2026-04-12",
-        "text": "One of the most beautiful places in Chișinău. I always take a walk here on weekends. The tranquility and beauty of the lake are unmatched."
-      },
-      {
-        "name": "Maria L.",
-        "rating": 5,
-        "date": "2026-03-28",
-        "text": "Excellent place for a family picnic. Children can play safely, and adults can relax admiring the landscape."
-      },
-      {
-        "name": "Vasile M.",
-        "rating": 4,
-        "date": "2026-05-01",
-        "text": "A wonderful place for relaxation. During summer, interesting events are organized here. Highly recommend!"
-      },
-      {
-        "name": "Elena K.",
-        "rating": 5,
-        "date": "2026-02-15",
-        "text": "As a nature lover, I was impressed by the beauty of this park. The shady alleys and scenic lake make this place an oasis of tranquility in the middle of the city."
-      },
-      {
-        "name": "Andrei T.",
-        "rating": 5,
-        "date": "2025-10-22",
-        "text": "Perfect place for evening walks. The park lighting is good, and the atmosphere is pleasant and safe."
-      },
-      {
-        "name": "Oxana R.",
-        "rating": 5,
-        "date": "2025-08-09",
-        "text": "Compared to the hustle and bustle of the center, this park offers a quiet refuge. The ideal place to read a book or meditate."
-      }
-    ]
+    "items": []
   },
   "mapSection": {
     "title": "Map Location · Mills' Valley Park, Chișinău",
@@ -273,12 +240,12 @@
       },
       {
         "q": "What are the main attractions near Valley of the Mills Park?",
-        "a": "When visiting Valley of the Mills Park, visitors can easily explore surrounding landmarks including Ștefan cel Mare Central Park and Chișinău Botanical Garden."
+        "a": "When visiting Valley of the Mills Park, visitors can easily explore surrounding landmarks including Ștefan cel Mare Central Park and the Chișinău Dendrarium."
       }
     ]
   },
   "footer": {
-    "rights": "© 2026 Valley of the Mills Park Independent Tourism Research Association · All Rights Reserved.",
+    "rights": "© 2026 Valea Morilor Independent Visitor Guide Project · All Rights Reserved.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "cookies": "Cookie Settings",

@@ -1,7 +1,11 @@
 {
   "meta": {
     "title": "风车谷公园 (基希讷乌) - 游览指南与位置地图",
-    "description": "探索摩尔多瓦首都基希讷乌的标志性地标风车谷公园（Parcul „Valea Morilor”）。查看位置地图、开放信息、周边斯特凡大帝中央公园与基希讷乌植物园，以及旅行实用建议。"
+    "description": "探索摩尔多瓦首都基希讷乌的标志性地标风车谷公园（Parcul „Valea Morilor”）。查看位置地图、开放信息、周边斯特凡大帝中央公园与基希讷乌树木园，以及旅行实用建议。"
+  },
+  "topicLinks": {
+    "heading": "探索风车谷公园 — 公园、美食、饮品与行程",
+    "subheading": "摩尔多瓦基希讷乌风车谷公园周边的实用独立指南：如何到达、看什么、去哪吃吃喝喝，以及现成的步行路线。"
   },
   "header": {
     "home": "首页",
@@ -14,7 +18,7 @@
     "title": "风车谷公园 (基希讷乌)",
     "subtitle": "公园 · 基希讷乌直辖市 · 摩尔多瓦共和国",
     "rating": "4.8",
-    "reviewCount": "16,601 条评价",
+    "reviewCount": "16,765 条评价",
     "type": "城市公园",
     "openMaps": "在 Google 地图上查看位置",
     "mapsLink": "https://maps.app.goo.gl/nLipr7g9VhagY7TQA"
@@ -22,21 +26,21 @@
   "intro": {
     "title": "关于风车谷公园",
     "breadcrumbs": "风车谷公园 › 基希讷乌 › 基希讷乌直辖市 › 摩尔多瓦共和国",
-    "description": "欢迎来到 <strong>风车谷公园</strong>（Valley of the Mills Park，罗马尼亚语：Parcul „Valea Morilor”），这一景点被公认为是<strong>风车谷</strong>区域的核心地标。公园坐落于<strong>基希讷乌直辖市</strong>首府<strong>基希讷乌</strong>市的心脏地带，隶属于<strong>摩尔多瓦共和国</strong>，是到访该地区游客的首选集散中心。风车谷公园是摩尔多瓦首都基希讷乌最美丽、最受欢迎的公园之一，位于贝克河（Bâc River）畔。公园提供宁静而风景优美的环境，是散步、休闲和户外活动的理想场所。凭借其风景如画的湖泊、荫凉的小径和广阔的绿地，这里既是当地人的最爱，也是游客的热门目的地。",
-    "nearbyCluster": "游览<strong>风车谷公园</strong>时，游客可便捷探索周边的历史地标与观光节点，包括<strong>斯特凡大帝中央公园</strong>（Parcul „Ștefan cel Mare și Sfânt”）与<strong>基希讷乌植物园</strong>（Grădina Botanică din Chișinău）。",
+    "description": "欢迎来到 <strong>风车谷公园</strong>（Valley of the Mills Park，罗马尼亚语：Parcul „Valea Morilor”），这一景点被公认为是<strong>风车谷</strong>区域的核心地标。公园坐落于<strong>基希讷乌直辖市</strong>首府<strong>基希讷乌</strong>市的心脏地带，隶属于<strong>摩尔多瓦共和国</strong>，是到访该地区游客的首选集散中心。风车谷公园是摩尔多瓦首都基希讷乌最美丽、最受欢迎的公园之一，围绕一座大型风景湖泊而建。公园提供宁静而风景优美的环境，是散步、休闲和户外活动的理想场所。凭借其风景如画的湖泊、荫凉的小径和广阔的绿地，这里既是当地人的最爱，也是游客的热门目的地。",
+    "nearbyCluster": "游览<strong>风车谷公园</strong>时，游客可便捷探索周边的历史地标与观光节点，包括<strong>斯特凡大帝中央公园</strong>（Parcul „Ștefan cel Mare și Sfânt”）与<strong>基希讷乌树木园</strong>（Dendrariumul din Chișinău）。",
     "visitGuide": {
       "title": "游览建议",
       "items": [
         "公园全年开放，入场免费。",
         "非常适合野餐或沿着荫凉小径轻松散步。",
-        "提供欣赏湖泊和中央纪念碑的绝佳视角。"
+        "提供欣赏湖泊和阶梯瀑布（Cascade Stairs）的绝佳视角。"
       ]
     },
     "alsoKnownAs": {
       "title": "核心亮点",
       "items": [
         "风景湖泊",
-        "中央纪念碑",
+        "阶梯瀑布",
         "荫凉小径",
         "绿地空间"
       ]
@@ -53,12 +57,12 @@
       {
         "id": "layout",
         "title": "位置与到访方式：基希讷乌风车谷",
-        "content": "公园围绕一个风景优美的湖泊而建，湖泊是吸引力的中心。荫凉的小径和绿地提供了多种散步和休闲的机会。中央矗立着一座标志性纪念碑，经常举办文化和艺术活动。从城市多个地点均可轻松到达，无论步行还是乘坐公共交通都十分方便。"
+        "content": "公园围绕一个风景优美的湖泊而建，湖泊是吸引力的中心。荫凉的小径和绿地提供了多种散步和休闲的机会。湖畔矗立着装饰性的阶梯瀑布（Scara Cascadelor），公园也经常举办文化和艺术活动。从城市多个地点均可轻松到达，无论步行还是乘坐公共交通都十分方便。"
       },
       {
         "id": "culture",
         "title": "风车谷周边地标与景点集群",
-        "content": "作为基希讷乌的「绿肺」，公园不仅是休闲场所，也是公共活动的中心。夏季经常在此举办露天音乐会、节庆活动和其他文化活动，是市民最喜欢的聚会场所。附近分布着斯特凡大帝中央公园、基希讷乌植物园以及市中心众多历史建筑。"
+        "content": "作为基希讷乌的「绿肺」，公园不仅是休闲场所，也是公共活动的中心。夏季经常在此举办露天音乐会、节庆活动和其他文化活动，是市民最喜欢的聚会场所。附近分布着斯特凡大帝中央公园、基希讷乌树木园以及市中心众多历史建筑。"
       },
       {
         "id": "biodiversity",
@@ -78,7 +82,7 @@
     "city": "城市 / 直辖市",
     "cityValue": "基希讷乌 / 基希讷乌直辖市",
     "googleRating": "Google 评分",
-    "googleRatingValue": "4.8 (16,601)",
+    "googleRatingValue": "4.8 (16,765)",
     "address": "地址",
     "addressValue": "Strada Grigore Alexandrescu, Chișinău, 摩尔多瓦共和国",
     "plusCode": "Plus Code",
@@ -124,7 +128,7 @@
     "overview": "在公园中悠闲漫步，欣赏风景。",
     "steps": [
       "从公园主入口开始",
-      "欣赏风景湖和中央纪念碑",
+      "欣赏风景湖和阶梯瀑布",
       "沿着荫凉小径散步",
       "参观绿地和休闲区",
       "享受公园宁静的氛围"
@@ -140,9 +144,9 @@
         "image": "/gallery/valley-of-the-mills-park-2.jpg"
       },
       {
-        "title": "中央纪念碑",
-        "description": "一座标志性的纪念碑，矗立在公园中心。从不同角度拍摄的照片都会非常壮观。",
-        "location": "公园中心",
+        "title": "阶梯瀑布",
+        "description": "湖畔的装饰性阶梯瀑布（Scara Cascadelor），夜晚会被点亮，是公园里最受欢迎的拍照点之一。",
+        "location": "湖畔",
         "image": "/gallery/valley-of-the-mills-park-4.jpg"
       },
       {
@@ -191,7 +195,7 @@
       "湖景",
       "风景湖",
       "荫凉小径",
-      "中央纪念碑",
+      "阶梯瀑布",
       "绿地空间",
       "草坪",
       "自然",
@@ -215,44 +219,7 @@
     "title": "游客评价",
     "declaration": "评价信息可通过 Google 地图查看。",
     "moreReviews": "在 Google 地图上查看更多评价",
-    "items": [
-      {
-        "name": "Ion P.",
-        "rating": 5,
-        "date": "2026-04-12",
-        "text": "基希讷乌最美的地方之一。每个周末我都会来这里散步，湖泊的宁静和美丽无与伦比。"
-      },
-      {
-        "name": "Maria L.",
-        "rating": 5,
-        "date": "2026-03-28",
-        "text": "非常适合家庭野餐。孩子们可以安全玩耍，大人们可以欣赏风景放松身心。"
-      },
-      {
-        "name": "Vasile M.",
-        "rating": 4,
-        "date": "2026-05-01",
-        "text": "放松身心的好地方。夏季这里会组织有趣的活动，强烈推荐！"
-      },
-      {
-        "name": "Elena K.",
-        "rating": 5,
-        "date": "2026-02-15",
-        "text": "作为自然爱好者，我对这个公园的美景印象深刻。荫凉的小径和风景如画的湖泊使这个地方成为城市中的一片宁静绿洲。"
-      },
-      {
-        "name": "Andrei T.",
-        "rating": 5,
-        "date": "2025-10-22",
-        "text": "晚间散步的完美场所。公园的照明很好，氛围宜人且安全。"
-      },
-      {
-        "name": "Oxana R.",
-        "rating": 5,
-        "date": "2025-08-09",
-        "text": "与中心的喧嚣相比，这个公园提供了一个宁静的避风港。读书或冥想的理想场所。"
-      }
-    ]
+    "items": []
   },
   "mapSection": {
     "title": "地图位置 · 风车谷，基希讷乌",
@@ -273,12 +240,12 @@
       },
       {
         "q": "风车谷公园附近有哪些主要景点？",
-        "a": "风车谷公园周边可便捷前往斯特凡大帝中央公园（Parcul „Ștefan cel Mare și Sfânt”）及基希讷乌植物园（Grădina Botanică din Chișinău）等代表性景点。"
+        "a": "风车谷公园周边可便捷前往斯特凡大帝中央公园（Parcul „Ștefan cel Mare și Sfânt”）及基希讷乌树木园（Dendrariumul din Chișinău）等代表性景点。"
       }
     ]
   },
   "footer": {
-    "rights": "© 2026 风车谷公园独立旅游研究协会 · 保留所有权利。",
+    "rights": "© 2026 风车谷公园独立游客指南项目 · 保留所有权利。",
     "privacy": "隐私政策",
     "terms": "服务条款",
     "cookies": "Cookie 设置",
