@@ -87,7 +87,8 @@
         "ro": "Dacă ai bilet, urcă apoi către intrare și verifică rândul înainte de începerea recitalului.",
         "en": "If you have a ticket, go up to the entrance and find your row before the recital starts.",
         "zh": "持票观演时，再上台阶找入口，并在独奏会开场前找到座位。"
-      }
+      },
+      "visit": "https://new.organhall.md/ro/events/"
     },
     {
       "slug": "hertza-house",
@@ -225,7 +226,8 @@
         "ro": "Treci întâi prin zona de produse proaspete și revino la intrare înainte de a fotografia frontul pieței din stradă.",
         "en": "Browse the fresh produce first, then return to the entrance to photograph the market frontage from the street.",
         "zh": "回到入口后，从街上拍市场门面，给进出的人留出通道。"
-      }
+      },
+      "visit": "https://piatacentrala.chisinau.md/"
     },
     {
       "slug": "eugen-doga-street",
@@ -460,7 +462,19 @@
         "ro": "Din curte, fotografiază peretele și streașina împreună înainte de a intra în expoziție.",
         "en": "From the courtyard, frame the wall and eaves together before entering the exhibition.",
         "zh": "在院内把外墙和屋檐拍进同一张照片，再进展厅。"
-      }
+      },
+      "tickets": "https://mc.gov.md/sites/default/files/file-cloud/ord-mc-36-2025.pdf#page=12",
+      "hours": {
+        "ro": "Marți–duminică, 10:00–16:00. Luni închis.",
+        "en": "Tuesday–Sunday, 10:00–16:00. Closed Monday.",
+        "zh": "周二至周日 10:00–16:00，周一闭馆。"
+      },
+      "admission": {
+        "ro": "Adulți 30 MDL, studenți și pensionari 20 MDL, elevi 10 MDL. Copiii sub 7 ani intră gratuit.",
+        "en": "Adults 30 MDL, university students and pensioners 20 MDL, school pupils 10 MDL. Free for children under seven.",
+        "zh": "成人30摩尔多瓦列伊，大学生及退休人士20列伊，中小学生10列伊。7岁以下儿童免费。"
+      },
+      "visit": "https://mymoldova.online/locuri-de-vizitat/casa-muzeu-aleksandr-puskin"
     },
     {
       "slug": "military-history-museum",
@@ -505,6 +519,18 @@
         "ro": "Oprește-te la fotografia sau documentul care explică un exponat înainte de a trece la următoarea sală.",
         "en": "Pause at a photograph or document that explains an object before moving to the next room.",
         "zh": "先找到能解释某件实物的照片或文件，再走向下一展厅。"
+      },
+      "tickets": "https://istoriamilitara.md/program-vizitare-si-tarife/",
+      "visit": "https://istoriamilitara.md/program-vizitare-si-tarife/",
+      "hours": {
+        "ro": "Marți–duminică, 09:00–17:00. Lunea este zi sanitară.",
+        "en": "Tuesday–Sunday, 09:00–17:00. Monday is a maintenance day.",
+        "zh": "周二至周日 09:00–17:00，周一维护闭馆。"
+      },
+      "admission": {
+        "ro": "Intrare liberă pentru toți vizitatorii.",
+        "en": "Free admission for all visitors.",
+        "zh": "所有游客免费入馆。"
       }
     },
     {
@@ -1087,6 +1113,18 @@
         "ro": "Fotografiază planta și eticheta în cadre separate.",
         "en": "Photograph the plant and its label in separate frames.",
         "zh": "分别拍植物和标签，方便回去辨认，也能拍出更清楚的细节。"
+      },
+      "tickets": "https://usm.md/wp-content/uploads/Nomenclator-lucrarilor-efectuate-si-serviciilor-prestate-contra-plata-de-catre-USM-aprobat-din-02.11.2026.pdf#page=33",
+      "visit": "https://usm.md/wp-content/uploads/Nomenclator-lucrarilor-efectuate-si-serviciilor-prestate-contra-plata-de-catre-USM-aprobat-din-02.11.2026.pdf#page=33",
+      "hours": {
+        "ro": "Parcul, zilnic 09:00–20:00; casieria până la 19:00, cu pauză 12:30–13:00. Serele, luni–joi 09:00–15:00.",
+        "en": "Grounds daily 09:00–20:00. Ticket office until 19:00, with a 12:30–13:00 break. Greenhouses Monday–Thursday 09:00–15:00.",
+        "zh": "园区每天 09:00–20:00；售票至19:00，12:30–13:00休息。温室周一至周四 09:00–15:00。"
+      },
+      "admission": {
+        "ro": "Parc: adulți 20 MDL, elevi și studenți 10 MDL. Sere: 20 MDL pentru adulți, elevi și studenți.",
+        "en": "Grounds: adults 20 MDL, pupils and students 10 MDL. Greenhouses: 20 MDL for adults, pupils and students.",
+        "zh": "园区成人20摩尔多瓦列伊，中小学生及大学生10列伊。温室成人、学生均为20列伊。"
       }
     },
     {
@@ -1312,6 +1350,18 @@
         "ro": "Fotografiază volumul teatrului din colț, apoi verifică pe afiș limba și durata spectacolului.",
         "en": "Photograph the theatre’s shape from the corner, then check the performance language and running time on the poster.",
         "zh": "在街角取剧院整体，再看海报上的演出语言和时长。"
+      },
+      "tickets": "https://cehov.md/ro/contacte/",
+      "visit": "https://cehov.md/ro/contacte/",
+      "hours": {
+        "ro": "Spectacole după afiș. Casieria: marți–duminică, 10:00–19:00. Luni închisă.",
+        "en": "Performances follow the programme. Box office Tuesday–Sunday, 10:00–19:00. Closed Monday.",
+        "zh": "演出按节目单开场。票房周二至周日 10:00–19:00，周一休息。"
+      },
+      "admission": {
+        "ro": "Alege spectacolul și locul pentru a vedea prețul pe platforma indicată de teatru.",
+        "en": "Select the performance and seat to see the price on the platform linked by the theatre.",
+        "zh": "在剧院官网链接的售票平台选择场次和座位，即可查看对应票价。"
       }
     },
     {
@@ -1578,7 +1628,29 @@
       "photoSize": [
         1200,
         628
-      ]
+      ],
+      "tickets": "https://muzeu.chisinau.md/viziteaza/",
+      "visit": "https://muzeu.chisinau.md/viziteaza/",
+      "hours": {
+        "ro": "Marți–duminică, 10:00–18:00. Luni închis.",
+        "en": "Tuesday–Sunday, 10:00–18:00. Closed Monday.",
+        "zh": "周二至周日 10:00–18:00，周一闭馆。"
+      },
+      "admission": {
+        "ro": "Adulți 30 MDL, pensionari și studenți 20 MDL, elevi 10 MDL.",
+        "en": "Adults 30 MDL, pensioners and university students 20 MDL, school pupils 10 MDL.",
+        "zh": "成人30摩尔多瓦列伊，退休人士和大学生20列伊，中小学生10列伊。"
+      },
+      "arrival": {
+        "ro": "Troleibuzele 3, 7, 10, 12, 16, 25 și 32 opresc la Alexei Mateevici, conform muzeului.",
+        "en": "The museum lists trolleybuses 3, 7, 10, 12, 16, 25 and 32 at Alexei Mateevici stop.",
+        "zh": "博物馆指引列出3、7、10、12、16、25及32路无轨电车，在 Alexei Mateevici 站下车。"
+      },
+      "detail": {
+        "ro": "În secolul al XIX-lea, turnul făcea parte din primul sistem modern de alimentare cu apă al orașului. Astăzi, clădirea găzduiește Muzeul de Istorie al Orașului Chișinău.",
+        "en": "In the nineteenth century, the tower was part of the city’s first modern water supply. Today it houses the Chișinău City History Museum.",
+        "zh": "19世纪，这座塔是基希讷乌第一套现代供水系统的一部分。今天，塔内是基希讷乌城市历史博物馆，可以从这栋建筑本身理解城市早期的供水工程。"
+      }
     },
     {
       "slug": "ethnography-museum",
@@ -1610,7 +1682,12 @@
       "photoSize": [
         1200,
         718
-      ]
+      ],
+      "detail": {
+        "ro": "Clădirea muzeului a fost terminată în 1905 și inaugurată în 1906. Oprește-te întâi la fațadă, apoi leagă colecțiile de istorie naturală de cele de cultură materială.",
+        "en": "The museum building was completed in 1905 and opened in 1906. Take in the façade first, then connect the natural history collections with the exhibits on material culture.",
+        "zh": "博物馆大楼于1905年完工，1906年开放。先在街上看外墙的装饰，再到展厅把自然环境与当地传统生活器物对照着看。"
+      }
     },
     {
       "slug": "national-history-museum",
@@ -1642,7 +1719,12 @@
       "photoSize": [
         1254,
         836
-      ]
+      ],
+      "detail": {
+        "ro": "Pornește de la obiectele arheologice și continuă către perioadele istorice care te interesează. Păstrează expozițiile temporare pentru final, ca să nu întrerupi parcursul cronologic.",
+        "en": "Start with the archaeological objects and continue to the historical periods you most want to see. Save temporary exhibitions for the end to keep the chronological visit together.",
+        "zh": "从考古器物开始，沿时间顺序走到最感兴趣的历史时期。把临展安排在最后，常设展的时间脉络会更连贯。"
+      }
     },
     {
       "slug": "national-art-museum",
@@ -1670,7 +1752,12 @@
       "photoSize": [
         702,
         503
-      ]
+      ],
+      "detail": {
+        "ro": "Muzeul ocupă clădirea fostului gimnaziu de fete fondat de Natalia Dadiani. Privește întâi intrarea și ferestrele, apoi compară în săli materialele picturilor și sculpturilor.",
+        "en": "The museum occupies the former girls’ school founded by Natalia Dadiani. Look at the doorway and windows before going inside, then compare the materials used in the paintings and sculptures.",
+        "zh": "馆舍前身是娜塔莉亚·达迪亚尼创办的女子学校。进门前先观察入口和窗户的排列，进馆后再比较绘画、雕塑各自用到的材料。"
+      }
     },
     {
       "slug": "moldexpo",
@@ -1694,7 +1781,12 @@
       "photoSize": [
         640,
         480
-      ]
+      ],
+      "detail": {
+        "ro": "Centrul expozițional reunește mai multe pavilioane. Pentru un târg, caută pe plan pavilionul care te interesează și stabilește locul de întâlnire la ieșire înainte de a intra.",
+        "en": "The exhibition centre spans several pavilions. At a fair, find the pavilion you want on the event map and agree on a meeting place near the exit before entering.",
+        "zh": "摩尔多瓦国际展览中心由多个展馆组成。逛展时先在会场图上定位目标展馆，同行的人可以在进场前约定出口附近的会合点。"
+      }
     },
     {
       "slug": "dendrarium-comparison",
@@ -1726,7 +1818,12 @@
       "photoSize": [
         1080,
         607
-      ]
+      ],
+      "detail": {
+        "ro": "În Dendrariu, colecțiile de arbori și arbuști sunt punctul de plecare pentru plimbare. În locurile cu etichete, privește aceeași specie de aproape și apoi de la distanță, pentru a compara frunzele și coroana.",
+        "en": "The Dendrarium’s tree and shrub collections give structure to the walk. Where there are labels, look at the same species up close and then from farther away to compare its leaves and crown.",
+        "zh": "基希讷乌植物树木园适合按树木和灌木收藏区分段散步。遇到有标签的树种，先近看叶片，再退几步观察树冠。"
+      }
     },
     {
       "slug": "stefan-cel-mare-park",
@@ -1755,7 +1852,12 @@
       "photoSize": [
         1400,
         788
-      ]
+      ],
+      "detail": {
+        "ro": "Grădina publică este o oprire verde în centrul orașului. Urmează Aleea Clasicilor și compară busturile pe rând, lăsând timp pentru o pauză între parc și piața centrală.",
+        "en": "The public garden is a green stop in the city centre. Follow the Alley of Classics and compare the busts in turn, leaving time for a break between the garden and the central square.",
+        "zh": "这座公共花园位于市中心。沿名人雕像步道逐座看半身像，从花园继续去市中心广场前，也可以在园里歇一会儿。"
+      }
     },
     {
       "slug": "triumphal-arch-cathedral",
@@ -1784,7 +1886,12 @@
       "photoSize": [
         880,
         442
-      ]
+      ],
+      "detail": {
+        "ro": "Arcul, clopotnița și Catedrala Nașterea Domnului formează un ansamblu pe aceeași axă. Schimbă poziția după ce treci de sub arc ca să vezi cum se aliniază cele trei repere.",
+        "en": "The arch, bell tower and Nativity Cathedral form a group along the same axis. Change position after passing the arch to see how the three landmarks align.",
+        "zh": "凯旋门、钟楼与基督诞生主教座堂在同一条轴线上。走过拱门后换一个站位，可以看清三个地标的排列关系。"
+      }
     },
     {
       "slug": "cascade-stairs",
@@ -1813,7 +1920,12 @@
       "photoSize": [
         1400,
         932
-      ]
+      ],
+      "detail": {
+        "ro": "Scara leagă partea de sus a parcului de zona lacului, printr-o succesiune de trepte și paliere. De la un palier, privește atât în jos, cât și înapoi către punctul din care ai coborât.",
+        "en": "The stairway links the higher ground with the lake through a sequence of flights and landings. From a landing, look both down and back up to see how the levels fit together.",
+        "zh": "瀑布阶梯以数段台阶和平台连接公园高处与湖边。在平台上先往下看，再回望来路，可以看清各层平台如何衔接。"
+      }
     },
     {
       "slug": "green-theatre",
@@ -1842,7 +1954,12 @@
       "photoSize": [
         1200,
         899
-      ]
+      ],
+      "detail": {
+        "ro": "Teatrul Verde este un spațiu de spectacole în aer liber din Valea Morilor. La un concert, urmărește indicațiile pentru sectorul tău înainte de a urca spre rânduri.",
+        "en": "The Green Theatre is an open-air venue in Valea Morilor. At a concert, find the directions to your seating section before going up to the rows.",
+        "zh": "绿剧场是风车谷公园的露天演出场地。看演出时，先从入口指示牌找到票面对应的看台分区，再沿通道走到座位。"
+      }
     },
     {
       "slug": "little-prince",
@@ -1870,7 +1987,12 @@
       "photoSize": [
         1280,
         1280
-      ]
+      ],
+      "detail": {
+        "ro": "Figurina de bronz, înaltă de 11 centimetri, a fost instalată în 2018. Sfera 23 a balustradei face trimitere la asteroidul B-612 din povestea lui Saint-Exupéry.",
+        "en": "The 11-centimetre bronze figure was installed in 2018. The railing’s sphere number 23 evokes asteroid B-612 from Saint-Exupéry’s story.",
+        "zh": "这座高11厘米的青铜小王子雕像于2018年安装。湖边栏杆上的23号圆球化作圣埃克苏佩里故事里的B-612小行星。"
+      }
     }
   ]
 }

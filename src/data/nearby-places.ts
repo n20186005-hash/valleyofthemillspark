@@ -14,6 +14,9 @@ export interface NearbyPlace {
   walk?: Text;
   photoTip?: Text;
   management?: Text;
+  hours?: Text;
+  admission?: Text;
+  arrival?: Text;
   managementSource?: string;
   address: string;
   operator?: string;
