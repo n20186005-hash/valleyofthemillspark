@@ -32,7 +32,17 @@
       "photoSize": [
         1400,
         933
-      ]
+      ],
+      "walk": {
+        "ro": "Din Piața Marii Adunări Naționale, mergi pe bulevard spre Sala cu Orgă.",
+        "en": "From Great National Assembly Square, follow the boulevard towards the Organ Hall.",
+        "zh": "从大国民议会广场沿主街走向管风琴音乐厅。"
+      },
+      "photoTip": {
+        "ro": "Fotografiază Primăria de la colțul cu Vlaicu Pârcălab, unde încap ambele fațade.",
+        "en": "Shoot City Hall from the Vlaicu Pârcălab corner to frame both façades.",
+        "zh": "在弗拉伊库·珀尔卡拉布街口斜拍，可以同时收入市政厅的两面外墙。"
+      }
     },
     {
       "slug": "organ-hall",
@@ -67,7 +77,17 @@
       "photoSize": [
         1400,
         875
-      ]
+      ],
+      "walk": {
+        "ro": "Vino dinspre Primărie și oprește-te pe axa porticului.",
+        "en": "Approach from City Hall and stop on the portico’s centreline for a view of the columns.",
+        "zh": "从市政厅一侧走来，在柱廊中轴线上看立柱的排列。"
+      },
+      "photoTip": {
+        "ro": "Dacă ai bilet, urcă apoi către intrare și verifică rândul înainte de începerea recitalului.",
+        "en": "If you have a ticket, go up to the entrance and find your row before the recital starts.",
+        "zh": "持票观演时，再上台阶找入口，并在独奏会开场前找到座位。"
+      }
     },
     {
       "slug": "hertza-house",
@@ -100,7 +120,23 @@
       "photoSize": [
         1400,
         788
-      ]
+      ],
+      "walk": {
+        "ro": "Apropie-te pe bulevard dinspre Parlament și compară ritmul ferestrelor celor două clădiri.",
+        "en": "Approach along the boulevard from Parliament and compare the spacing of windows on the two buildings.",
+        "zh": "从议会大楼沿主街走来，比较两座建筑窗户的排列。"
+      },
+      "photoTip": {
+        "ro": "Pentru detalii, pune un singur ancadrament în cadru.",
+        "en": "For a detail shot, frame just one decorated window surround.",
+        "zh": "近景只取一个带装饰的窗框，更容易看清纹样。"
+      },
+      "managementSource": "https://www.moldovenii.md/en/news/view/section/59/id/87582",
+      "management": {
+        "ro": "Muzeul Național de Artă și Ministerul Culturii participă la pregătirea proiectului de restaurare.",
+        "en": "The National Museum of Art and the Ministry of Culture are involved in planning the restoration.",
+        "zh": "摩尔多瓦国家艺术博物馆与文化部参与宅邸修复项目的筹备。"
+      }
     },
     {
       "slug": "railway-station",
@@ -134,7 +170,17 @@
       "photoSize": [
         1400,
         925
-      ]
+      ],
+      "walk": {
+        "ro": "Pornește din piața gării și mergi la Trenul Durerii înainte de a reveni la intrare.",
+        "en": "Start in the station square and walk to the Train of Pain before returning to the entrance.",
+        "zh": "从站前广场出发，先步行到苦难列车纪念碑，再回到车站入口。"
+      },
+      "photoTip": {
+        "ro": "Pentru fațadă, caută axul central al clădirii din piață.",
+        "en": "For the façade, find the central axis of the building from the square.",
+        "zh": "从站前广场中央正对车站取景，让入口和两侧外墙入镜。"
+      }
     },
     {
       "slug": "central-market",
@@ -169,7 +215,17 @@
       "photoSize": [
         1400,
         934
-      ]
+      ],
+      "walk": {
+        "ro": "Intră dinspre Mitropolit Varlaam.",
+        "en": "Enter from Mitropolit Varlaam.",
+        "zh": "从米特罗波利特·瓦尔拉姆街进场，先逛生鲜摊，再回到入口。"
+      },
+      "photoTip": {
+        "ro": "Treci întâi prin zona de produse proaspete și revino la intrare înainte de a fotografia frontul pieței din stradă.",
+        "en": "Browse the fresh produce first, then return to the entrance to photograph the market frontage from the street.",
+        "zh": "回到入口后，从街上拍市场门面，给进出的人留出通道。"
+      }
     },
     {
       "slug": "eugen-doga-street",
@@ -203,7 +259,23 @@
       "photoSize": [
         1070,
         601
-      ]
+      ],
+      "walk": {
+        "ro": "Dinspre Catedrală, intră pe la Columna și mergi până la Constantin Tănase.",
+        "en": "From the cathedral, enter at Columna and walk to Constantin Tănase.",
+        "zh": "从主教座堂方向走到科卢姆纳街入口，步行至康斯坦丁·特纳瑟街。"
+      },
+      "photoTip": {
+        "ro": "La capăt, întoarce-te pentru un cadru lung cu perspectiva străzii.",
+        "en": "Turn back there for a long view down the street.",
+        "zh": "到尽头回头拍，能得到完整的街道纵深。"
+      },
+      "managementSource": "https://proiecte.chisinau.md/ro/pv-1353-strada-pietonala-eugen-doga",
+      "management": {
+        "ro": "Primăria Chișinău amenajează acest spațiu pietonal municipal, numit după compozitorul Eugen Doga.",
+        "en": "Chișinău City Hall oversees improvements to this public pedestrian space, named for composer Eugen Doga.",
+        "zh": "这条以作曲家尤金·多加命名的市政步行街，由基希讷乌市政府负责公共空间的整治和更新。"
+      }
     },
     {
       "slug": "opera-ballet-theatre",
@@ -238,7 +310,17 @@
       "photoSize": [
         1400,
         875
-      ]
+      ],
+      "walk": {
+        "ro": "Intră pe esplanadă dinspre bulevard.",
+        "en": "Enter the forecourt from the boulevard.",
+        "zh": "从主街进入剧院广场，沿广场走向票面注明的入口。"
+      },
+      "photoTip": {
+        "ro": "Cadrează teatrul din axul pieței, apoi traversează lateral pentru a găsi ușa indicată pe bilet.",
+        "en": "Frame the theatre from the centreline of the square, then cross to the side to find the door indicated on your ticket.",
+        "zh": "在广场中轴线取景，能拍到完整的正立面。"
+      }
     },
     {
       "slug": "national-palace",
@@ -273,7 +355,17 @@
       "photoSize": [
         1000,
         985
-      ]
+      ],
+      "walk": {
+        "ro": "Vino pe Alexandr Pușkin și fotografiază clădirea dintr-un unghi oblic înainte de a intra.",
+        "en": "Approach on Alexandr Pușkin and photograph the building from an oblique angle before entering.",
+        "zh": "沿亚历山德鲁·普希金街到场，进门前斜拍大楼，能表现外墙的层次。"
+      },
+      "photoTip": {
+        "ro": "Dacă mergi la concert, păstrează ieșirea de seară pe aceeași stradă ca reper.",
+        "en": "If attending a concert, use the same street as your landmark for the evening exit.",
+        "zh": "夜间散场也可用这条街作返回路标。"
+      }
     },
     {
       "slug": "rose-valley-park",
@@ -307,7 +399,23 @@
       "photoSize": [
         1024,
         768
-      ]
+      ],
+      "walk": {
+        "ro": "Dinspre strada Melestiu, coboară la primul lac.",
+        "en": "From Strada Melestiu, descend to the first lake.",
+        "zh": "从梅莱斯蒂乌街一侧下到第一片湖。"
+      },
+      "photoTip": {
+        "ro": "Oprește-te lângă podeț pentru un cadru cu apa și vegetația de pe mal, apoi decide dacă treci la următorul bazin.",
+        "en": "Stop near the footbridge to frame water and shoreline vegetation, then decide whether to go on to the next lake.",
+        "zh": "在小桥附近取水面和岸边植物作前景，再决定要不要继续走向下一片湖。"
+      },
+      "managementSource": "https://proiecte.chisinau.md/ro/pv-574-reabilitarea-parcului-andquot-valea-trandafirilorandquot",
+      "management": {
+        "ro": "Primăria Chișinău a reabilitat aleile și zona primului lac din acest parc public.",
+        "en": "Chișinău City Hall restored the paths and first-lake area of this public park.",
+        "zh": "基希讷乌市政府负责这座公共公园的更新工程，包括第一片湖周边的步道与休憩区。"
+      }
     },
     {
       "slug": "pushkin-house-museum",
@@ -342,7 +450,17 @@
       "photoSize": [
         1024,
         819
-      ]
+      ],
+      "walk": {
+        "ro": "Intră de pe Anton Pann și caută întâi casa memorială.",
+        "en": "Enter from Anton Pann and find the memorial house first.",
+        "zh": "从安东·潘恩街进入，先找纪念故居。"
+      },
+      "photoTip": {
+        "ro": "Din curte, fotografiază peretele și streașina împreună înainte de a intra în expoziție.",
+        "en": "From the courtyard, frame the wall and eaves together before entering the exhibition.",
+        "zh": "在院内把外墙和屋檐拍进同一张照片，再进展厅。"
+      }
     },
     {
       "slug": "military-history-museum",
@@ -377,7 +495,17 @@
       "photoSize": [
         1200,
         900
-      ]
+      ],
+      "walk": {
+        "ro": "Intră de pe Tighina și alege o perioadă din expoziție.",
+        "en": "Enter from Tighina and pick one period of the exhibition.",
+        "zh": "从蒂吉纳街进馆，挑一个历史时期深入看。"
+      },
+      "photoTip": {
+        "ro": "Oprește-te la fotografia sau documentul care explică un exponat înainte de a trece la următoarea sală.",
+        "en": "Pause at a photograph or document that explains an object before moving to the next room.",
+        "zh": "先找到能解释某件实物的照片或文件，再走向下一展厅。"
+      }
     },
     {
       "slug": "eternity-memorial",
@@ -411,7 +539,23 @@
       "photoSize": [
         1400,
         932
-      ]
+      ],
+      "walk": {
+        "ro": "Dinspre Pantelimon Halippa, începe pe aleea centrală.",
+        "en": "Enter from Pantelimon Halippa and start on the main avenue.",
+        "zh": "从潘捷列伊蒙·哈利帕街一侧进入，沿主径走。"
+      },
+      "photoTip": {
+        "ro": "Pentru al doilea cadru, mută-te lateral și arată cum cele cinci elemente încadrează centrul monumentului.",
+        "en": "For a second angle, move to the side and show how the five elements frame the monument’s centre.",
+        "zh": "第二个机位选在侧方，拍出五根构件如何围绕纪念碑中心。"
+      },
+      "managementSource": "https://legix.md/hotarare/2024/471-guvern",
+      "management": {
+        "ro": "Complexul a fost trecut în proprietatea municipiului Chișinău prin hotărârea Guvernului nr. 471 din 2024.",
+        "en": "The complex was transferred to the Municipality of Chișinău under Government Decision No. 471 of 2024.",
+        "zh": "依据摩尔多瓦政府2024年第471号决议，永恒纪念建筑群移交基希讷乌市。"
+      }
     },
     {
       "slug": "red-mill",
@@ -444,7 +588,23 @@
       "photoSize": [
         1200,
         899
-      ]
+      ],
+      "walk": {
+        "ro": "Mergi până la nr. 5 A/B pe Moara Roșie.",
+        "en": "Walk to 5 A/B on Moara Roșie.",
+        "zh": "沿红磨坊街走到 5 A/B 号。"
+      },
+      "photoTip": {
+        "ro": "Privește întâi de pe trotuar întregul volum, apoi caută o fereastră care arată grosimea zidului și dispunerea etajelor.",
+        "en": "Take in the whole building from the pavement, then choose a window that shows the wall thickness and the layout of the storeys.",
+        "zh": "先从人行道看整体，再找一处能表现墙厚和楼层分布的窗洞取细节。"
+      },
+      "managementSource": "https://www.dgaurf.md/ro/announcement/2",
+      "management": {
+        "ro": "Direcția municipală de arhitectură și urbanism a anunțat lucrările arheologice premergătoare restaurării.",
+        "en": "Chișinău’s municipal architecture and planning department published the findings of pre-restoration archaeological work.",
+        "zh": "基希讷乌市建筑与城市规划部门公布了修复前的考古工作。"
+      }
     },
     {
       "slug": "mazarache-church",
@@ -478,7 +638,22 @@
       "photoSize": [
         936,
         623
-      ]
+      ],
+      "walk": {
+        "ro": "Urcă de pe strada Măzărache către biserică.",
+        "en": "Walk uphill from Măzărache Street.",
+        "zh": "从默泽拉凯街沿坡走向教堂。"
+      },
+      "photoTip": {
+        "ro": "Din exterior, încadrează acoperișul împreună cu turnul, păstrând liber accesul în curte.",
+        "en": "From outside, frame the roofline and tower together while keeping the courtyard entrance clear.",
+        "zh": "在外侧把屋顶轮廓和塔楼一起取景，给院门留出通道。"
+      },
+      "management": {
+        "ro": "Pentru acces în interior și slujbe, adresează-te comunității bisericii.",
+        "en": "Ask the church community about interior access and services.",
+        "zh": "教堂的入内参观和礼拜安排，可向当地教会询问。"
+      }
     },
     {
       "slug": "ciuflea-monastery",
@@ -514,7 +689,17 @@
       "photoSize": [
         1024,
         736
-      ]
+      ],
+      "walk": {
+        "ro": "Vino la poarta din strada Ciuflea.",
+        "en": "Approach the gate on Ciuflea Street.",
+        "zh": "到丘夫莱亚街的院门后，沿开放的院内小路走。"
+      },
+      "photoTip": {
+        "ro": "De pe traseul deschis prin curte, schimbă între un cadru frontal al intrării și unul lateral al cupolelor aurite.",
+        "en": "From the open courtyard path, alternate a frontal view of the doorway with a side view of the gilded domes.",
+        "zh": "先正拍入口，再斜拍金色穹顶，让重叠的轮廓分开。"
+      }
     },
     {
       "slug": "saint-theodora-church",
@@ -548,7 +733,22 @@
       "photoSize": [
         980,
         734
-      ]
+      ],
+      "walk": {
+        "ro": "Pornește dinspre Palatul Național pe Alexandr Pușkin.",
+        "en": "Walk along Alexandr Pușkin from the National Palace.",
+        "zh": "从国家音乐厅沿亚历山德鲁·普希金街走来。"
+      },
+      "photoTip": {
+        "ro": "În dreptul capelei, urmărește arcele de la bază spre intrare înainte de a privi clădirea din lateral.",
+        "en": "At the chapel, follow the arches from the base towards the doorway before taking a side view.",
+        "zh": "在礼拜堂前从底部往上看入口的拱券，再到侧边看建筑轮廓。"
+      },
+      "management": {
+        "ro": "Pentru acces în interior și slujbe, adresează-te comunității bisericii.",
+        "en": "Ask the church community about interior access and services.",
+        "zh": "教堂的入内参观和礼拜安排，可向当地教会询问。"
+      }
     },
     {
       "slug": "divine-providence-cathedral",
@@ -583,7 +783,17 @@
       "photoSize": [
         848,
         683
-      ]
+      ],
+      "walk": {
+        "ro": "Ajungi dinspre Mitropolit Dosoftei.",
+        "en": "Approach from Mitropolit Dosoftei.",
+        "zh": "从米特罗波利特·多索夫泰街抵达。"
+      },
+      "photoTip": {
+        "ro": "Privește mai întâi în axa fațadei, apoi schimbă unghiul pentru a vedea masa turnurilor față de corpul bisericii.",
+        "en": "Look straight at the façade first, then change angles to see how the towers sit against the main church building.",
+        "zh": "先正对正立面，再向一侧移动，观察两座塔和教堂主体的关系。"
+      }
     },
     {
       "slug": "saint-panteleimon-church",
@@ -616,7 +826,22 @@
       "photoSize": [
         960,
         540
-      ]
+      ],
+      "walk": {
+        "ro": "La nr. 44, caută pe fațadă alternanța benzilor de culoare.",
+        "en": "At no. 44, look for alternating bands of colour on the façade.",
+        "zh": "沿街走到 44 号，先观察教堂外墙交替排列的色带。"
+      },
+      "photoTip": {
+        "ro": "Fotografiază portalul dintr-un unghi lateral pentru a include mai multe rânduri de arcade.",
+        "en": "Photograph the doorway from the side to include several tiers of arches.",
+        "zh": "斜拍入口，让几层拱券进入同一张照片。"
+      },
+      "management": {
+        "ro": "Pentru acces în interior și slujbe, adresează-te comunității bisericii.",
+        "en": "Ask the church community about interior access and services.",
+        "zh": "教堂的入内参观和礼拜安排，可向当地教会询问。"
+      }
     },
     {
       "slug": "saint-nicholas-church",
@@ -649,7 +874,22 @@
       "photoSize": [
         580,
         586
-      ]
+      ],
+      "walk": {
+        "ro": "Pornește de la Catedrala Schimbarea la Față și continuă pe același bulevard.",
+        "en": "Start at the Transfiguration Cathedral and continue along the same boulevard.",
+        "zh": "从显圣容主教座堂沿同一条大街继续走。"
+      },
+      "photoTip": {
+        "ro": "În dreptul bisericii, încadrează turnul împreună cu intrarea.",
+        "en": "At Saint Nicholas, frame the tower and doorway together.",
+        "zh": "到圣尼古拉教堂时，把塔楼和入口放进同一画面。"
+      },
+      "management": {
+        "ro": "Pentru acces în interior și slujbe, adresează-te comunității bisericii.",
+        "en": "Ask the church community about interior access and services.",
+        "zh": "教堂的入内参观和礼拜安排，可向当地教会询问。"
+      }
     },
     {
       "slug": "transfiguration-cathedral",
@@ -682,7 +922,22 @@
       "photoSize": [
         1024,
         576
-      ]
+      ],
+      "walk": {
+        "ro": "Apropie-te de pe bulevard și privește întâi cupolele dintr-un punct retras.",
+        "en": "Approach on the boulevard and step back for the domes first.",
+        "zh": "沿主街走来，先退远看旧礼拜堂的穹顶，再走到侧边。"
+      },
+      "photoTip": {
+        "ro": "Mută-te apoi către lateral pentru a separa volumele capelei de fundal.",
+        "en": "Move sideways to separate the chapel’s forms from the backdrop.",
+        "zh": "从侧边取景，让旧礼拜堂的体量和背景建筑分开。"
+      },
+      "management": {
+        "ro": "Pentru acces în interior și slujbe, adresează-te comunității bisericii.",
+        "en": "Ask the church community about interior access and services.",
+        "zh": "教堂的入内参观和礼拜安排，可向当地教会询问。"
+      }
     },
     {
       "slug": "alunelul-park",
@@ -716,7 +971,23 @@
       "photoSize": [
         870,
         653
-      ]
+      ],
+      "walk": {
+        "ro": "De pe Calea Ieșilor, intră pe aleea principală și continuă până la memorial.",
+        "en": "Enter from Calea Ieșilor on the main path and continue to the memorial.",
+        "zh": "从耶希洛尔路进入主径，先走到纪念碑，再去喷泉。"
+      },
+      "photoTip": {
+        "ro": "Păstrează fântâna ca a doua oprire și fotografiază dinspre marginea aleii.",
+        "en": "Make the fountain your second stop and shoot from the edge of the path.",
+        "zh": "取景可站在步道边缘，留出中间的通行空间。"
+      },
+      "managementSource": "https://proiecte.chisinau.md/ro/pv-279-reabilitarea-parcului-andquot-alunelulandquot",
+      "management": {
+        "ro": "Primăria Chișinău a reamenajat parcul și spațiul memorial al pogromului din 1903.",
+        "en": "Chișinău City Hall redeveloped the park and restored its memorial to the 1903 pogrom.",
+        "zh": "基希讷乌市政府实施了公园改造，也修缮了纪念1903年反犹暴行遇难者的纪念区。"
+      }
     },
     {
       "slug": "la-izvor-park",
@@ -750,7 +1021,23 @@
       "photoSize": [
         1200,
         899
-      ]
+      ],
+      "walk": {
+        "ro": "Alege accesul dinspre Calea Ieșilor și urmează malul primului lac pe care îl întâlnești.",
+        "en": "Use the Calea Ieșilor approach and follow the shore of the first lake you reach.",
+        "zh": "从耶希洛尔路一侧进园，沿遇到的第一片湖走。"
+      },
+      "photoTip": {
+        "ro": "Un cot al aleii îți oferă perspectivă de-a lungul apei.",
+        "en": "A bend in the path gives a view along the water.",
+        "zh": "到步道转弯处回望，可沿着水面取得纵深。"
+      },
+      "managementSource": "https://proiecte.chisinau.md/ro/pv-634-reabilitarea-parcului-la-izvor",
+      "management": {
+        "ro": "Primăria Chișinău a modernizat intrările, aleile din jurul lacurilor și spațiile publice de mișcare.",
+        "en": "Chișinău City Hall upgraded the entrances, the lakeside paths and the public recreation spaces.",
+        "zh": "基希讷乌市政府负责公园改造，更新了入口、湖滨步道和公共运动空间。"
+      }
     },
     {
       "slug": "botanical-garden",
@@ -785,7 +1072,17 @@
       "photoSize": [
         1400,
         1038
-      ]
+      ],
+      "walk": {
+        "ro": "Intră de pe strada Pădurii, alege o colecție și urmărește etichetele până la capătul ei.",
+        "en": "Enter from Pădurii Street, choose a collection and follow its labels to the end.",
+        "zh": "从珀杜里街进入，挑一个植物专类区沿标签走完。"
+      },
+      "photoTip": {
+        "ro": "Fotografiază planta și eticheta în cadre separate.",
+        "en": "Photograph the plant and its label in separate frames.",
+        "zh": "分别拍植物和标签，方便回去辨认，也能拍出更清楚的细节。"
+      }
     },
     {
       "slug": "village-museum",
@@ -801,7 +1098,7 @@
         "en": "Head towards the wooden church from Hirișeni and look at how its beams join. Leave time to walk back towards the City Gates.",
         "zh": "先走到从希里谢尼迁来的木教堂，观察木梁拼接，再预留时间步行返回城市之门一带。"
       },
-      "operator": "Muzeul Satului",
+      "operator": "Muzeul Național de Etnografie și Istorie Naturală",
       "source": "https://visit.chisinau.md/en/obiective_turistice/muzeul-satului/",
       "photoSource": "https://d37rmf1ynyg9aw.cloudfront.net/fit-in/1280x1280/data/v4/resources/images/de1d2a96-9d9c-4ae0-89c7-c5a9f33b1db2.jpg",
       "coordinates": [
@@ -819,7 +1116,18 @@
       "photoSize": [
         1280,
         1014
-      ]
+      ],
+      "walk": {
+        "ro": "Din zona Porților Orașului, urmează harta către biserica de lemn.",
+        "en": "From the City Gates area, follow the map to the wooden church.",
+        "zh": "从城市之门一带按地图去木教堂。"
+      },
+      "photoTip": {
+        "ro": "Privește întâi streașina, apoi fotografiază din lateral îmbinările grinzilor.",
+        "en": "Look at the eaves first, then photograph the timber joints from the side.",
+        "zh": "先看屋檐，再从侧面拍木梁的接合处。"
+      },
+      "managementSource": "https://www.muzeu.md/about-us/organigrama/"
     },
     {
       "slug": "mihai-eminescu-theatre",
@@ -854,7 +1162,17 @@
       "photoSize": [
         1400,
         788
-      ]
+      ],
+      "walk": {
+        "ro": "Mergi de la Sala cu Orgă către nr. 79.",
+        "en": "Walk from the Organ Hall to no. 79.",
+        "zh": "从管风琴音乐厅走到 79 号，从主街拍剧院入口。"
+      },
+      "photoTip": {
+        "ro": "Un cadru de pe bulevard prinde intrarea teatrului, iar la spectacol merită să ajungi înainte de ora indicată.",
+        "en": "A shot from the boulevard captures the theatre entrance, and for a performance it is worth arriving before the stated time.",
+        "zh": "看演出的话，可比票面时刻提早抵达。"
+      }
     },
     {
       "slug": "satiricus-theatre",
@@ -889,7 +1207,17 @@
       "photoSize": [
         760,
         500
-      ]
+      ],
+      "walk": {
+        "ro": "Caută frontul teatrului pe Mihai Eminescu și fotografiază intrarea împreună cu afișul piesei.",
+        "en": "Find the theatre frontage on Mihai Eminescu and frame the entrance with the play poster.",
+        "zh": "沿米哈伊·埃米内斯库街找剧院，将入口与当晚剧目的海报拍在一起。"
+      },
+      "photoTip": {
+        "ro": "La intrare, verifică sala și distribuția serii.",
+        "en": "Inside, check the auditorium and that evening’s cast.",
+        "zh": "进场后确认影厅和该场演员阵容。"
+      }
     },
     {
       "slug": "licurici-puppet-theatre",
@@ -924,7 +1252,17 @@
       "photoSize": [
         1280,
         800
-      ]
+      ],
+      "walk": {
+        "ro": "Mergi la nr. 121 pe strada 31 August 1989.",
+        "en": "Go to no. 121 on Strada 31 August 1989.",
+        "zh": "到八月三十一日街 121 号，带孩子时给入场留出时间。"
+      },
+      "photoTip": {
+        "ro": "Lasă timp pentru intrarea cu copiii și fă fotografia de grup din lateralul ușii, unde nu întrerupe accesul.",
+        "en": "Allow time to enter with children and take any group photo beside the door, clear of the entrance.",
+        "zh": "若拍合照，在门侧边取景，避免堵住入口。"
+      }
     },
     {
       "slug": "chekhov-theatre",
@@ -959,7 +1297,17 @@
       "photoSize": [
         1024,
         683
-      ]
+      ],
+      "walk": {
+        "ro": "Urmează strada Vlaicu Pârcălab până la nr. 75.",
+        "en": "Follow Vlaicu Pârcălab to no. 75.",
+        "zh": "沿弗拉伊库·珀尔卡拉布街走到 75 号。"
+      },
+      "photoTip": {
+        "ro": "Fotografiază volumul teatrului din colț, apoi verifică pe afiș limba și durata spectacolului.",
+        "en": "Photograph the theatre’s shape from the corner, then check the performance language and running time on the poster.",
+        "zh": "在街角取剧院整体，再看海报上的演出语言和时长。"
+      }
     },
     {
       "slug": "brancusi-exhibition-centre",
@@ -995,7 +1343,17 @@
       "photoSize": [
         1280,
         853
-      ]
+      ],
+      "walk": {
+        "ro": "Pornește de la capătul estic al bulevardului, la nr. 3.",
+        "en": "Start at the east end of the boulevard, at no. 3.",
+        "zh": "到主街东端 3 号。"
+      },
+      "photoTip": {
+        "ro": "În sală, alege un grup de lucrări și privește-l din două distanțe înainte de a trece mai departe.",
+        "en": "In the gallery, choose a group of works and view it from two distances before moving on.",
+        "zh": "入展厅后可挑一组作品，先退远看布置关系，再靠近看材料和笔触。"
+      }
     },
     {
       "slug": "train-of-pain-memorial",
@@ -1028,7 +1386,23 @@
       "photoSize": [
         1400,
         1050
-      ]
+      ],
+      "walk": {
+        "ro": "Ieși în piața din fața gării.",
+        "en": "Step onto the station forecourt.",
+        "zh": "走到火车站前广场。"
+      },
+      "photoTip": {
+        "ro": "Privește grupul în lungime, apoi mută-te către capătul sculpturii pentru a distinge figurile dintre siluete.",
+        "en": "View the full length of the group, then move towards one end to distinguish individual figures in the silhouettes.",
+        "zh": "先看雕塑全长，再移到一端，辨认重叠轮廓中的人物。"
+      },
+      "managementSource": "https://cimitire.md/ro/page/monument-stalinist-repressions-chisinau",
+      "management": {
+        "ro": "Municipiul Chișinău a finanțat monumentul și amenajarea scuarului din fața gării.",
+        "en": "The municipality funded the monument and improvements to the station forecourt.",
+        "zh": "基希讷乌市出资兴建纪念碑，并同步整治火车站前的公共广场。"
+      }
     },
     {
       "slug": "resurrection-chapel",
@@ -1062,7 +1436,17 @@
       "photoSize": [
         450,
         600
-      ]
+      ],
+      "walk": {
+        "ro": "Intră în cimitir de pe Valea Trandafirilor și urmează aleile publice.",
+        "en": "Enter the cemetery from Valea Trandafirilor and follow the public paths.",
+        "zh": "从玫瑰谷街进入墓园，沿开放的步道走。"
+      },
+      "photoTip": {
+        "ro": "Privește capela din lateral pentru a include absida și zidăria în același cadru.",
+        "en": "See the chapel from the side to frame the apse and masonry together.",
+        "zh": "从侧面取景，可以同时收入后殿和石砌墙面。"
+      }
     },
     {
       "slug": "parliament-building",
@@ -1097,7 +1481,17 @@
       "photoSize": [
         1280,
         636
-      ]
+      ],
+      "walk": {
+        "ro": "Vino dinspre Catedrala Schimbarea la Față, rămânând pe trotuarul bulevardului.",
+        "en": "Approach from the Transfiguration Cathedral along the boulevard pavement.",
+        "zh": "从显圣容主教座堂方向沿主街人行道走来。"
+      },
+      "photoTip": {
+        "ro": "Pentru forma de carte deschisă, caută unghiul în care se văd ambele aripi.",
+        "en": "For the open-book shape, find an angle that shows both wings.",
+        "zh": "要拍出展开书本的形状，找一个能同时看到两翼的角度。"
+      }
     },
     {
       "slug": "ion-doina-monument",
@@ -1131,7 +1525,23 @@
       "photoSize": [
         641,
         481
-      ]
+      ],
+      "walk": {
+        "ro": "Din dreptul Universității de Stat, treci către scuar și oprește-te la sculptură înainte de coborârea spre lac.",
+        "en": "From the State University, cross to the square and stop at the sculpture before descending towards the lake.",
+        "zh": "从国立大学对面进入小广场，下坡去湖边前先看雕塑。"
+      },
+      "photoTip": {
+        "ro": "Cadrează cele două figuri împreună.",
+        "en": "Frame both figures together.",
+        "zh": "取景时把两位音乐家放入同一画面。"
+      },
+      "managementSource": "https://proiecte.chisinau.md/ro/pv-268-scuarul-andquot-doina-si-ion-aldea-teodoroviciandquot",
+      "management": {
+        "ro": "Primăria Chișinău a coordonat lucrările la centrul cultural din scuarul monumentului.",
+        "en": "Chișinău City Hall oversaw work at the cultural centre in the monument square.",
+        "zh": "基希讷乌市政府负责纪念碑广场上文化中心的修缮工程。"
+      }
     }
   ],
   "existing": [

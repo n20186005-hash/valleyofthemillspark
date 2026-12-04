@@ -1,7 +1,7 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import { getPlace, nearbyLabel } from '@/data/nearby-places';
+import { getPlace, nearbyLabel, newPlaces, placeUrl } from '@/data/nearby-places';
 import { CATEGORIES, allTopics } from '@/data/topics';
 import type { CategorySlug, TopicLocale } from '@/data/topics';
 
@@ -52,9 +52,21 @@ export default function TopicLinks({ locale }: { locale: TopicLocale | 'zh' }) {
         ))}
       </div>
 
-      <a href={`/${locale}/nearby`} className="mt-8 inline-block rounded-xl border border-sand-200 bg-card-bg px-5 py-3 font-semibold text-nature-800 shadow-sm hover:border-water-500">
-        {nearbyLabel[locale]}
-      </a>
+      <section className="mt-8">
+        <h3 className="font-display text-xl font-semibold text-nature-700">{nearbyLabel[locale]}</h3>
+        <ul className="mt-3 grid gap-3 sm:grid-cols-3">
+          {newPlaces.filter((place) => ['city-hall', 'organ-hall', 'ion-doina-monument'].includes(place.slug)).map((place) => (
+            <li key={place.slug}>
+              <a href={placeUrl(locale, place)} className="block h-full rounded-xl border border-sand-200 bg-card-bg p-4 font-semibold text-nature-800 shadow-sm hover:border-water-500">
+                {place.title[locale]}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <a href={`/${locale}/nearby`} className="mt-4 inline-block font-medium text-water-600 hover:underline">
+          {{ ro: 'Toate obiectivele din apropiere', en: 'See all nearby attractions', zh: '查看全部周边景点' }[locale]}
+        </a>
+      </section>
 
       <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
         {CATEGORIES.map((cat) => {

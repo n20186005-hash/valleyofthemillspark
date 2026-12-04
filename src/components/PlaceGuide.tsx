@@ -37,8 +37,15 @@ export default function PlaceGuide({
     origin: 'Parcul Valea Morilor, Chișinău',
     destination: name + ', ' + place.address + ', Chișinău',
   });
-  if (place.placeId) route.set('destination_place_id', place.placeId);
+
   const directions = `https://www.google.com/maps/dir/?${route}`;
+  const routeBy = (mode: 'walking' | 'transit') => `${directions}&travelmode=${mode}`;
+  const about = text(`Despre ${title}`, `About ${title}`, `关于${title}`)[l];
+  const management = place.management?.[l] || (place.operator && text(
+    `${place.operator} răspunde de activitatea acestui obiectiv.`,
+    `${place.operator} oversees this site’s operations.`,
+    `由 ${place.operator} 负责运营管理。`,
+  )[l]);
   const nearby = nearbyPlaces
     .filter((item) => item.slug !== place.slug && item.coordinates && place.coordinates)
     .sort((a, b) => {
@@ -61,12 +68,19 @@ export default function PlaceGuide({
     'Start at Valea Morilor using the route below. Before leaving your stop or drop-off, check the access point on the street shown.',
     '从风车谷公园出发可用下方路线。到站或下车前，先核对入口所在的街道。',
   )[l];
-  const photoTip = text(
+  const photoTip = place.photoTip?.[l] || text(
     'Pentru o vedere de ansamblu, începe din dreptul punctului de acces; pentru detalii, apropie-te doar din zonele deschise vizitatorilor.',
     'Start from the access point for a wide shot. Move closer for details from areas open to visitors.',
     '先在入口附近拍一张全景，再从开放给游客的区域靠近取细节。',
   )[l];
   const faq: [string, ReactNode][] = [
+    [text('Cum merg din parc dacă nu am mașină?', 'How do I get there from the park without a car?', '从公园出发，不开车怎么去？')[l], (
+      <>
+        <a href={routeBy('walking')} className={link}>{text('Compară ruta pe jos', 'Compare the walking route', '查看步行路线')[l]}</a>
+        {' · '}
+        <a href={routeBy('transit')} className={link}>{text('Vezi transportul public', 'Check public transport', '查看公交路线')[l]}</a>
+      </>
+    )],
     [text('La ce să mă uit mai întâi?', 'What should I see first?', '第一站看什么？')[l], place.highlight[l]],
     [text('Când să merg?', 'When should I go?', '什么时候去合适？')[l], guide.access[l]],
     [text('Cum aflu costul vizitei?', 'How do I check the cost?', '怎样查参观费用？')[l], guide.cost[l]],
@@ -134,11 +148,13 @@ export default function PlaceGuide({
           </figcaption>
         </figure>
       )}
-      <Section title={text('Despre obiectiv', 'About the attraction', '关于景点')[l]}>
-        <p className={body}>{guide.type[l]} · Chișinău</p>
+      <Section title={about}>
+        {management && <p className={body}>{management}</p>}
         {place.detail && <p className={body}>{place.detail[l]}</p>}
-        {place.operator && <p className={body}>{text('Administrare', 'Operator', '管理主体')[l]} · {place.operator}</p>}
-        <p className={body}><a href={source} className={link}>{infoLabel}</a></p>
+        <div className="mt-3 flex flex-wrap gap-4 text-sm">
+          <a href={source} className={link}>{infoLabel}</a>
+          {place.managementSource && <a href={place.managementSource} className={link}>{text('Administrare și lucrări', 'Management and site works', '管理与维护资讯')[l]}</a>}
+        </div>
       </Section>
       <Section title={text('Informații practice', 'Practical information', '基础信息')[l]}>
         <dl className="mt-3 divide-y divide-sand-200 rounded-xl border border-sand-200 bg-card-bg">
@@ -154,13 +170,17 @@ export default function PlaceGuide({
         </div>
       </Section>
       <Section title={text('Cum ajungi', 'Getting there', '交通方式')[l]}>
-        <p className={body}>{transport}</p>
+        <p className={body}>{place.walk?.[l] ? place.address : transport}</p>
         <p className={body}><a href={directions} className={link}>{dirLabel}</a></p>
+        <div className="mt-3 flex flex-wrap gap-4 text-sm">
+          <a href={routeBy('walking')} className={link}>{text('Traseu pe jos', 'Walking directions', '步行路线')[l]}</a>
+          <a href={routeBy('transit')} className={link}>{text('Traseu cu transportul public', 'Public transport directions', '公共交通路线')[l]}</a>
+        </div>
       </Section>
       <Section title={text('Traseu de vizitare', 'Suggested visit', '游览路线')[l]}>
         <ol className="mt-3 list-decimal space-y-2 pl-5 text-text-secondary">
           <li>{text('Deschide harta și pornește spre', 'Open the map and head to', '打开地图，先前往')[l]} {place.address}.</li>
-          <li>{place.highlight[l]}</li>
+          <li>{place.walk?.[l] || place.highlight[l]}</li>
           <li>{nearby[0] ? (
             <>
               {text('Continuă spre', 'Continue to', '下一站可去')[l]}{' '}

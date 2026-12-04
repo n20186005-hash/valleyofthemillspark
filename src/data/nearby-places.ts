@@ -11,6 +11,10 @@ export interface NearbyPlace {
   title: Text;
   highlight: Text;
   detail?: Text;
+  walk?: Text;
+  photoTip?: Text;
+  management?: Text;
+  managementSource?: string;
   address: string;
   operator?: string;
   coordinates?: number[];
@@ -46,7 +50,6 @@ export function getPlace(category: string, slug: string) {
 export function placeMap(place: NearbyPlace) {
   const query = [place.title.ro, place.address, 'Chișinău, Moldova'].join(', ');
   const params = new URLSearchParams({ api: '1', query });
-  if (place.placeId) params.set('query_place_id', place.placeId);
   return `https://www.google.com/maps/search/?${params}`;
 }
 
