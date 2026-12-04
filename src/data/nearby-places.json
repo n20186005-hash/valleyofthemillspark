@@ -650,10 +650,11 @@
         "zh": "在外侧把屋顶轮廓和塔楼一起取景，给院门留出通道。"
       },
       "management": {
-        "ro": "Pentru acces în interior și slujbe, adresează-te comunității bisericii.",
-        "en": "Ask the church community about interior access and services.",
-        "zh": "教堂的入内参观和礼拜安排，可向当地教会询问。"
-      }
+        "ro": "Biserica este folosită de comunitatea locală a lipovenilor, creștini de rit vechi. Pentru vizitarea interiorului, întreabă comunitatea la intrare.",
+        "en": "The local Lipovan Old Believer community uses the church. Ask the congregation at the entrance about visiting the interior.",
+        "zh": "这座教堂由当地利波万旧礼仪派信徒使用。想看内部，可在入口向教会人员询问。"
+      },
+      "managementSource": "https://visit.chisinau.md/obiective_turistice/biserica-acoperamantul-maicii-domnului-biserica-mazarache-a-1752/"
     },
     {
       "slug": "ciuflea-monastery",
@@ -745,10 +746,11 @@
         "zh": "在礼拜堂前从底部往上看入口的拱券，再到侧边看建筑轮廓。"
       },
       "management": {
-        "ro": "Pentru acces în interior și slujbe, adresează-te comunității bisericii.",
-        "en": "Ask the church community about interior access and services.",
-        "zh": "教堂的入内参观和礼拜安排，可向当地教会询问。"
-      }
+        "ro": "Biserica este un lăcaș de cult activ al comunității Sfânta Teodora de la Sihla. Consultă programul slujbelor la intrarea din strada Alexandr Pușkin.",
+        "en": "Saint Theodora of Sihla is an active place of worship. The local congregation is the contact for service times and interior access at the Alexandr Pușkin Street entrance.",
+        "zh": "锡赫拉圣狄奥多拉教堂仍供当地教会举行礼拜。参观内部前，可在普希金街入口向堂区询问礼拜和开放时段。"
+      },
+      "managementSource": "https://www.anticoruptie.md/ro/post_show/investigatii/preoti-fara-viza-de-resedinta"
     },
     {
       "slug": "divine-providence-cathedral",
@@ -838,10 +840,11 @@
         "zh": "斜拍入口，让几层拱券进入同一张照片。"
       },
       "management": {
-        "ro": "Pentru acces în interior și slujbe, adresează-te comunității bisericii.",
-        "en": "Ask the church community about interior access and services.",
-        "zh": "教堂的入内参观和礼拜安排，可向当地教会询问。"
-      }
+        "ro": "Programul de cult este gestionat de Parohia Sfântul Mare Mucenic Pantelimon, care păstrează legături cu comunitatea greacă locală.",
+        "en": "Saint Panteleimon Parish oversees worship. The congregation maintains ties with Chișinău’s Greek community.",
+        "zh": "圣潘捷列伊蒙堂区负责礼拜安排，并与基希讷乌的希腊社群保持联系。"
+      },
+      "managementSource": "https://ibn.idsi.md/sites/default/files/imag_file/Chisinau.%20Cultura%20promovarii%20imaginii_compressed-580-607.pdf#page=9"
     },
     {
       "slug": "saint-nicholas-church",
@@ -886,10 +889,11 @@
         "zh": "到圣尼古拉教堂时，把塔楼和入口放进同一画面。"
       },
       "management": {
-        "ro": "Pentru acces în interior și slujbe, adresează-te comunității bisericii.",
-        "en": "Ask the church community about interior access and services.",
-        "zh": "教堂的入内参观和礼拜安排，可向当地教会询问。"
-      }
+        "ro": "Această biserică deservește Parohia Ortodoxă Sfântul Ierarh Nicolae din Chișinău. Pentru interior, urmează indicațiile parohiei.",
+        "en": "The church serves the Saint Nicholas Orthodox Parish of Chișinău. Follow the parish’s guidance for interior visits.",
+        "zh": "这里是基希讷乌圣尼古拉东正教堂区的教堂。入内参观按堂区现场安排。"
+      },
+      "managementSource": "https://mc.gov.md/sites/default/files/file-cloud/ord-zi-cnmi-06-03042026.pdf#page=3"
     },
     {
       "slug": "transfiguration-cathedral",
@@ -934,10 +938,11 @@
         "zh": "从侧边取景，让旧礼拜堂的体量和背景建筑分开。"
       },
       "management": {
-        "ro": "Pentru acces în interior și slujbe, adresează-te comunității bisericii.",
-        "en": "Ask the church community about interior access and services.",
-        "zh": "教堂的入内参观和礼拜安排，可向当地教会询问。"
-      }
+        "ro": "Catedrala ortodoxă Schimbarea la Față își publică activitatea parohială pe site-ul propriu. Urmează îndrumările personalului catedralei pentru vizitarea interiorului.",
+        "en": "The Transfiguration Orthodox Cathedral publishes parish activities on its own website. Follow the cathedral staff’s guidance on visiting the interior.",
+        "zh": "显圣容东正教主教座堂在自己的站点发布堂区活动。想参观内部，可按教堂工作人员的指引入内。"
+      },
+      "managementSource": "https://csf.md/catedrala-ortodoxa-schimbarea-la-fata-a-mantuitorului-din-orasul-chisinau-de-la-inceputuri-1899-1902-si-pana-in-anii-pustiirii-1959-1962/"
     },
     {
       "slug": "alunelul-park",
