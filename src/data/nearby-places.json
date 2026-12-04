@@ -1,0 +1,1461 @@
+{
+  "new": [
+    {
+      "slug": "city-hall",
+      "kind": "facade",
+      "title": {
+        "ro": "Primăria municipiului Chișinău",
+        "en": "Chișinău City Hall",
+        "zh": "基希讷乌市政厅"
+      },
+      "address": "Bd. Ștefan cel Mare și Sfânt 83",
+      "highlight": {
+        "ro": "Urmărește arcadele și turnulețele clădirii terminate în 1902, apoi schimbă unghiul dinspre strada Vlaicu Pârcălab.",
+        "en": "Look up at the arches and small towers of the building completed in 1902, then change angles from Strada Vlaicu Pârcălab.",
+        "zh": "先看这座1902年落成建筑的拱廊和小塔，再到弗拉伊库·珀尔卡拉布街一侧换个角度。"
+      },
+      "operator": "Primăria municipiului Chișinău",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/cladirea-primariei-municipiului-chisinau-bd-stefan-cel-mare-si-sfant-83/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Consiliul_Municipal_Chi%C8%99in%C4%83u_%28cropped%29.jpg",
+      "coordinates": [
+        47.0227436,
+        28.8346432
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/cladirea-primariei-municipiului-chisinau-bd-stefan-cel-mare-si-sfant-83/",
+      "photo": "/nearby/city-hall.webp",
+      "photoCredit": "Wikimedia Commons",
+      "detail": {
+        "ro": "Clădirea a fost proiectată de Mitrofan Elladi, iar Alexandru Bernardazzi a supravegheat lucrările. Dinspre colț, cele două laturi ale fațadei se văd împreună.",
+        "en": "Mitrofan Elladi designed the building and Alexandru Bernardazzi supervised the construction. The corner gives a view of both sides of the façade.",
+        "zh": "建筑由米特罗凡·埃拉迪设计，亚历山德鲁·贝尔纳达齐监督施工。从街角能同时看到两面的外立面。"
+      },
+      "photoSize": [
+        1400,
+        933
+      ]
+    },
+    {
+      "slug": "organ-hall",
+      "kind": "show",
+      "title": {
+        "ro": "Sala cu Orgă",
+        "en": "Organ Hall",
+        "zh": "基希讷乌管风琴音乐厅"
+      },
+      "address": "Bd. Ștefan cel Mare și Sfânt 81",
+      "highlight": {
+        "ro": "Privește coloanele fostei Bănci Orășenești, apoi alege un recital pentru a vedea cum funcționează astăzi sala.",
+        "en": "Look at the columns of the former City Bank, then pick a recital to experience the building as a concert hall.",
+        "zh": "先看原市立银行的门廊立柱，再选一场独奏会，体验这座老建筑如今的用途。"
+      },
+      "operator": "Sala cu Orgă",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/sala-cu-orga/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%80%D0%B3%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BB%2C_%D0%9A%D0%B8%D1%88%D0%B8%D0%BD%D0%B5%D0%B2%2C_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0_%D0%9C%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D0%B0_Sala_cu_orga%2C_Chisinau%2C_Republica_Moldova_Organ_Hall%2C_Chisinau%2C_Republic_of_Moldova_%2850698329527%29.jpg",
+      "coordinates": [
+        47.0221506,
+        28.835046
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/sala-cu-orga/",
+      "photo": "/nearby/organ-hall.webp",
+      "photoCredit": "Wikimedia Commons",
+      "detail": {
+        "ro": "Înainte de a alege bilete, verifică dacă programul include orgă sau muzică de cameră. Din stradă, caută porticul cu coloane, care amintește de funcția inițială a băncii.",
+        "en": "Read the programme before buying tickets to see whether it features organ or chamber music. From the street, look for the bank building’s columned portico.",
+        "zh": "订票前看节目单，确认当晚是管风琴还是室内乐。站在街上也能看到旧银行正面的柱廊。"
+      },
+      "placeId": "ChIJmTwbazF8yUARoJYUwLwVJsQ",
+      "photoSize": [
+        1400,
+        875
+      ]
+    },
+    {
+      "slug": "hertza-house",
+      "kind": "facade",
+      "title": {
+        "ro": "Casa Herța",
+        "en": "Hertza House",
+        "zh": "赫尔察宅邸"
+      },
+      "address": "Bd. Ștefan cel Mare și Sfânt",
+      "highlight": {
+        "ro": "Compară ancadramentele ferestrelor și ornamentul dens al vilei din 1903 cu fațadele administrative de pe același bulevard.",
+        "en": "Compare the ornate window surrounds on the 1903 villa with the government buildings along the same boulevard.",
+        "zh": "留意1903年宅邸的窗框与密集装饰，再和同一条大街上的行政建筑作对比。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/casa-herta/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Vila_urban%C4%83_a_lui_V._Her%C8%9Ba._Foto_3.jpg",
+      "coordinates": [
+        47.0286714,
+        28.8257787
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/casa-herta/",
+      "photo": "/nearby/hertza-house.webp",
+      "photoCredit": "Wikimedia Commons",
+      "detail": {
+        "ro": "Vila aparține seriei de reședințe urbane de pe bulevard. Pentru o fotografie, izolează unul dintre ancadramente în loc să încerci să cuprinzi toate ornamentele din același cadru.",
+        "en": "The villa is one of the boulevard’s historic urban residences. For a photograph, isolate one window surround rather than trying to fit every ornament in a single frame.",
+        "zh": "宅邸是大街沿线的历史城市住宅之一。想拍清装饰，可以单独取一个窗框，留住浮雕细节。"
+      },
+      "photoSize": [
+        1400,
+        788
+      ]
+    },
+    {
+      "slug": "railway-station",
+      "kind": "street",
+      "title": {
+        "ro": "Gara feroviară Chișinău",
+        "en": "Chișinău Railway Station",
+        "zh": "基希讷乌火车站"
+      },
+      "address": "Aleea Gării",
+      "highlight": {
+        "ro": "Începe în piața gării, privește fațada frontală, apoi mergi la memorialul deportărilor aflat în apropiere.",
+        "en": "Start on the station forecourt, take in the main façade, then walk to the nearby deportation memorial.",
+        "zh": "从站前广场正面看车站，再步行到附近的驱逐遇难者纪念碑。"
+      },
+      "operator": "Calea Ferată din Moldova",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/gara-feroviara/",
+      "photoSource": "https://moldovenii.md/resources/files/images/news/nick/08_Gara_feroviara_Chisibau_240415_07.JPG",
+      "coordinates": [
+        47.0123213,
+        28.8600933
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/gara-feroviara/",
+      "photo": "/nearby/railway-station.webp",
+      "photoCredit": "moldovenii.md",
+      "detail": {
+        "ro": "Istoria gării începe odată cu dezvoltarea căii ferate în secolul al XIX-lea. Pentru fotografii și monumente, rămâi în piață. Dacă ai tren, păstrează timp separat pentru găsirea peronului.",
+        "en": "The station’s history goes back to the expansion of the railway in the nineteenth century. See the façade and monuments from the square. If catching a train, allow separate time to locate the platform.",
+        "zh": "车站历史可以追溯到19世纪铁路扩张时期。拍外观和看纪念碑都可在广场完成；若要乘车，另留找站台的时间。"
+      },
+      "photoSize": [
+        1400,
+        925
+      ]
+    },
+    {
+      "slug": "central-market",
+      "kind": "market",
+      "title": {
+        "ro": "Piața Centrală",
+        "en": "Central Market",
+        "zh": "基希讷乌中央市场"
+      },
+      "address": "Strada Mitropolit Varlaam 63",
+      "highlight": {
+        "ro": "Intră dinspre strada Mitropolit Varlaam și rezervă timp pentru raioanele alimentare și comparația produselor de sezon.",
+        "en": "Enter from Strada Mitropolit Varlaam and leave time to browse the food aisles and compare seasonal produce.",
+        "zh": "从米特罗波利特·瓦尔拉姆街进入，留时间逛食品摊区，对比当季食材。"
+      },
+      "operator": "Piața Centrală",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/piata-centrala/",
+      "photoSource": "https://newsmaker.md/wp-content/uploads/2022/06/dsc_8550-1-scaled.jpg",
+      "coordinates": [
+        47.0219386,
+        28.8407814
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/piata-centrala/",
+      "photo": "/nearby/central-market.webp",
+      "photoCredit": "newsmaker.md",
+      "detail": {
+        "ro": "Piața s-a dezvoltat în secolul al XIX-lea, când Chișinăul era un centru comercial regional. Pentru un picnic, alege produse pe care le poți transporta până la lac.",
+        "en": "The market developed in the nineteenth century as Chișinău became a regional trading centre. For a picnic, choose food that will travel well to the lake.",
+        "zh": "市场在19世纪随基希讷乌区域贸易发展而兴起。若要带去湖边野餐，可挑方便携带的食品。"
+      },
+      "placeId": "ChIJHU5DrDB8yUAREmhn4mqXMRU",
+      "photoSize": [
+        1400,
+        934
+      ]
+    },
+    {
+      "slug": "eugen-doga-street",
+      "kind": "street",
+      "title": {
+        "ro": "Strada pietonală Eugen Doga",
+        "en": "Eugen Doga Pedestrian Street",
+        "zh": "尤金·多加步行街"
+      },
+      "address": "Columna – Constantin Tănase",
+      "highlight": {
+        "ro": "Parcurge tronsonul pietonal dintre Columna și Constantin Tănase, în continuarea plimbării de la Catedrală.",
+        "en": "Walk the pedestrian stretch between Columna and Constantin Tănase as a continuation of a stroll from the cathedral.",
+        "zh": "逛完主教座堂后，接着走科卢姆纳街与康斯坦丁·特纳瑟街之间的步行路段。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/strada-pietonala-eugen-doga/",
+      "photoSource": "https://4traveler.me/sites/default/files/user_images/travel/Moldova/kish/DSC01890.jpg",
+      "coordinates": [
+        47.0274311,
+        28.8364779
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/strada-pietonala-eugen-doga/",
+      "photo": "/nearby/eugen-doga-street.webp",
+      "photoCredit": "4traveler.me",
+      "detail": {
+        "ro": "Tronsonul pietonal are aproximativ 250 de metri. La întoarcere, schimbă sensul pentru a privi profilul străzii către Columna.",
+        "en": "The pedestrian section is around 250 metres long. On your return, look back along the street towards Columna for a different view.",
+        "zh": "步行路段约250米。回程面向科卢姆纳街方向走一次，可以从反方向看整条街的轮廓。"
+      },
+      "placeId": "ChIJ1Z8xoSx9yUAR3Xy0TnJHB8Q",
+      "photoSize": [
+        1070,
+        601
+      ]
+    },
+    {
+      "slug": "opera-ballet-theatre",
+      "kind": "show",
+      "title": {
+        "ro": "Teatrul Național de Operă și Balet „Maria Bieșu”",
+        "en": "Maria Bieșu National Opera and Ballet Theatre",
+        "zh": "玛丽亚·比耶舒国家歌剧与芭蕾舞剧院"
+      },
+      "address": "Bd. Ștefan cel Mare și Sfânt 152",
+      "highlight": {
+        "ro": "Traversează esplanada dinspre bulevard și rezervă o seară pentru operă sau balet, după programul teatrului.",
+        "en": "Cross the forecourt from the boulevard and choose an evening of opera or ballet from the theatre programme.",
+        "zh": "从大街穿过剧院前的广场，再按演出日历选一晚看歌剧或芭蕾。"
+      },
+      "operator": "Teatrul Național de Operă și Balet „Maria Bieșu”",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/teatrul-national-de-opera-si-balet-maria-biesu/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Teatrul_National_de_Opera_si_Balet_%22Maria_Biesu%22%2C_Chisinau%2C_Moldova_Maria_Biesu_Opera_Theatre%2C_Chisinau%2C_Moldova_%2849512942998%29.jpg",
+      "coordinates": [
+        47.0276087,
+        28.8298778
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/teatrul-national-de-opera-si-balet-maria-biesu/",
+      "photo": "/nearby/opera-ballet-theatre.webp",
+      "photoCredit": "Wikimedia Commons",
+      "detail": {
+        "ro": "Instituția de operă și balet a fost înființată în 1957. Dacă rezervi bilete, verifică actele spectacolului, pauzele și limba eventualelor supratitrări.",
+        "en": "The opera and ballet institution was established in 1957. If booking a performance, check the number of acts, intervals and the language of any surtitles.",
+        "zh": "歌剧与芭蕾院团成立于1957年。买票时可查看演出幕数、中场休息安排，以及是否有字幕及其语言。"
+      },
+      "placeId": "ChIJYder1cp9yUARbuTnZyLCzm0",
+      "photoSize": [
+        1400,
+        875
+      ]
+    },
+    {
+      "slug": "national-palace",
+      "kind": "show",
+      "title": {
+        "ro": "Palatul Național „Nicolae Sulac”",
+        "en": "Nicolae Sulac National Palace",
+        "zh": "尼古拉耶·苏拉克国家音乐厅"
+      },
+      "address": "Strada Alexandr Pușkin 21",
+      "highlight": {
+        "ro": "Planifică vizita în jurul unui concert. Clădirea a fost terminată în 1972 ca sală de sesiuni.",
+        "en": "Build the visit around a concert. The building was completed in 1972 as an assembly hall.",
+        "zh": "按想看的音乐会安排行程。这座建筑于1972年落成，最初用作会议厅。"
+      },
+      "operator": "Palatul Național „Nicolae Sulac”",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/palatul-national-nicolae-sulac/",
+      "photoSource": "https://i.simpalsmedia.com/point.md/news/900x900/6b110cf73b6c55c627c25e1d2efdee98.jpg",
+      "coordinates": [
+        47.0225605,
+        28.8314831
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/palatul-national-nicolae-sulac/",
+      "photo": "/nearby/national-palace.webp",
+      "photoCredit": "i.simpalsmedia.com",
+      "detail": {
+        "ro": "Sala găzduiește concerte și festivaluri. Când ai bilet, verifică dacă organizatorul indică o oră de intrare înainte de începerea programului.",
+        "en": "The hall hosts concerts and festivals. After booking, check whether the organiser sets a doors-open time before the published start.",
+        "zh": "这里举办音乐会和节庆演出。买票后再确认开门时间，演出开场和允许进场可能是两个时刻。"
+      },
+      "placeId": "ChIJp6zptzN8yUARBU-dg3r5DTM",
+      "photoSize": [
+        1000,
+        985
+      ]
+    },
+    {
+      "slug": "rose-valley-park",
+      "kind": "park",
+      "title": {
+        "ro": "Parcul Valea Trandafirilor",
+        "en": "Rose Valley Park",
+        "zh": "玫瑰谷公园"
+      },
+      "address": "Strada Valea Trandafirilor, Botanica",
+      "highlight": {
+        "ro": "Urmărește aleile dintre lacuri și alege opririle pe mal înainte de a urca înapoi spre cartierul Botanica.",
+        "en": "Follow the paths between the lakes and choose your waterside stops before heading back uphill towards Botanica.",
+        "zh": "沿湖与湖之间的小路走，先挑好水边停留点，再上坡回博塔尼卡城区。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/valea-trandafirilor/",
+      "photoSource": "https://proiecte.chisinau.md/images/projects/574/574_17658960061.jpg",
+      "coordinates": [
+        47.0019836,
+        28.8520052
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/valea-trandafirilor/",
+      "photo": "/nearby/rose-valley-park.webp",
+      "photoCredit": "proiecte.chisinau.md",
+      "detail": {
+        "ro": "Parcul a fost amenajat în 1968. Pentru un traseu scurt, alege un singur lac și întoarce-te pe aceeași alee; pentru o plimbare mai lungă, continuă spre următorul bazin.",
+        "en": "The park was laid out in 1968. For a short outing, choose one lake and retrace the same path. For a longer walk, continue to the next basin.",
+        "zh": "公园于1968年开始建设。只想短走，就绕一处湖岸后原路返回；想多散一会步，再走向下一片水面。"
+      },
+      "placeId": "ChIJU3eDf6d-yUARg4-KDEkAvA4",
+      "photoSize": [
+        1024,
+        768
+      ]
+    },
+    {
+      "slug": "pushkin-house-museum",
+      "kind": "museum",
+      "title": {
+        "ro": "Casa-muzeu „Aleksandr Pușkin”",
+        "en": "Alexander Pushkin House Museum",
+        "zh": "普希金故居博物馆"
+      },
+      "address": "Strada Anton Pann 19",
+      "highlight": {
+        "ro": "Începe cu locuința poetului și continuă cu expoziția care pune șederea lui la Chișinău în context.",
+        "en": "Start with the poet’s lodgings, then see the exhibition that puts his time in Chișinău in context.",
+        "zh": "先看诗人住过的房间，再看展览如何介绍他在基希讷乌的生活。"
+      },
+      "operator": "Casa-muzeu „Aleksandr Pușkin”",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/casa-muzeu-aleksandr-puskin/",
+      "photoSource": "https://historyfangirl.com/wp-content/uploads/2019/04/DSC_8896-1024x819.jpg",
+      "coordinates": [
+        47.0317701,
+        28.8366273
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/casa-muzeu-aleksandr-puskin/",
+      "photo": "/nearby/pushkin-house-museum.webp",
+      "photoCredit": "historyfangirl.com",
+      "detail": {
+        "ro": "Pușkin a locuit la Chișinău în tinerețe. Merită să compari dimensiunile casei cu amploarea poveștii literare prezentate în expoziție.",
+        "en": "Pushkin lived in Chișinău as a young man. Compare the modest scale of the house with the wider literary story presented in the exhibition.",
+        "zh": "普希金年轻时曾住在基希讷乌。进馆可以从故居的实际尺度，理解展览介绍的那段文学经历。"
+      },
+      "placeId": "ChIJP62iPEt8yUARoK7G3BxNpSU",
+      "photoSize": [
+        1024,
+        819
+      ]
+    },
+    {
+      "slug": "military-history-museum",
+      "kind": "museum",
+      "title": {
+        "ro": "Muzeul de Istorie Militară",
+        "en": "Military History Museum",
+        "zh": "军事历史博物馆"
+      },
+      "address": "Strada Tighina 47",
+      "highlight": {
+        "ro": "Acordă timp fotografiilor și documentelor de epocă. Ele dau context obiectelor și echipamentelor expuse.",
+        "en": "Give the historical photographs and documents time; they put the objects and equipment on display in context.",
+        "zh": "给老照片和文献留点时间，它们能帮助理解旁边展出的实物和装备。"
+      },
+      "operator": "Muzeul de Istorie Militară",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/muzeul-de-istorie-militara/",
+      "photoSource": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/84/9d/61/military-museum.jpg?h=-1&s=1&w=1200",
+      "coordinates": [
+        47.0157044,
+        28.8407149
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/muzeul-de-istorie-militara/",
+      "photo": "/nearby/military-history-museum.webp",
+      "photoCredit": "dynamic-media-cdn.tripadvisor.com",
+      "detail": {
+        "ro": "Expoziția reunește obiecte, imagini și materiale documentare. Dacă ai puțin timp, alege o perioadă și parcurge întâi panourile ei cronologice.",
+        "en": "The exhibition brings together objects, images and documents. If time is short, select one period and begin with its timeline panels.",
+        "zh": "展览汇集实物、影像和文献。时间有限时，可以挑一个历史时期，先读对应展区的年表。"
+      },
+      "placeId": "ChIJtdMg6CR8yUARylBDBWnYQW4",
+      "photoSize": [
+        1200,
+        900
+      ]
+    },
+    {
+      "slug": "eternity-memorial",
+      "kind": "memorial",
+      "title": {
+        "ro": "Complexul Memorial „Eternitate”",
+        "en": "Eternity Memorial Complex",
+        "zh": "永恒纪念建筑群"
+      },
+      "address": "Strada Pantelimon Halippa",
+      "highlight": {
+        "ro": "Pornește de pe aleea axială spre piramida celor cinci baionete și lasă timp pentru inscripțiile de pe traseu.",
+        "en": "Approach the pyramid of five bayonets along the main axis and pause to read the inscriptions on the way.",
+        "zh": "沿中轴步道走向五把刺刀组成的纪念塔，途中停下来读纪念铭文。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/complexul-memorial-eternitate/",
+      "photoSource": "https://www.moldovatravelguide.com/wp-content/uploads/2024/12/Depositphotos_104351582_XL.jpg",
+      "coordinates": [
+        47.0083224,
+        28.8328181
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/complexul-memorial-eternitate/",
+      "photo": "/nearby/eternity-memorial.webp",
+      "photoCredit": "www.moldovatravelguide.com",
+      "detail": {
+        "ro": "Complexul a fost inaugurat în 1975. Pentru a vedea compoziția piramidei, oprește-te întâi pe axa aleii, apoi privește din lateral felul în care elementele încadrează spațiul central.",
+        "en": "The complex opened in 1975. To see the pyramid’s composition, start on the main axis, then shift to one side to see how its elements frame the central space.",
+        "zh": "建筑群于1975年落成。先沿中轴看纪念塔的整体构图，再移到侧面，看各个构件如何围出中心空间。"
+      },
+      "placeId": "ChIJEzqSip1-yUART7jI1B97kfU",
+      "photoSize": [
+        1400,
+        932
+      ]
+    },
+    {
+      "slug": "red-mill",
+      "kind": "facade",
+      "title": {
+        "ro": "Moara Roșie",
+        "en": "Red Mill",
+        "zh": "红磨坊"
+      },
+      "address": "Strada Moara Roșie 5 A/B",
+      "highlight": {
+        "ro": "Privește volumele morii cu aburi din strada Moara Roșie. Reconstrucția de piatră din 1884 avea trei niveluri.",
+        "en": "View the former steam mill from Strada Moara Roșie. Its 1884 stone rebuild had three levels.",
+        "zh": "从红磨坊街观察旧蒸汽磨坊的体量，1884年石砌重建后的建筑共有三层。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/moara-rosie-str-moara-rosie-5-a-b/",
+      "photoSource": "https://i.simpalsmedia.com/content/gallery/original/53836169779991ebab6fc778aa8a8947.jpg",
+      "coordinates": [
+        47.0344811,
+        28.8381226
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/moara-rosie-str-moara-rosie-5-a-b/",
+      "photo": "/nearby/red-mill.webp",
+      "photoCredit": "i.simpalsmedia.com",
+      "detail": {
+        "ro": "Moara a început ca o construcție de lemn, înainte de extinderea din piatră. Privește ferestrele și ritmul nivelurilor din stradă și păstrează distanța față de zonele împrejmuite.",
+        "en": "The mill began as a wooden building before its stone expansion. Look at the windows and the rhythm of its storeys from the street, clear of any fenced area.",
+        "zh": "旧磨坊早期为木结构，后改建为石砌建筑。留在人行道上看窗洞和各层的排列，绕开围挡。"
+      },
+      "photoSize": [
+        1200,
+        899
+      ]
+    },
+    {
+      "slug": "mazarache-church",
+      "kind": "church",
+      "title": {
+        "ro": "Biserica Măzărache",
+        "en": "Măzărache Church",
+        "zh": "默泽拉凯教堂"
+      },
+      "address": "Strada Măzărache 3/5",
+      "highlight": {
+        "ro": "Uită-te la proporțiile compacte ale bisericii consemnate în 1752, apoi compară-le cu bisericile mai târzii din centrul orașului.",
+        "en": "Notice the compact proportions of the church documented in 1752, then compare them with the later churches in the centre.",
+        "zh": "看这座1752年已有记载的教堂紧凑的比例，再和市中心后建的教堂比较。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/biserica-acoperamantul-maicii-domnului-biserica-mazarache-a-1752/",
+      "photoSource": "https://chisinauorasulmeu.com/wp-content/uploads/2016/10/mazarache.jpg",
+      "coordinates": [
+        47.0307357,
+        28.8491855
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/biserica-acoperamantul-maicii-domnului-biserica-mazarache-a-1752/",
+      "photo": "/nearby/mazarache-church.webp",
+      "photoCredit": "chisinauorasulmeu.com",
+      "detail": {
+        "ro": "Biserica păstrează trăsături ale arhitecturii moldovenești medievale. Compară forma acoperișului cu volumele mult mai înalte ale bisericilor de pe bulevard.",
+        "en": "The church preserves features of medieval Moldovan architecture. Compare its roofline with the taller church buildings on the central boulevard.",
+        "zh": "教堂保留了摩尔达维亚中世纪建筑的一些特征。看看它的屋顶轮廓，再和市中心大街上更高的教堂对比。"
+      },
+      "placeId": "ChIJQ7mESU98yUAR5SejW7tktc8",
+      "photoSize": [
+        936,
+        623
+      ]
+    },
+    {
+      "slug": "ciuflea-monastery",
+      "kind": "church",
+      "title": {
+        "ro": "Mănăstirea Ciuflea",
+        "en": "Ciuflea Monastery",
+        "zh": "丘夫莱亚修道院"
+      },
+      "address": "Strada Ciuflea 12",
+      "highlight": {
+        "ro": "Oprește-te în curte pentru o vedere de ansamblu asupra cupolelor aurite și a zidurilor de piatră albă.",
+        "en": "Pause in the courtyard for an overall view of the gilded domes and white stone walls.",
+        "zh": "在院内停一步，从整体看金色穹顶与浅色石墙的组合。"
+      },
+      "operator": "Mănăstirea Ciuflea",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/ciuflea/",
+      "photoSource": "https://historyfangirl.com/wp-content/uploads/2019/04/Ciuflea_Monastery_Chi%C8%99in%C4%83u-1024x736.jpg",
+      "coordinates": [
+        47.0127243,
+        28.8470808
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/ciuflea/",
+      "photo": "/nearby/ciuflea-monastery.webp",
+      "photoCredit": "historyfangirl.com",
+      "detail": {
+        "ro": "Biserica a fost ridicată la inițiativa fraților Teodor și Anastasie Ciufli. Din curte, caută un unghi care arată cupolele grupate deasupra corpului bisericii.",
+        "en": "The church was built at the initiative of brothers Teodor and Anastasie Ciufli. From the courtyard, look for an angle that shows the domes grouped above the main body.",
+        "zh": "教堂由特奥多尔和阿纳斯塔谢·丘夫利兄弟倡建。从院里换几个角度，能看清主体建筑上方成组排列的穹顶。"
+      },
+      "visit": "https://ciuflea.md/contacte/",
+      "placeId": "ChIJ0fv2iyJ8yUARpsLvqTIcJIw",
+      "photoSize": [
+        1024,
+        736
+      ]
+    },
+    {
+      "slug": "saint-theodora-church",
+      "kind": "church",
+      "title": {
+        "ro": "Biserica Sfânta Teodora de la Sihla",
+        "en": "Saint Theodora of Sihla Church",
+        "zh": "锡赫拉圣狄奥多拉教堂"
+      },
+      "address": "Strada Alexandr Pușkin 20A",
+      "highlight": {
+        "ro": "Privește fațada fostei capele a gimnaziului de fete, proiectată de Alexandru Bernardazzi în stil bizantin.",
+        "en": "Look at the façade of the former girls’ school chapel, designed by Alexandru Bernardazzi in a Byzantine style.",
+        "zh": "留意旧女子学校礼拜堂的正面，建筑师贝尔纳达齐在这里采用了拜占庭风格。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/sf-cuvioasa-teodora-de-la-sihla-a-1895/",
+      "photoSource": "https://chisinauorasulmeu.com/wp-content/uploads/2022/03/biserica-sf-cuvioasa-teodora-de-la-sihla.jpg",
+      "coordinates": [
+        47.0208573,
+        28.8303642
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/sf-cuvioasa-teodora-de-la-sihla-a-1895/",
+      "photo": "/nearby/saint-theodora-church.webp",
+      "photoCredit": "chisinauorasulmeu.com",
+      "detail": {
+        "ro": "Capela școlii a fost construită în 1895. Privește mai întâi fațada în ansamblu, apoi urmărește arcadele și îmbinarea volumelor peste intrare.",
+        "en": "The school chapel was built in 1895. Take in the complete façade first, then follow the arches and how the volumes meet above the entrance.",
+        "zh": "学校礼拜堂建于1895年。先看完整的外立面，再追踪入口上方的拱券和建筑体量之间的连接。"
+      },
+      "placeId": "ChIJp0OGFzJ8yUARBAcuNebHI-0",
+      "photoSize": [
+        980,
+        734
+      ]
+    },
+    {
+      "slug": "divine-providence-cathedral",
+      "kind": "church",
+      "title": {
+        "ro": "Catedrala Romano-Catolică Providența Divină",
+        "en": "Divine Providence Cathedral",
+        "zh": "天佑罗马天主教主教座堂"
+      },
+      "address": "Strada Mitropolit Dosoftei 85",
+      "highlight": {
+        "ro": "Începe de pe trotuarul străzii Dosoftei. Citește în fațadă istoria comunității catolice care a ridicat biserica în 1840.",
+        "en": "Start from the Dosoftei Street pavement. The façade is a starting point for the story of the Catholic community that built the church in 1840.",
+        "zh": "先从多索夫泰街人行道看正面，再了解当地天主教社群如何在1840年修建这座教堂。"
+      },
+      "operator": "Episcopia Romano-Catolică de Chișinău",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/catedrala-romano-catolica-providenta-divina-a-1840/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Divine_Providence%2C_Chi%C5%9Fin%C4%83u.jpg",
+      "coordinates": [
+        47.0290814,
+        28.8292592
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/catedrala-romano-catolica-providenta-divina-a-1840/",
+      "photo": "/nearby/divine-providence-cathedral.webp",
+      "photoCredit": "Wikimedia Commons",
+      "detail": {
+        "ro": "Comunitatea catolică locală de la începuturile bisericii era formată în mare parte din polonezi. Pentru un cadru al fațadei, caută un punct drept în fața intrării de pe Dosoftei.",
+        "en": "The early Catholic congregation was largely Polish. For a photograph of the façade, look for a head-on angle from Dosoftei Street.",
+        "zh": "建堂初期的本地天主教社群以波兰人为主。拍外观时，可在多索夫泰街上找与入口正对的角度。"
+      },
+      "placeId": "ChIJBzjcksp9yUARMQ1vudBrDKo",
+      "photoSize": [
+        848,
+        683
+      ]
+    },
+    {
+      "slug": "saint-panteleimon-church",
+      "kind": "church",
+      "title": {
+        "ro": "Biserica Sfântul Pantelimon",
+        "en": "Saint Panteleimon Church",
+        "zh": "圣潘捷列伊蒙教堂"
+      },
+      "address": "Strada Vlaicu Pârcălab 44",
+      "highlight": {
+        "ro": "Caută silueta bisericii ctitorite de frații Sinadino și compară arcele din fațadă cu cele ale Sfintei Teodora.",
+        "en": "Look for the silhouette of the church founded by the Sinadino brothers, then compare its façade arches with Saint Theodora’s.",
+        "zh": "找出西纳迪诺兄弟所建教堂的轮廓，再把正面的拱券与圣狄奥多拉教堂比较。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/biserica-sf-mare-mucenic-pantelimon-a-1891/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Biserica_Sf%C3%A2ntul_Pantelimon_din_Chi%C8%99in%C4%83u_11.11.2023.jpg",
+      "coordinates": [
+        47.0206458,
+        28.8327706
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/biserica-sf-mare-mucenic-pantelimon-a-1891/",
+      "detail": {
+        "ro": "Ctitorii au ales numele Sfântului Pantelimon în legătură cu familia Sinadino. Pe Vlaicu Pârcălab, folosește distanța de pe trotuar pentru a vedea corpul bisericii înainte de portal.",
+        "en": "The dedication to Saint Panteleimon is connected with the Sinadino family. On Vlaicu Pârcălab, stand back on the pavement to see the full form before looking at the entrance.",
+        "zh": "圣潘捷列伊蒙的堂名与西纳迪诺家族有关。沿弗拉伊库·珀尔卡拉布街到访时，在人行道稍站远一些，先看教堂轮廓，再看入口。"
+      },
+      "photo": "/nearby/saint-panteleimon-church.webp",
+      "photoCredit": "G777KJ / Wikimedia Commons",
+      "photoSize": [
+        960,
+        540
+      ]
+    },
+    {
+      "slug": "saint-nicholas-church",
+      "kind": "church",
+      "title": {
+        "ro": "Biserica Sfântul Ierarh Nicolae",
+        "en": "Saint Nicholas Church",
+        "zh": "圣尼古拉教堂"
+      },
+      "address": "Bd. Ștefan cel Mare și Sfânt",
+      "highlight": {
+        "ro": "Privește pe rând turnul și portalul bisericii începute în 1901 după proiectul arhitectului Vladimir Țîganco.",
+        "en": "Look in turn at the tower and entrance of the church begun in 1901 to Vladimir Țîganco’s design.",
+        "zh": "逐一看塔楼与入口，这座教堂按弗拉基米尔·齐甘科的设计于1901年开建。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/sf-nicolae/",
+      "photoSource": "https://chisinauorasulmeu.com/wp-content/uploads/2022/03/biserica-sf-nicolae.jpg",
+      "coordinates": [
+        47.0329754,
+        28.8204898
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/sf-nicolae/",
+      "photo": "/nearby/saint-nicholas-church.webp",
+      "photoCredit": "chisinauorasulmeu.com",
+      "detail": {
+        "ro": "Numele amintește de primul ctitor, Nicolae Ivanov. Într-un traseu arhitectural, pune biserica alături de Catedrala Schimbarea la Față, de pe același bulevard.",
+        "en": "The name recalls founding patron Nicholas Ivanov. On an architecture walk, pair the church with the Transfiguration Cathedral on the same boulevard.",
+        "zh": "教堂名纪念早期捐建人尼古拉·伊万诺夫。若沿大街看建筑，可以再去同一条路上的显圣容主教座堂。"
+      },
+      "photoSize": [
+        580,
+        586
+      ]
+    },
+    {
+      "slug": "transfiguration-cathedral",
+      "kind": "church",
+      "title": {
+        "ro": "Catedrala Schimbarea la Față a Mântuitorului",
+        "en": "Transfiguration Cathedral",
+        "zh": "显圣容主教座堂"
+      },
+      "address": "Bd. Ștefan cel Mare și Sfânt 164A",
+      "highlight": {
+        "ro": "Urmărește volumele fostei capele a gimnaziului. Oprirea arată cum arhitectura școlară și cea religioasă se întâlneau în vechiul oraș.",
+        "en": "Look at the volumes of the former school chapel to see how educational and religious architecture overlapped in the old city.",
+        "zh": "观察这座前学校礼拜堂的建筑体量，理解旧城的学校和宗教建筑如何结合。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/catedrala-schimbarea-la-fata-a-mantuitorului/",
+      "photoSource": "https://religiana.com/web/sites/default/files/styles/hero_image/public/images/2024-07/Biserica%20Schimbarea%20la%20Fa%C8%9B%C4%83%20Chi%C8%99in%C4%83u%20Rodion%20Gavriloi.jpg?itok=qlmkC0Gl",
+      "coordinates": [
+        47.0298929,
+        28.8255782
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/catedrala-schimbarea-la-fata-a-mantuitorului/",
+      "photo": "/nearby/transfiguration-cathedral.webp",
+      "photoCredit": "religiana.com",
+      "detail": {
+        "ro": "Construită la cumpăna secolelor al XIX-lea și al XX-lea, fosta capelă școlară este astăzi lăcaș de cult. Lasă liberă intrarea atunci când fotografiezi portalul.",
+        "en": "Built around the turn of the twentieth century, the former school chapel is now a place of worship. Keep the entrance clear while photographing the portal.",
+        "zh": "这座原学校礼拜堂建于19世纪末至20世纪初，如今仍为宗教场所。取景时给入口留出通道。"
+      },
+      "photoSize": [
+        1024,
+        576
+      ]
+    },
+    {
+      "slug": "alunelul-park",
+      "kind": "park",
+      "title": {
+        "ro": "Parcul Alunelul",
+        "en": "Alunelul Park",
+        "zh": "阿卢内卢尔公园"
+      },
+      "address": "Calea Ieșilor, Buiucani",
+      "highlight": {
+        "ro": "Fă o plimbare scurtă pe aleile din Buiucani și citește memorialul care amintește de fostul cimitir evreiesc.",
+        "en": "Take a short walk along the Buiucani park paths and read the memorial recalling the former Jewish cemetery.",
+        "zh": "在布尤卡尼城区的园内小径散步，顺路读一读介绍原犹太墓地的纪念碑。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/parcul-alunelul/",
+      "photoSource": "https://static.locals.md/2021/05/alunel-fontan-chisinau-locals-cc7.jpg",
+      "coordinates": [
+        47.0374535,
+        28.8049356
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/parcul-alunelul/",
+      "photo": "/nearby/alunelul-park.webp",
+      "photoCredit": "static.locals.md",
+      "detail": {
+        "ro": "Amenajat în 1958, parcul ocupă o parte din terenul fostului cimitir evreiesc. Programează o oprire la memorial înainte de a continua plimbarea prin parc.",
+        "en": "Laid out in 1958, the park occupies part of a former Jewish cemetery. Allow a stop at the memorial before continuing through the park.",
+        "zh": "公园建于1958年，部分用地原为犹太墓地。散步时可以先把纪念碑列为一个停留点，然后继续逛园子。"
+      },
+      "placeId": "ChIJ7QR7sOp9yUAR9p7s6Qv_Jrw",
+      "photoSize": [
+        870,
+        653
+      ]
+    },
+    {
+      "slug": "la-izvor-park",
+      "kind": "park",
+      "title": {
+        "ro": "Parcul La Izvor",
+        "en": "La Izvor Park",
+        "zh": "拉伊兹沃尔公园"
+      },
+      "address": "Calea Ieșilor, Buiucani",
+      "highlight": {
+        "ro": "Leagă într-o singură plimbare malurile lacurilor de pe Calea Ieșilor și păstrează timp pentru întoarcere.",
+        "en": "Link the lakes along Calea Ieșilor in one walk and allow time for the return leg.",
+        "zh": "把耶希洛尔路一带的湖岸串成一条散步线路，出发前给回程留出时间。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/parcul-la-izvor/",
+      "photoSource": "https://noi.md/uploads/images/Day_report/2023_08_03/img_695252_0497436001691067714.jpg",
+      "coordinates": [
+        47.0442582,
+        28.788726
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/parcul-la-izvor/",
+      "photo": "/nearby/la-izvor-park.webp",
+      "photoCredit": "noi.md",
+      "detail": {
+        "ro": "Parcul a fost amenajat în 1972 în vestul orașului. Pentru o oprire scurtă, alege o singură porțiune de mal și fixează un punct de întoarcere înainte de a continua spre următorul lac.",
+        "en": "The park was laid out in 1972 in the city’s west. For a short outing, pick one stretch of shoreline and set a turnaround point before going on to another lake.",
+        "zh": "公园于1972年建于城市西部。只打算短游时，先挑一段湖岸并设好折返点，不必一路走到下一片湖。"
+      },
+      "placeId": "ChIJIQx_Yox9yUAR3bYdfDChf8E",
+      "photoSize": [
+        1200,
+        899
+      ]
+    },
+    {
+      "slug": "botanical-garden",
+      "kind": "garden",
+      "title": {
+        "ro": "Grădina Botanică Națională „Alexandru Ciubotaru”",
+        "en": "Alexandru Ciubotaru National Botanical Garden",
+        "zh": "亚历山德鲁·丘博塔鲁国家植物园"
+      },
+      "address": "Strada Pădurii 18",
+      "highlight": {
+        "ro": "Alege colecțiile în funcție de anotimp și urmărește etichetele plantelor. Grădina botanică se află în Botanica, lângă Porțile Orașului.",
+        "en": "Choose collections by season and read the plant labels. The botanical garden is in Botanica near the City Gates.",
+        "zh": "按季节挑选园内的植物区，沿途读植物标签。这里位于博塔尼卡城区，靠近城市之门。"
+      },
+      "operator": "Grădina Botanică Națională „Alexandru Ciubotaru”",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/gradina-botanica/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Botanical_Garden_in_Chisinau.jpg",
+      "coordinates": [
+        46.9762302,
+        28.8777093
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/gradina-botanica/",
+      "photo": "/nearby/botanical-garden.webp",
+      "photoCredit": "Wikimedia Commons",
+      "detail": {
+        "ro": "Grădina are și un rol de cercetare botanică. Fă o fotografie cu eticheta după fiecare prim-plan al unei plante pe care vrei să o identifici mai târziu.",
+        "en": "The garden also has a botanical research role. Follow each plant close-up with a photo of the label if you want to identify it later.",
+        "zh": "植物园也承担植物研究工作。遇到想认识的植物，可以近拍一张，再拍下标签，回去就容易对照。"
+      },
+      "placeId": "ChIJIyseYGt5yUARNmjGDDjk-Is",
+      "photoSize": [
+        1400,
+        1038
+      ]
+    },
+    {
+      "slug": "village-museum",
+      "kind": "museum",
+      "title": {
+        "ro": "Muzeul Satului",
+        "en": "Village Museum",
+        "zh": "乡村露天博物馆"
+      },
+      "address": "Sectorul Botanica, lângă Porțile Orașului",
+      "highlight": {
+        "ro": "Mergi spre biserica de lemn de la Hirișeni și urmărește cum sunt îmbinate grinzile. Lasă timp pentru drumul de întoarcere spre Porțile Orașului.",
+        "en": "Head towards the wooden church from Hirișeni and look at how its beams join. Leave time to walk back towards the City Gates.",
+        "zh": "先走到从希里谢尼迁来的木教堂，观察木梁拼接，再预留时间步行返回城市之门一带。"
+      },
+      "operator": "Muzeul Satului",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/muzeul-satului/",
+      "photoSource": "https://d37rmf1ynyg9aw.cloudfront.net/fit-in/1280x1280/data/v4/resources/images/de1d2a96-9d9c-4ae0-89c7-c5a9f33b1db2.jpg",
+      "coordinates": [
+        46.972289400065,
+        28.874862668262
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/muzeul-satului/",
+      "photo": "/nearby/village-museum.webp",
+      "photoCredit": "d37rmf1ynyg9aw.cloudfront.net",
+      "detail": {
+        "ro": "Muzeul în aer liber a fost înființat în 1991. Încadrează peretele și streașina împreună pentru a observa tehnica de construcție din lemn.",
+        "en": "The open-air museum was established in 1991. Frame the wooden wall and eaves together to see how the building was put together.",
+        "zh": "露天博物馆成立于1991年。把木墙和屋檐拍进同一画面，回看时更容易辨认木构做法。"
+      },
+      "photoSize": [
+        1280,
+        1014
+      ]
+    },
+    {
+      "slug": "mihai-eminescu-theatre",
+      "kind": "show",
+      "title": {
+        "ro": "Teatrul Național „Mihai Eminescu”",
+        "en": "Mihai Eminescu National Theatre",
+        "zh": "米哈伊·埃米内斯库国家剧院"
+      },
+      "address": "Bd. Ștefan cel Mare și Sfânt 79",
+      "highlight": {
+        "ro": "Combină fațada teatrului cu Sala cu Orgă de alături sau alege o piesă de teatru din repertoriul serii.",
+        "en": "Pair the theatre façade with the Organ Hall nearby or choose a play from the evening programme.",
+        "zh": "可以把剧院外观和邻近的管风琴音乐厅连着看，也可以按晚间剧目买票观剧。"
+      },
+      "operator": "Teatrul Național „Mihai Eminescu”",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/teatrul-national-mihai-eminescu/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Teatrul_Na%C8%9Bional_%E2%80%9EMihai_Eminescu%E2%80%9D._Foto_1.jpg",
+      "coordinates": [
+        47.0215694,
+        28.8359806
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/teatrul-national-mihai-eminescu/",
+      "photo": "/nearby/mihai-eminescu-theatre.webp",
+      "photoCredit": "Wikimedia Commons",
+      "detail": {
+        "ro": "Instituția datează din 1921. Dacă îți este mai comod să explorezi ziua, oprește-te la fațadă și folosește anunțurile teatrului pentru a alege o seară de spectacol.",
+        "en": "The institution dates to 1921. If exploring by day, stop at the façade and check the theatre’s announcements to pick an evening performance.",
+        "zh": "剧院创立于1921年。若白天逛到这里，可以先看外观，再用剧院公告选一晚看现场演出。"
+      },
+      "placeId": "ChIJKacQGzF8yUAREr5hLyW3xVc",
+      "photoSize": [
+        1400,
+        788
+      ]
+    },
+    {
+      "slug": "satiricus-theatre",
+      "kind": "show",
+      "title": {
+        "ro": "Teatrul Național „Satiricus Ion Luca Caragiale”",
+        "en": "Satiricus Ion Luca Caragiale Theatre",
+        "zh": "萨蒂里库斯戏剧院"
+      },
+      "address": "Strada Mihai Eminescu 55",
+      "highlight": {
+        "ro": "Caută o comedie sau o satiră în program și citește sinopsisul înainte de a alege locurile.",
+        "en": "Look for a comedy or satire on the programme and read its synopsis before selecting seats.",
+        "zh": "在节目单里找一部喜剧或讽刺剧，选座前先读剧情简介。"
+      },
+      "operator": "Teatrul Național „Satiricus Ion Luca Caragiale”",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/teatrul-satiricus-ion-luca-caragiale/",
+      "photoSource": "https://noi.md/uploads/newsthumbs/760_500/2024_03_06/735082.webp",
+      "coordinates": [
+        47.0231273,
+        28.8380388
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/teatrul-satiricus-ion-luca-caragiale/",
+      "photo": "/nearby/satiricus-theatre.webp",
+      "photoCredit": "noi.md",
+      "detail": {
+        "ro": "Teatrul a fost înființat în 1990 la inițiativa lui Sandu Grecu. Rezervă în funcție de piesă și distribuție, deoarece repertoriul se schimbă între seri.",
+        "en": "The theatre was founded in 1990 on Sandu Grecu’s initiative. Book by play and cast, since the repertoire changes from evening to evening.",
+        "zh": "剧院由桑杜·格雷库于1990年发起创立。每晚节目不同，订票时可一起看剧目和演员阵容。"
+      },
+      "placeId": "ChIJFcY61DZ8yUARN-ComNI34AE",
+      "photoSize": [
+        760,
+        500
+      ]
+    },
+    {
+      "slug": "licurici-puppet-theatre",
+      "kind": "show",
+      "title": {
+        "ro": "Teatrul Republican de Păpuși „Licurici”",
+        "en": "Licurici Puppet Theatre",
+        "zh": "萤火虫木偶剧院"
+      },
+      "address": "Strada 31 August 1989 121",
+      "highlight": {
+        "ro": "Alege spectacolul după vârsta copilului și durata reprezentației. Teatrul de păpuși funcționează din 1945.",
+        "en": "Choose a show by age range and running time. The puppet theatre dates back to 1945.",
+        "zh": "按孩子年龄和演出时长选节目，这家木偶剧院始于1945年。"
+      },
+      "operator": "Teatrul Republican de Păpuși „Licurici”",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/teatrul-licurici/",
+      "photoSource": "https://d37rmf1ynyg9aw.cloudfront.net/fit-in/1280x1280/data/v4/resources/images/5c538d42-96eb-4ef4-b6d8-8f31085af7c6.jpg",
+      "coordinates": [
+        47.0222141,
+        28.8291562
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/teatrul-licurici/",
+      "photo": "/nearby/licurici-puppet-theatre.webp",
+      "photoCredit": "d37rmf1ynyg9aw.cloudfront.net",
+      "detail": {
+        "ro": "Prima producție a teatrului a fost „Foișorul”, după S. Marșak. Dacă vii cu copii mici, întreabă și dacă reprezentația are pauză.",
+        "en": "The company’s first production was The Gazebo, after S. Marshak. With young children, ask whether the performance has an interval.",
+        "zh": "剧团首演是改编自萨穆伊尔·马尔沙克作品的《凉亭》。带幼儿看演出时，可顺便确认是否有中场休息。"
+      },
+      "placeId": "ChIJdYRUUTJ8yUARSkH1xvkQ5J4",
+      "photoSize": [
+        1280,
+        800
+      ]
+    },
+    {
+      "slug": "chekhov-theatre",
+      "kind": "show",
+      "title": {
+        "ro": "Teatrul Dramatic Rus de Stat „A. P. Cehov”",
+        "en": "A. P. Chekhov State Drama Theatre",
+        "zh": "契诃夫国立俄语话剧院"
+      },
+      "address": "Strada Vlaicu Pârcălab 75",
+      "highlight": {
+        "ro": "Verifică limba piesei și durata ei înainte de rezervare. Trupa s-a mutat la Chișinău în 1940.",
+        "en": "Check the language and running time before booking. The company moved to Chișinău in 1940.",
+        "zh": "订票前先看演出语言与时长。剧团于1940年迁至基希讷乌。"
+      },
+      "operator": "Teatrul Dramatic Rus de Stat „A. P. Cehov”",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/teatrul-dramatic-rus-de-stat-a-p-cehov/",
+      "photoSource": "https://avatars.mds.yandex.net/get-altay/15249330/2a000001945b3bffc377a44dacfe139742aa/XXL_height",
+      "coordinates": [
+        47.0245955,
+        28.8376913
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/teatrul-dramatic-rus-de-stat-a-p-cehov/",
+      "photo": "/nearby/chekhov-theatre.webp",
+      "photoCredit": "avatars.mds.yandex.net",
+      "detail": {
+        "ro": "Trupa a început la Tiraspol în 1934. Dacă urmărești o piesă după Cehov sau alt autor cunoscut, citește înainte sinopsisul montării din program.",
+        "en": "The company started in Tiraspol in 1934. For a production of Chekhov or another familiar playwright, read the synopsis for this staging beforehand.",
+        "zh": "剧团1934年创始于蒂拉斯波尔。如果选了契诃夫或其他熟悉作家的作品，先读本次改编的剧情简介。"
+      },
+      "placeId": "ChIJV-_ykzZ8yUAR9g90yulQXws",
+      "photoSize": [
+        1024,
+        683
+      ]
+    },
+    {
+      "slug": "brancusi-exhibition-centre",
+      "kind": "museum",
+      "title": {
+        "ro": "Centrul Expozițional „Constantin Brâncuși”",
+        "en": "Constantin Brâncuși Exhibition Centre",
+        "zh": "康斯坦丁·布朗库西展览中心"
+      },
+      "address": "Bd. Ștefan cel Mare și Sfânt 3",
+      "highlight": {
+        "ro": "Alege vizita după expoziția temporară și caută în săli contrastul dintre pictură, grafică și artă decorativă.",
+        "en": "Plan around the temporary exhibition and look for contrasts across painting, graphic work and decorative art.",
+        "zh": "按当期临展安排到访，进展厅后留意绘画、平面作品和装饰艺术之间的对照。"
+      },
+      "operator": "Uniunea Artiștilor Plastici din Republica Moldova",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/centrul-de-arta-constantin-brancusi/",
+      "photoSource": "https://d37rmf1ynyg9aw.cloudfront.net/fit-in/1280x1280/data/v4/resources/images/08aa658c-f2d9-48be-be0a-554610b6ffb9.jpg",
+      "coordinates": [
+        47.0141543,
+        28.8472655
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/centrul-de-arta-constantin-brancusi/",
+      "photo": "/nearby/brancusi-exhibition-centre.webp",
+      "photoCredit": "d37rmf1ynyg9aw.cloudfront.net",
+      "detail": {
+        "ro": "Centrul prezintă expoziții ale Uniunii Artiștilor Plastici. Pentru o vizită scurtă, caută mai întâi lista expozanților și alege o sală sau un mediu artistic.",
+        "en": "The centre presents exhibitions by the Union of Visual Artists. For a short visit, start with the exhibitor list and focus on one room or artistic medium.",
+        "zh": "展览中心展示摩尔多瓦造型艺术家联盟的作品。时间紧时先看参展名单，挑一个展厅或一种艺术媒介重点看。"
+      },
+      "visit": "https://arta.md/en/brancusi",
+      "placeId": "ChIJ1zMvxSJ8yUARoLrr2JHfask",
+      "photoSize": [
+        1280,
+        853
+      ]
+    },
+    {
+      "slug": "train-of-pain-memorial",
+      "kind": "memorial",
+      "title": {
+        "ro": "Monumentul „Trenul Durerii”",
+        "en": "Train of Pain Memorial",
+        "zh": "苦难列车纪念碑"
+      },
+      "address": "Piața Gării",
+      "highlight": {
+        "ro": "Privește grupul sculptural din piața gării după ce citești despre deportările din 1941, 1949 și 1951.",
+        "en": "Look at the sculptural group on the station square after reading about the 1941, 1949 and 1951 deportations.",
+        "zh": "先了解1941、1949和1951年的三次驱逐，再到车站广场看这组纪念雕塑。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/monumentul-in-memoria-victimelor-deportarilor-regimului-comunist-sau-trenul-durerii/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Train_of_Pain_-_The_Memorial_to_Victims_of_Stalinist_repression.jpg",
+      "coordinates": [
+        47.01204,
+        28.85851
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/monumentul-in-memoria-victimelor-deportarilor-regimului-comunist-sau-trenul-durerii/",
+      "photo": "/nearby/train-of-pain-memorial.webp",
+      "photoCredit": "Wikimedia Commons",
+      "detail": {
+        "ro": "Grupul de bronz realizat de Iurie Platon a fost inaugurat în 2013. Privește-l și din lateral pentru a distinge succesiunea figurilor.",
+        "en": "Iurie Platon’s bronze sculpture was unveiled in 2013. Look along its side to see how the figures follow one another.",
+        "zh": "尤里耶·普拉顿创作的青铜雕塑于2013年揭幕。从侧面也看一次，能辨认其中依次排列的人物。"
+      },
+      "photoSize": [
+        1400,
+        1050
+      ]
+    },
+    {
+      "slug": "resurrection-chapel",
+      "kind": "church",
+      "title": {
+        "ro": "Capela Învierea Mântuitorului",
+        "en": "Chapel of the Resurrection of the Savior",
+        "zh": "救世主复活礼拜堂"
+      },
+      "address": "Strada Valea Trandafirilor 11, Cimitirul Armenesc",
+      "highlight": {
+        "ro": "Caută capela apostolică armeană în cimitir și acordă timp detaliilor sale din piatră, cu respect pentru loc.",
+        "en": "Look for the Armenian Apostolic chapel inside the cemetery and take time to see its stone details quietly.",
+        "zh": "在墓园里找到这座亚美尼亚使徒教会礼拜堂，安静地看石砌细部。"
+      },
+      "operator": "Biserica Apostolică Armeană",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/capela-invierea-mantuitorului/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:AIRM_-_Capela_%C3%8Envierea_M%C3%A2ntuitorului_din_Chi%C8%99in%C4%83u_-_martie_2012_-_576106762414081.jpg",
+      "coordinates": [
+        47.0026594,
+        28.8532242
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/capela-invierea-mantuitorului/",
+      "photo": "/nearby/resurrection-chapel.webp",
+      "photoCredit": "Wikimedia Commons",
+      "detail": {
+        "ro": "Capela din 1916 are plan cruciform și o absidă poligonală. Dacă aleile sunt deschise, privește din lateral pentru a înțelege mai bine forma clădirii.",
+        "en": "The 1916 chapel has a cross-shaped plan and polygonal apse. If the paths are open, take a side view to understand the building’s form.",
+        "zh": "这座1916年的礼拜堂采用十字形平面，有多边形后殿。若墓园步道开放，可走到侧面辨认它的平面与体量。"
+      },
+      "photoSize": [
+        450,
+        600
+      ]
+    },
+    {
+      "slug": "parliament-building",
+      "kind": "facade",
+      "title": {
+        "ro": "Parlamentul Republicii Moldova",
+        "en": "Moldovan Parliament Building",
+        "zh": "摩尔多瓦议会大楼"
+      },
+      "address": "Bd. Ștefan cel Mare și Sfânt 105",
+      "highlight": {
+        "ro": "Privește clădirea de pe bulevard pentru a distinge forma de carte deschisă a celor două aripi.",
+        "en": "View the building from the boulevard to pick out the open-book form of its wings.",
+        "zh": "从大街取景，辨认大楼两翼构成的展开书本形状。"
+      },
+      "operator": "Parlamentul Republicii Moldova",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/cladirea-parlamentului-republicii-moldova-bd-stefan-cel-mare-si-sfant-105/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Parlamento%2C_Chisin%C3%A1u%2C_Moldavia%2C_2023-11-03%2C_DD_48-50_HDR.jpg",
+      "coordinates": [
+        47.0272282,
+        28.8263789
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/cladirea-parlamentului-republicii-moldova-bd-stefan-cel-mare-si-sfant-105/",
+      "photo": "/nearby/parliament-building.webp",
+      "photoCredit": "Wikimedia Commons",
+      "detail": {
+        "ro": "Construcția datează din 1976–1979 și a avut inițial rol administrativ pentru partidul comunist. Pentru exterior, păstrează traseul pe trotuarul bulevardului.",
+        "en": "Built between 1976 and 1979, the building originally served as a Communist Party administrative headquarters. Use the boulevard pavement for the exterior view.",
+        "zh": "大楼建于1976至1979年，最初用作共产党行政办公楼。看外观时沿大街人行道走即可。"
+      },
+      "placeId": "ChIJG59Ybct9yUARD4M7EpqMqp4",
+      "photoSize": [
+        1280,
+        636
+      ]
+    },
+    {
+      "slug": "ion-doina-monument",
+      "kind": "memorial",
+      "title": {
+        "ro": "Monumentul Ion și Doina Aldea-Teodorovici",
+        "en": "Ion and Doina Aldea-Teodorovici Monument",
+        "zh": "伊翁与多伊娜·阿尔代亚-泰奥多罗维奇纪念碑"
+      },
+      "address": "Strada Alexei Mateevici, intrarea în Valea Morilor",
+      "highlight": {
+        "ro": "Oprește-te la monumentul „Recviemul dragostei” înainte de coborârea spre parc. Ansamblul a fost inaugurat în 1999 în memoria celor doi muzicieni.",
+        "en": "Pause at the Requiem for Love monument before going down to the park. It was unveiled in 1999 in memory of the two musicians.",
+        "zh": "下坡进公园前，先在《爱的安魂曲》纪念碑停留。雕塑于1999年揭幕，纪念这两位音乐家。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/monumentul-lui-ion-si-doina-aldea-teodorovici/",
+      "photoSource": "https://proiecte.chisinau.md/images/projects/268/268_17631355073.jpg",
+      "coordinates": [
+        47.0182448,
+        28.8223368
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/monumentul-lui-ion-si-doina-aldea-teodorovici/",
+      "photo": "/nearby/ion-doina-monument.webp",
+      "photoCredit": "proiecte.chisinau.md",
+      "detail": {
+        "ro": "Reperul se află vizavi de Universitatea de Stat, înainte de coborârea la parc. Citește întâi inscripția, apoi caută în sculptură tema celor două inimi.",
+        "en": "The monument is opposite Moldova State University, before the descent to the park. Read the inscription, then find the paired-hearts theme in the sculpture.",
+        "zh": "纪念碑在摩尔多瓦国立大学对面、下坡进园之前。先读铭文，再从雕塑里找出相依的双心主题。"
+      },
+      "placeId": "ChIJISOD6Sx8yUAR-aGB-4KzCt4",
+      "photoSize": [
+        641,
+        481
+      ]
+    }
+  ],
+  "existing": [
+    {
+      "slug": "chisinau-water-tower",
+      "kind": "museum",
+      "title": {
+        "ro": "Turnul de Apă — Muzeul orașului Chișinău",
+        "en": "Water Tower — Chișinău City Museum",
+        "zh": "水塔与基希讷乌城市博物馆"
+      },
+      "address": "Strada Alexei Mateevici 60A",
+      "highlight": {
+        "ro": "Pornește de la intrarea de sus a parcului, pe Alexei Mateevici. În muzeu, urmărește legătura dintre turn și prima rețea de apă a orașului.",
+        "en": "Start from the upper park entrance on Alexei Mateevici. Inside, look for the link between the tower and the city’s early water supply.",
+        "zh": "从公园位于阿列克谢·马泰耶维奇街的上方入口出发。进馆后留意这座水塔与城市早期供水系统的关系。"
+      },
+      "operator": "Muzeul orașului Chișinău",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/muzeul-orasului-chisinau/",
+      "photoSource": "https://www.gidelimmi.com/blog-uploads/2025/10/su-kulesi-water-tower.webp",
+      "coordinates": [
+        47.0193078,
+        28.8224708
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/muzeul-orasului-chisinau/",
+      "photo": "/nearby/chisinau-water-tower.webp",
+      "photoCredit": "www.gidelimmi.com",
+      "placeId": "ChIJ_1hTJi18yUARuU8WN2Yzv7U",
+      "photoSize": [
+        1200,
+        628
+      ]
+    },
+    {
+      "slug": "ethnography-museum",
+      "kind": "museum",
+      "title": {
+        "ro": "Muzeul Național de Etnografie și Istorie Naturală",
+        "en": "National Museum of Ethnography and Natural History",
+        "zh": "国家民族志与自然历史博物馆"
+      },
+      "address": "Strada Mihail Kogălniceanu 82",
+      "highlight": {
+        "ro": "Privește exteriorul decorat și împarte timpul între expozițiile de cultură populară și cele de istorie naturală.",
+        "en": "Look at the decorated exterior, then divide your time between folk culture and natural history displays.",
+        "zh": "先看外立面的装饰，再分配时间参观民俗文化与自然历史展区。"
+      },
+      "operator": "Muzeul Național de Etnografie și Istorie Naturală",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/muzeul-national-de-etnografie-si-istorie-naturala/",
+      "photoSource": "https://journest.app/media/places/MD/chisinau/1771986292445-national-ethnographic-museum-1.jpg",
+      "coordinates": [
+        47.0232987,
+        28.8199109
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/muzeul-national-de-etnografie-si-istorie-naturala/",
+      "photo": "/nearby/ethnography-museum.webp",
+      "photoCredit": "journest.app",
+      "visit": "https://www.muzeu.md/program/",
+      "tickets": "https://www.muzeu.md/bilete-de-intrare/",
+      "placeId": "ChIJO2_0kM19yUARDniXqxC2MI0",
+      "photoSize": [
+        1200,
+        718
+      ]
+    },
+    {
+      "slug": "national-history-museum",
+      "kind": "museum",
+      "title": {
+        "ro": "Muzeul Național de Istorie a Moldovei",
+        "en": "National Museum of History of Moldova",
+        "zh": "摩尔多瓦国家历史博物馆"
+      },
+      "address": "Strada 31 August 1989 121A",
+      "highlight": {
+        "ro": "Caută intrarea de pe 31 August 1989. Alege câteva perioade din expoziția permanentă dacă ai timp limitat.",
+        "en": "Find the entrance on Strada 31 August 1989. Pick a few periods from the permanent exhibition if time is limited.",
+        "zh": "从八月三十一日街找入口。时间有限的话，可以从常设展里挑几个最想看的历史时期。"
+      },
+      "operator": "Ministerul Culturii al Republicii Moldova",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/muzeul-national-de-istorie/",
+      "photoSource": "https://i.simpalsmedia.com/point.md/news/thumbnails/large/9366f8ac1b7ebccabe2f5cf265cbb84f.webp",
+      "coordinates": [
+        47.0225865,
+        28.8281315
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/muzeul-national-de-istorie/",
+      "photo": "/nearby/national-history-museum.webp",
+      "photoCredit": "i.simpalsmedia.com",
+      "visit": "https://www.nationalmuseum.md/en/programme/",
+      "visitRo": "https://www.nationalmuseum.md/ro/programme/",
+      "placeId": "ChIJuf8_-zJ8yUAR-BdiqXDsBe8",
+      "photoSize": [
+        1254,
+        836
+      ]
+    },
+    {
+      "slug": "national-art-museum",
+      "kind": "museum",
+      "title": {
+        "ro": "Muzeul Național de Artă al Moldovei",
+        "en": "National Art Museum of Moldova",
+        "zh": "摩尔多瓦国家艺术博物馆"
+      },
+      "address": "Strada 31 August 1989 115",
+      "highlight": {
+        "ro": "Intră de pe 31 August 1989 și împarte vizita între pictură, sculptură și expoziția temporară din program.",
+        "en": "Enter on Strada 31 August 1989 and split the visit between painting, sculpture and the current temporary exhibition.",
+        "zh": "从八月三十一日街进入，按兴趣安排绘画、雕塑与当期临展。"
+      },
+      "operator": "Muzeul Național de Artă al Moldovei",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/muzeul-national-de-arta-al-moldovei/",
+      "photoSource": "https://www.mnam.md/images/side-imag01.webp",
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/muzeul-national-de-arta-al-moldovei/",
+      "photo": "/nearby/national-art-museum.webp",
+      "photoCredit": "www.mnam.md",
+      "visit": "https://www.mnam.md/en/contacts",
+      "visitRo": "https://www.mnam.md/ro/contacts",
+      "tickets": "https://www.mnam.md/en/tickets",
+      "photoSize": [
+        702,
+        503
+      ]
+    },
+    {
+      "slug": "moldexpo",
+      "kind": "show",
+      "title": {
+        "ro": "Centrul Internațional de Expoziții Moldexpo",
+        "en": "Moldexpo International Exhibition Centre",
+        "zh": "摩尔多瓦国际展览中心"
+      },
+      "address": "Strada Ghioceilor 1",
+      "highlight": {
+        "ro": "Află pavilionul și poarta din anunțul târgului înainte de a porni spre strada Ghioceilor.",
+        "en": "Find the pavilion and gate in the fair announcement before setting off for Strada Ghioceilor.",
+        "zh": "前往吉奥切伊洛尔街之前，先在活动公告里找好展馆编号与入场门。"
+      },
+      "operator": "C.I.E. Moldexpo S.A.",
+      "source": "https://www.moldexpo.md/",
+      "photo": "/nearby/moldexpo.webp",
+      "photoSource": "https://stroyka.md/images/companies/galleries/moldexpo-sa/06_moldexpo_sa.jpg",
+      "photoCredit": "stroyka.md",
+      "photoSize": [
+        640,
+        480
+      ]
+    },
+    {
+      "slug": "dendrarium-comparison",
+      "kind": "garden",
+      "title": {
+        "ro": "Parcul Dendrariu",
+        "en": "Chișinău Dendrarium",
+        "zh": "基希讷乌树木园"
+      },
+      "address": "Strada Ion Creangă 1",
+      "highlight": {
+        "ro": "Mergi pe aleile dintre colecțiile de arbori. Pentru o a doua plimbare, păstrează promenada de lac de la Valea Morilor.",
+        "en": "Follow the arboretum paths through the tree collections. Save the lakeside promenade at Valea Morilor for a second walk.",
+        "zh": "沿树木园步道看不同的树种，再把风车谷公园的湖边步道安排为下一段散步。"
+      },
+      "operator": "Î.M. Parcul Dendrariu",
+      "source": "https://visit.chisinau.md/en/obiective_turistice/dendrariu/",
+      "photoSource": "https://static.locals.md/2018/04/2018-04-28-02.39.54.jpg",
+      "coordinates": [
+        47.0327245,
+        28.8101699
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/dendrariu/",
+      "photo": "/nearby/dendrarium-comparison.webp",
+      "photoCredit": "static.locals.md",
+      "visit": "https://dendrariu.md/",
+      "tickets": "https://dendrariu.md/",
+      "placeId": "ChIJHa2jhMZ9yUAR9N72tUVHbfg",
+      "photoSize": [
+        1080,
+        607
+      ]
+    },
+    {
+      "slug": "stefan-cel-mare-park",
+      "kind": "park",
+      "title": {
+        "ro": "Grădina Publică Ștefan cel Mare și Sfânt",
+        "en": "Ștefan cel Mare Central Park",
+        "zh": "斯特凡大帝中央公园"
+      },
+      "address": "Bd. Ștefan cel Mare și Sfânt",
+      "highlight": {
+        "ro": "Intră dinspre monumentul lui Ștefan cel Mare și continuă în ritm lent pe Aleea Clasicilor.",
+        "en": "Enter from the Ștefan cel Mare monument and take the Alley of Classics at an easy pace.",
+        "zh": "从斯特凡大帝纪念碑一侧进园，再沿名人雕像步道慢慢走。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/gradina-publica-stefan-cel-mare-si-sfant/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Gr%C4%83dina_Public%C4%83_%22%C8%98tefan_cel_Mare_%C8%99i_Sf%C3%A2nt%22_Foto_1.jpg",
+      "coordinates": [
+        47.0248451,
+        28.828273
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/gradina-publica-stefan-cel-mare-si-sfant/",
+      "photo": "/nearby/stefan-cel-mare-park.webp",
+      "photoCredit": "Wikimedia Commons",
+      "placeId": "ChIJtz5tUzN8yUARTXkgw9DMPg0",
+      "photoSize": [
+        1400,
+        788
+      ]
+    },
+    {
+      "slug": "triumphal-arch-cathedral",
+      "kind": "memorial",
+      "title": {
+        "ro": "Arcul de Triumf și Catedrala Nașterea Domnului",
+        "en": "Triumphal Arch and Nativity Cathedral",
+        "zh": "凯旋门与耶稣诞生主教座堂"
+      },
+      "address": "Piața Marii Adunări Naționale",
+      "highlight": {
+        "ro": "Pornește de la arc, apoi urmează axa spre clopotniță și catedrală. Rezervă timp pentru fiecare oprire.",
+        "en": "Start at the arch, then follow the axis towards the bell tower and cathedral. Leave time for each stop.",
+        "zh": "从凯旋门出发，沿轴线依次走到钟楼与主教座堂，每一站都留些时间。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/arcul-de-triumf/",
+      "photoSource": "https://www.tabideza.co.jp/photo/east-europe/moldova/chisinau-880x442.jpg",
+      "coordinates": [
+        47.0247192,
+        28.8325443
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/arcul-de-triumf/",
+      "photo": "/nearby/triumphal-arch-cathedral.webp",
+      "photoCredit": "www.tabideza.co.jp",
+      "placeId": "ChIJtdmicDR8yUARRbbG68hKT8c",
+      "photoSize": [
+        880,
+        442
+      ]
+    },
+    {
+      "slug": "cascade-stairs",
+      "kind": "street",
+      "title": {
+        "ro": "Scara Cascadelor",
+        "en": "Cascade Stairs",
+        "zh": "瀑布阶梯"
+      },
+      "address": "Parcul Valea Morilor",
+      "highlight": {
+        "ro": "Coboară pe paliere spre lac și oprește-te la marginea fiecărui palier pentru a privi axa scării.",
+        "en": "Descend the landings towards the lake and pause to see the line of the stairway from each level.",
+        "zh": "沿平台向湖边下行，逐层停下来观察阶梯的轴线。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/scara-cascadelor/",
+      "photoSource": "https://extraguide.ru/images/blog/2022/11-25-94qslh-kaskadnaya-lestnitsa.jpg",
+      "coordinates": [
+        47.0217597,
+        28.8158842
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/scara-cascadelor/",
+      "photo": "/nearby/cascade-stairs.webp",
+      "photoCredit": "extraguide.ru",
+      "placeId": "ChIJs-4FJdJ9yUARbLDwXceUQQ8",
+      "photoSize": [
+        1400,
+        932
+      ]
+    },
+    {
+      "slug": "green-theatre",
+      "kind": "show",
+      "title": {
+        "ro": "Teatrul Verde",
+        "en": "Green Theatre",
+        "zh": "绿剧场"
+      },
+      "address": "Parcul Valea Morilor",
+      "highlight": {
+        "ro": "Alege o reprezentație în aer liber și urmărește intrarea specificată de organizator.",
+        "en": "Pick an open-air performance and use the gate named by the event organiser.",
+        "zh": "选择一场露天演出，并按主办方通知的入口进场。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/teatrul-verde/",
+      "photoSource": "https://noi.md/uploadsn/files/442418300_1618950068867139_5765614306114844999_n.jpg",
+      "coordinates": [
+        47.0166784,
+        28.8195614
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/teatrul-verde/",
+      "photo": "/nearby/green-theatre.webp",
+      "photoCredit": "noi.md",
+      "placeId": "ChIJ-_jBRSt8yUAR54KxEtOITCU",
+      "photoSize": [
+        1200,
+        899
+      ]
+    },
+    {
+      "slug": "little-prince",
+      "kind": "memorial",
+      "title": {
+        "ro": "Statuia Micului Prinț",
+        "en": "Little Prince statue",
+        "zh": "小王子雕像"
+      },
+      "address": "Parcul Valea Morilor, sfera nr. 23",
+      "highlight": {
+        "ro": "Caută mica sculptură de bronz pe sfera 23 a balustradei de lângă lac.",
+        "en": "Look for the small bronze figure on sphere 23 of the railing by the lake.",
+        "zh": "在湖边栏杆的23号圆球上找这尊小小的铜像。"
+      },
+      "source": "https://visit.chisinau.md/en/obiective_turistice/micul-print-a-lui-antoine-de-saint-exupery/",
+      "photoSource": "https://d37rmf1ynyg9aw.cloudfront.net/fit-in/1280x1280/data/v4/resources/images/2f28f33a-79eb-48a7-b03b-289155b0546d.jpg",
+      "coordinates": [
+        47.021381717753,
+        28.815187643063
+      ],
+      "sourceRo": "https://visit.chisinau.md/obiective_turistice/micul-print-a-lui-antoine-de-saint-exupery/",
+      "photo": "/nearby/little-prince.webp",
+      "photoCredit": "d37rmf1ynyg9aw.cloudfront.net",
+      "photoSize": [
+        1280,
+        1280
+      ]
+    }
+  ]
+}

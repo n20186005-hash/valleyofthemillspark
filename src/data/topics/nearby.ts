@@ -26,8 +26,8 @@ export const nearbyTopics: Topic[] = [
         id: 'route',
         title: { ro: 'Rută de la parc', en: 'Route from the park' },
         content: {
-          ro: 'De la intrarea de pe Dacia, mergi pe jos spre Strada A. Mateevici (distanță estimată la câteva minute) sau ia un troleibuz pe Dacia. Confirmă adresa exactă și orarul înainte.',
-          en: 'From the Dacia entrance, walk toward A. Mateevici Street (estimated a few minutes) or take a trolleybus on Dacia. Confirm the exact address and hours beforehand.',
+          ro: 'Ieși din parc pe la intrarea de sus și urmează strada Alexei Mateevici până la nr. 60A.',
+          en: 'Leave the park at the upper entrance and follow Strada Alexei Mateevici to no. 60A.',
         },
       },
     ],
@@ -35,8 +35,8 @@ export const nearbyTopics: Topic[] = [
       {
         q: { ro: 'Este departe de parc?', en: 'Is it far from the park?' },
         a: {
-          ro: 'Nu — este pe A. Mateevici, la câteva minute de mers pe jos de intrarea de pe Dacia.',
-          en: 'No — it is on A. Mateevici, a few minutes’ walk from the Dacia entrance.',
+          ro: 'Turnul se află lângă intrarea de sus, pe strada Alexei Mateevici.',
+          en: 'The tower is near the upper park entrance on Strada Alexei Mateevici.',
         },
       },
       {
@@ -79,8 +79,8 @@ export const nearbyTopics: Topic[] = [
         id: 'route',
         title: { ro: 'Rută de la parc', en: 'Route from the park' },
         content: {
-          ro: 'De la parc, coboară spre centru pe Bulevardul Dacia / Ștefan cel Mare, apoi spre Mihail Kogălniceanu. Poți merge pe jos (35–45 min) sau cu troleibuzul. Confirmă adresa și orarul.',
-          en: 'From the park, head to the centre via Dacia / Ștefan cel Mare, then toward Mihail Kogălniceanu. Walk (35–45 min) or take a trolleybus. Confirm the address and hours.',
+          ro: 'Din parc, ieși spre strada Alexei Mateevici. Folosește traseul de mai sus până la strada Mihail Kogălniceanu 82.',
+          en: 'Leave the park towards Strada Alexei Mateevici and use the route above to Strada Mihail Kogălniceanu 82.',
         },
       },
     ],
@@ -105,12 +105,12 @@ export const nearbyTopics: Topic[] = [
     slug: 'national-history-museum',
     title: { ro: 'Muzeul Național de Istorie a Moldovei', en: 'The National History Museum of Moldova' },
     description: {
-      ro: 'Muzeul Național de Istorie a Moldovei de pe Bulevardul Ștefan cel Mare: cum ajungi de la parc.',
-      en: 'The National History Museum of Moldova on Ștefan cel Mare Boulevard: how to get there from the park.',
+      ro: 'Muzeul Național de Istorie a Moldovei de pe strada 31 August 1989: cum ajungi de la parc.',
+      en: 'The National History Museum of Moldova on Strada 31 August 1989: how to get there from the park.',
     },
     intro: {
-      ro: 'Muzeul Național de Istorie a Moldovei se află pe Bulevardul Ștefan cel Mare, în centru, vizavi de Piața Marii Adunări Naționale. Este cel mai mare muzeu de istorie al țării.',
-      en: 'The National History Museum of Moldova is on Ștefan cel Mare Boulevard, in the centre, opposite the Great National Assembly Square. It is the country’s largest history museum.',
+      ro: 'Muzeul Național de Istorie a Moldovei se află pe strada 31 August 1989, la nr. 121A, în centrul orașului. Este cel mai mare muzeu de istorie al țării.',
+      en: 'The National History Museum of Moldova is at 121A Strada 31 August 1989 in the centre. It is the country’s largest history museum.',
     },
     sections: [
       {
@@ -125,8 +125,8 @@ export const nearbyTopics: Topic[] = [
         id: 'route',
         title: { ro: 'Rută de la parc', en: 'Route from the park' },
         content: {
-          ro: 'Mergi pe jos de la parc spre centru (35–45 min) pe Dacia și Ștefan cel Mare, sau cu troleibuzul până în centru. Confirmă orarul și ziua de închidere.',
-          en: 'Walk from the park to the centre (35–45 min) via Dacia and Ștefan cel Mare, or take a trolleybus to the centre. Confirm hours and closing day.',
+          ro: 'Urmează ruta către strada 31 August 1989, nr. 121A, și folosește intrarea muzeului de pe această stradă.',
+          en: 'Follow the route to 121A Strada 31 August 1989 and use the museum entrance on that street.',
         },
       },
     ],
@@ -147,12 +147,12 @@ export const nearbyTopics: Topic[] = [
     slug: 'national-art-museum',
     title: { ro: 'Muzeul Național de Artă al Moldovei', en: 'The National Art Museum of Moldova' },
     description: {
-      ro: 'Muzeul Național de Artă de pe Bulevardul Ștefan cel Mare: arte plastice și cum ajungi de la parc.',
-      en: 'The National Art Museum on Ștefan cel Mare Boulevard: fine art and how to get there from the park.',
+      ro: 'Muzeul Național de Artă de pe strada 31 August 1989: arte plastice și cum ajungi de la parc.',
+      en: 'The National Art Museum on Strada 31 August 1989: fine art and how to get there from the park.',
     },
     intro: {
-      ro: 'Muzeul Național de Artă al Moldovei se află pe Bulevardul Ștefan cel Mare, în centru, aproape de Muzeul Național de Istorie. Găzduiește colecții de artă europeană, rusă și moldovenească.',
-      en: 'The National Art Museum of Moldova is on Ștefan cel Mare Boulevard, in the centre, near the National History Museum. It holds European, Russian and Moldovan art collections.',
+      ro: 'Muzeul Național de Artă al Moldovei se află pe strada 31 August 1989, nr. 115, aproape de Muzeul Național de Istorie. Găzduiește colecții de artă europeană, rusă și moldovenească.',
+      en: 'The National Art Museum of Moldova is at 115 Strada 31 August 1989, near the National History Museum. It holds European, Russian and Moldovan art collections.',
     },
     sections: [
       {
@@ -167,8 +167,8 @@ export const nearbyTopics: Topic[] = [
         id: 'route',
         title: { ro: 'Rută de la parc', en: 'Route from the park' },
         content: {
-          ro: 'Asemănătoare cu Muzeul Național de Istorie: pe jos 35–45 min sau cu troleibuzul spre centru. Confirmă adresa exactă și orarul.',
-          en: 'Similar to the National History Museum: walk 35–45 min or trolleybus to the centre. Confirm the exact address and hours.',
+          ro: 'După o oprire la Muzeul Național de Istorie, continuă pe aceeași stradă până la nr. 115.',
+          en: 'After stopping at the National History Museum, continue along the same street to no. 115.',
         },
       },
     ],
@@ -176,8 +176,8 @@ export const nearbyTopics: Topic[] = [
       {
         q: { ro: 'Este vizavi de Muzeul de Istorie?', en: 'Is it opposite the History Museum?' },
         a: {
-          ro: 'Ambele sunt pe Bulevardul Ștefan cel Mare, în centru, la scurtă distanță una de alta.',
-          en: 'Both are on Ștefan cel Mare Boulevard, in the centre, a short distance apart.',
+          ro: 'Găsești ambele muzee pe strada 31 August 1989, la nr. 115 și 121A.',
+          en: 'Both museums are on Strada 31 August 1989, at nos. 115 and 121A.',
         },
       },
     ],
@@ -209,8 +209,8 @@ export const nearbyTopics: Topic[] = [
         id: 'route',
         title: { ro: 'Rută de la parc', en: 'Route from the park' },
         content: {
-          ro: 'Moldexpo este la scurtă distanță de parc, pe partea sa; mergi pe jos spre complex (distanță estimată). Pentru evenimente mari, urmează indicatoarele și intrarea desemnată.',
-          en: 'Moldexpo is a short distance from the park, on its side; walk toward the complex (estimated distance). For big events, follow signs and the designated entrance.',
+          ro: 'Dinspre parc, mergi către strada Ghioceilor nr. 1. Pentru evenimente mari, urmează indicatoarele și intrarea desemnată.',
+          en: 'From the park, head for 1 Strada Ghioceilor. For big events, follow signs and the designated entrance.',
         },
       },
     ],
@@ -339,8 +339,8 @@ export const nearbyTopics: Topic[] = [
         id: 'route',
         title: { ro: 'Rută de la parc', en: 'Route from the park' },
         content: {
-          ro: 'Urmează traseul parc–centru pe Dacia și Ștefan cel Mare până la piață (35–45 min pe jos). Confirmă că accesul în catedrală este permis în timpul vizitei.',
-          en: 'Follow the park-to-centre route via Dacia and Ștefan cel Mare to the square (35–45 min on foot). Confirm cathedral access is allowed during your visit.',
+          ro: 'Ieși din parc către centrul orașului și urmează harta până la Piața Marii Adunări Naționale. Confirmă că accesul în catedrală este permis în timpul vizitei.',
+          en: 'Head from the park towards the centre and follow the map to Great National Assembly Square. Confirm cathedral access is allowed during your visit.',
         },
       },
     ],

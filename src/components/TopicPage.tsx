@@ -48,7 +48,12 @@ function buildWebPage(locale: TopicLocale, topic: Topic) {
   };
 }
 
-export default function TopicPage({ topic, locale }: { topic: Topic; locale: TopicLocale }) {
+export default function TopicPage({ topic, locale, embedded = false }: {
+  topic: Topic;
+  locale: TopicLocale;
+  embedded?: boolean;
+}) {
+  const Container = embedded ? 'div' : 'main';
   const category = getCategoryMeta(topic.category);
   const related = getRelatedTopics(topic);
   const l = locale;
@@ -61,32 +66,39 @@ export default function TopicPage({ topic, locale }: { topic: Topic; locale: Top
   ].filter(Boolean);
 
   return (
-    <main className="px-4 py-10 md:py-14">
+    <Container className={embedded ? undefined : "px-4 py-10 md:py-14"}>
       <div className="mx-auto max-w-3xl">
-        {category && (
+        {category && !embedded && (
           <a
-            href={`/${l}`}
+            href={topic.category === "nearby" ? `/${l}/nearby` : `/${l}`}
             className="text-sm font-medium uppercase tracking-wide text-water-600 hover:text-water-700"
           >
             {homeLabel} · {category.shortLabel[l]}
           </a>
         )}
 
+        {embedded ? (
+          <h2 className="mt-10 font-display text-2xl font-semibold text-nature-700">
+            {l === 'ro' ? 'Mai multe despre vizită' : 'More about the visit'}
+          </h2>
+        ) : (
         <h1 className="mt-3 font-display text-3xl font-semibold text-nature-800 md:text-4xl">
           {topic.title[l]}
         </h1>
+
+        )}
 
         <p className="mt-4 text-lg leading-relaxed text-text-secondary">
           {topic.intro[l]}
         </p>
 
-        {topic.verifiedNote && (
+        {topic.verifiedNote && !embedded && (
           <p className="mt-4 rounded-lg border border-sand-200 bg-sand-100 px-4 py-3 text-sm text-text-secondary">
             {topic.verifiedNote[l]}
           </p>
         )}
 
-        <nav aria-label="categories" className="mt-6 flex flex-wrap gap-2">
+        {!embedded && <nav aria-label="categories" className="mt-6 flex flex-wrap gap-2">
           {CATEGORIES.map((c) => (
             <span
               key={c.slug}
@@ -99,7 +111,7 @@ export default function TopicPage({ topic, locale }: { topic: Topic; locale: Top
               {c.shortLabel[l]}
             </span>
           ))}
-        </nav>
+        </nav>}
 
         <article className="mt-8 space-y-8">
           {topic.sections.map((s) => (
@@ -157,17 +169,17 @@ export default function TopicPage({ topic, locale }: { topic: Topic; locale: Top
           </section>
         )}
 
-        <p className="mt-10 border-t border-sand-200 pt-6 text-sm text-text-muted">
+        {!embedded && <p className="mt-10 border-t border-sand-200 pt-6 text-sm text-text-muted">
           {l === 'ro'
             ? 'Ghid independent, non-oficial și non-profit al Parcului „Valea Morilor”. Nu avem legătură cu administrația parcului sau cu autoritățile locale.'
             : 'An independent, non-official, non-profit guide to Valea Morilor Park. We are not affiliated with the park administration or local authorities.'}
-        </p>
+        </p>}
 
-        <script
+        {!embedded && <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
+        />}
       </div>
-    </main>
+    </Container>
   );
 }

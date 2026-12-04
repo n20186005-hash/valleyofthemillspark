@@ -15,6 +15,7 @@ import FAQSection from '@/components/FAQSection';
 import MapEmbed from '@/components/MapEmbed';
 import Footer from '@/components/Footer';
 import TopicLinks from '@/components/TopicLinks';
+import HomeSchema from '@/components/HomeSchema';
 
 export default async function HomePage({
   params,
@@ -26,6 +27,7 @@ export default async function HomePage({
 
   return (
     <>
+      <HomeSchema locale={locale} />
       <Header />
       <main>
         <Hero />

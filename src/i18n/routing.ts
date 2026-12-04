@@ -4,6 +4,7 @@ import { createNavigation } from 'next-intl/navigation';
 export const routing = defineRouting({
   locales: ['ro', 'en', 'zh'],
   defaultLocale: 'ro',
+  alternateLinks: false,
   localePrefix: {
     mode: 'always',
   },

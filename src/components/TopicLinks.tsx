@@ -1,6 +1,7 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
+import { getPlace, nearbyLabel } from '@/data/nearby-places';
 import { CATEGORIES, allTopics } from '@/data/topics';
 import type { CategorySlug, TopicLocale } from '@/data/topics';
 
@@ -51,6 +52,10 @@ export default function TopicLinks({ locale }: { locale: TopicLocale | 'zh' }) {
         ))}
       </div>
 
+      <a href={`/${locale}/nearby`} className="mt-8 inline-block rounded-xl border border-sand-200 bg-card-bg px-5 py-3 font-semibold text-nature-800 shadow-sm hover:border-water-500">
+        {nearbyLabel[locale]}
+      </a>
+
       <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
         {CATEGORIES.map((cat) => {
           const topics = allTopics.filter(
@@ -65,10 +70,10 @@ export default function TopicLinks({ locale }: { locale: TopicLocale | 'zh' }) {
                 {topics.map((tp) => (
                   <li key={tp.slug}>
                     <a
-                      href={`/${topicLocale}/${tp.category}/${tp.slug}`}
+                      href={`/${getPlace(tp.category, tp.slug) ? locale : topicLocale}/${tp.category}/${tp.slug}`}
                       className="text-water-600 hover:text-water-700 hover:underline"
                     >
-                      {tp.title[topicLocale]}
+                      {getPlace(tp.category, tp.slug)?.title[locale] ?? tp.title[topicLocale]}
                     </a>
                   </li>
                 ))}
