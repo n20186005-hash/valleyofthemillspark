@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Parcul „Valea Morilor” (Chișinău) - Ghid de vizitare și Locație",
-    "description": "Descoperiți Parcul „Valea Morilor”, atracția emblematică din Chișinău, Republica Moldova. Consultați harta locației, programul, obiective din jur precum Parcul Ștefan cel Mare și Dendrariumul, precum și sfaturi de călătorie."
+    "title": "Parcul Valea Morilor din Chișinău – lac, scări și intrări",
+    "description": "Turul lacului are circa 2,5 km. Află pe unde intri în Parcul Valea Morilor, cum vezi Scara Cascadelor de pe mal și ce să verifici dacă vii cu mașina."
   },
   "topicLinks": {
     "heading": "Explorează Valea Morilor — parc, mâncare, băutură și trasee",
@@ -15,7 +15,7 @@
     "backToHome": "Înapoi la Acasă"
   },
   "hero": {
-    "title": "Parcul „Valea Morilor” (Chișinău)",
+    "title": "Parcul Valea Morilor din Chișinău",
     "subtitle": "Parc · Municipiul Chișinău · Republica Moldova",
     "rating": "4.8",
     "reviewCount": "16.765 recenzii",
@@ -24,10 +24,10 @@
     "mapsLink": "https://maps.app.goo.gl/nLipr7g9VhagY7TQA"
   },
   "intro": {
-    "title": "Despre Parcul „Valea Morilor”",
+    "title": "De la lac sau de sus, de la Rotondă?",
     "breadcrumbs": "Parcul „Valea Morilor” › Chișinău › Municipiul Chișinău › Republica Moldova",
-    "description": "Bine ați venit la <strong>Parcul „Valea Morilor”</strong>, recunoscut pe scară largă ca centrul emblematic al <strong>Valei Morilor</strong>. Situat în inima orașului <strong>Chișinău</strong>, în <strong>Municipiul Chișinău</strong>, <strong>Republica Moldova</strong>, această destinație reprezintă un nod principal pentru turiștii care vizitează regiunea. Parcul „Valea Morilor” (Valley of the Mills Park) este unul dintre cele mai frumoase și mai vizitate parcuri din Chișinău, organizat în jurul unui lac scenic și mare. Oferă o ambianță liniștită și pitorească, fiind locul ideal pentru plimbări, relaxare și activități în aer liber. Cu lacul său scenic, aleile umbroase și spațiile verzi extinse, este o destinație favorită atât pentru localnici, cât și pentru turiști.",
-    "nearbyCluster": "La vizitarea <strong>Parculului „Valea Morilor”</strong>, vizitatorii pot explora cu ușurință obiective istorice și puncte de interes din jur, inclusiv <strong>Parcul „Ștefan cel Mare și Sfânt”</strong> și <strong>Dendrariumul din Chișinău</strong>.",
+    "description": "La <strong>Valea Morilor</strong>, poți vedea <a class=\"underline\" href=\"/ro/discover/cascade-stairs\">Scara Cascadelor</a> de la baza ei, fără să urci cele 218 trepte. Pentru panorama de sus, caută Rotonda. Dacă vrei doar o plimbare, urmează <a class=\"underline\" href=\"/ro/visit/lake-loop\">aleea de circa 2,5 km din jurul lacului</a>. Drumul de la stradă până la apă se adaugă separat.",
+    "nearbyCluster": "Compară <a class=\"underline\" href=\"/ro/visit/entrances-map\">intrările în parc</a> înainte să alegi stația. Cu un cărucior, verifică <a class=\"underline\" href=\"/ro/visit/accessibility\">pantele de pe traseu</a>. Dacă vii cu mașina, stabilește și un <a class=\"underline\" href=\"/ro/visit/parking\">punct de întâlnire în afara parcării</a>.",
     "visitGuide": {
       "title": "Sfaturi de vizitare",
       "items": [
@@ -104,7 +104,7 @@
     "park": "Vizitarea parcului",
     "parkPrice": "Intrare gratuită",
     "parking": "Parcare",
-    "parkingPrice": "Parcare disponibilă în apropiere (contra cost)",
+    "parkingPrice": "Locuri limitate. Verifică indicatoarele și tariful la fața locului.",
     "guided": "Tururi ghidate",
     "guidedPrice": "Autoghidare"
   },
@@ -124,14 +124,13 @@
     "drivingDesc": "Parcare limitată în zonă. Transportul public sau mersul pe jos sunt recomandate."
   },
   "route": {
-    "title": "Rută recomandată",
-    "overview": "O plimbare lejeră prin parc și împrejurimi.",
+    "title": "Cum alegi cât mergi pe mal",
+    "overview": "Păstrează timp pentru urcușul de la lac la stradă.",
     "steps": [
-      "Începeți de la intrarea principală a parcului",
-      "Admirați lacul scenic și Scara Cascadelor",
-      "Plimbați-vă pe aleile umbroase",
-      "Vizitați spațiile verzi și zonele de relaxare",
-      "Bucurați-vă de atmosfera liniștită a parcului"
+      "Salvează pe hartă locul pe unde ai intrat.",
+      "La apă, alege un reper ușor de recunoscut, de exemplu baza Scării Cascadelor.",
+      "Dacă ai puțin timp, mergi pe mal și întoarce-te pe aceeași alee la jumătatea timpului rezervat plimbării.",
+      "Pentru turul complet, ține lacul pe aceeași parte până revii la reper."
     ]
   },
   "photoSpots": {
@@ -231,16 +230,28 @@
     "subtitle": "Răspunsuri la cele mai comune întrebări despre Parcul „Valea Morilor”",
     "items": [
       {
-        "q": "Unde se află Parcul „Valea Morilor”?",
-        "a": "Parcul „Valea Morilor” se află în Chișinău, Municipiul Chișinău, Republica Moldova, la adresa Strada Grigore Alexandrescu."
+        "q": "Pe unde intru în parc?",
+        "a": "Primăria indică accese din străzile Grigore Alexandrescu și Alexei Mateevici și din apropierea Universității de Stat din Moldova. Pentru întâlniri, trimite un reper precis de la intrare."
       },
       {
-        "q": "Vizitarea Parculului „Valea Morilor” este gratuită?",
-        "a": "Da, Parcul „Valea Morilor” este un spațiu public și poate fi vizitat gratuit pe tot parcursul anului."
+        "q": "Cât durează turul lacului?",
+        "a": "La 4 km/h, cei aproximativ 2,5 km înseamnă aproape 38 de minute de mers. Adaugă pauzele și drumul de la intrare."
       },
       {
-        "q": "Ce atracții se află în apropierea Parculului „Valea Morilor”?",
-        "a": "În apropierea Parculului „Valea Morilor” se pot explora cu ușurință Parcul „Ștefan cel Mare și Sfânt” și Dendrariumul din Chișinău, printre alte obiective emblematice."
+        "q": "Trebuie să urc cele 218 trepte?",
+        "a": "Nu. De pe promenadă poți privi Scara Cascadelor de jos. Urcarea spre Rotondă este o abatere de la turul lacului."
+      },
+      {
+        "q": "Există rampă la scările de granit?",
+        "a": "Nu te baza pe o rampă continuă dinspre Mateevici. Pentru un traseu fără trepte, verifică mai întâi accesul din Grigore Alexandrescu, spre Moldexpo, inclusiv bordurile și panta la întoarcere."
+      },
+      {
+        "q": "Unde mă întâlnesc cu cineva la cascadă?",
+        "a": "Precizează dacă aștepți sus, la Rotondă, sau jos, lângă lac. Un simplu reper pe scară vă poate lăsa la capete diferite."
+      },
+      {
+        "q": "Pot conta pe parcare lângă intrare?",
+        "a": "Locurile se pot ocupa rapid. Verifică marcajele și eventualele taxe înainte să lași mașina. Dacă locurile sunt ocupate, alege transportul public sau un punct de coborâre permis."
       }
     ]
   },

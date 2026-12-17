@@ -124,8 +124,8 @@ export const activitiesTopics: Topic[] = [
         id: 'location',
         title: { ro: 'Unde se află', en: 'Where it is' },
         content: {
-          ro: 'Adresa indicată de sursele locale este Strada Anton Crihan, în zona parcului. De la intrarea de pe Dacia este o scurtă plimbare. Confirmă adresa exactă și orarul înainte de vizită.',
-          en: 'Local sources give the address as Anton Crihan Street, in the park area. It is a short walk from the Dacia entrance. Confirm the exact address and hours before visiting.',
+          ro: 'Adresa indicată de sursele locale este Strada Anton Crihan, în zona parcului. Confirmă adresa exactă și orarul înainte de vizită.',
+          en: 'Local sources give the address as Anton Crihan Street, in the park area. Confirm the exact address and hours before visiting.',
         },
       },
       {

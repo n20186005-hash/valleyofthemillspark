@@ -3,9 +3,9 @@
 import { useTranslations, useLocale } from 'next-intl';
 
 const EMBED_SRC_BY_LOCALE: Record<string, string> = {
-  ro: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4838.101444181921!2d28.819370899999996!3d47.0185658!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40c97dd38906c799%3A0x76d700055d8f840e!2sMills&#39;%20Valley%20Park!5e1!3m2!1sro!2s!4v1787901367459!5m2!1sro!2s',
-  en: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4838.101444181921!2d28.819370899999996!3d47.0185658!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40c97dd38906c799%3A0x76d700055d8f840e!2sMills&#39;%20Valley%20Park!5e1!3m2!1sen!2s!4v1787901367459!5m2!1sen!2s',
-  zh: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4838.101444181921!2d28.819370899999996!3d47.0185658!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40c97dd38906c799%3A0x76d700055d8f840e!2sMills&#39;%20Valley%20Park!5e1!3m2!1szh-CN!2s!4v1787901367459!5m2!1szh-CN!2s',
+  ro: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4838.101444181921!2d28.819370899999996!3d47.0185658!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40c97dd38906c799%3A0x76d700055d8f840e!2sValley%20of%20the%20Mills%20Park!5e1!3m2!1sro!2s!4v1787901367459!5m2!1sro!2s',
+  en: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4838.101444181921!2d28.819370899999996!3d47.0185658!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40c97dd38906c799%3A0x76d700055d8f840e!2sValley%20of%20the%20Mills%20Park!5e1!3m2!1sen!2s!4v1787901367459!5m2!1sen!2s',
+  zh: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4838.101444181921!2d28.819370899999996!3d47.0185658!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40c97dd38906c799%3A0x76d700055d8f840e!2sValley%20of%20the%20Mills%20Park!5e1!3m2!1szh-CN!2s!4v1787901367459!5m2!1szh-CN!2s',
 };
 
 const IFRAME_TITLE: Record<string, string> = {

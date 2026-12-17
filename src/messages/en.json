@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Valley of the Mills Park (Chișinău) - Visitor Guide & Location",
-    "description": "Discover Valley of the Mills Park, the iconic landmark in Chișinău, Moldova. View location map, opening details, nearby Ștefan cel Mare Central Park and the Chișinău Dendrarium, and travel tips."
+    "title": "Valea Morilor Park, Chișinău – Lake Walk, Stairs & Entrances",
+    "description": "Walk the 2.5 km lake loop at Valea Morilor Park, see the Cascade Stairs from the shore and choose an entrance. Check slopes and parking before you set out."
   },
   "topicLinks": {
     "heading": "Explore Valea Morilor — the park, food, drinks & itineraries",
@@ -15,7 +15,7 @@
     "backToHome": "Back to Home"
   },
   "hero": {
-    "title": "Valley of the Mills Park (Chișinău)",
+    "title": "Valea Morilor Park, Chișinău",
     "subtitle": "Park · Chișinău Municipality · Moldova",
     "rating": "4.8",
     "reviewCount": "16,765 reviews",
@@ -24,10 +24,10 @@
     "mapsLink": "https://maps.app.goo.gl/nLipr7g9VhagY7TQA"
   },
   "intro": {
-    "title": "About Valley of the Mills Park",
+    "title": "Start at the lake or the Rotunda?",
     "breadcrumbs": "Valley of the Mills Park › Chișinău › Chișinău Municipality › Moldova",
-    "description": "Welcome to <strong>Valley of the Mills Park</strong> (Parcul „Valea Morilor”), widely recognized as the central <strong>Mills' Valley Park</strong>. Located in the heart of <strong>Chișinău</strong>, <strong>Chișinău Municipality</strong>, <strong>Moldova</strong>, this destination serves as a primary hub for travelers visiting the region. Valley of the Mills Park is one of the most beautiful and visited parks in Chișinău, built around a large scenic lake. The park offers a peaceful and scenic environment, making it an ideal place for walks, relaxation, and outdoor activities. With its scenic lake, shady alleys, and extensive green spaces, it is a favorite destination for both locals and tourists.",
-    "nearbyCluster": "When visiting <strong>Valley of the Mills Park</strong>, visitors can easily explore surrounding historical landmarks and points of interest, including <strong>Ștefan cel Mare Central Park</strong> and the <strong>Chișinău Dendrarium</strong>.",
+    "description": "At <strong>Valea Morilor Park</strong> you can see the <a class=\"underline\" href=\"/en/discover/cascade-stairs\">Cascade Stairs</a> from the water’s edge without climbing all 218 steps. For the view from above, look for the Rotunda. The <a class=\"underline\" href=\"/en/visit/lake-loop\">walk around the lake</a> covers about 2.5 km, plus the approach from the street.",
+    "nearbyCluster": "Compare <a class=\"underline\" href=\"/en/visit/entrances-map\">park entrances</a> before choosing a bus stop. With a stroller, check the <a class=\"underline\" href=\"/en/visit/accessibility\">slopes down to the lake</a>. If you drive, agree on a meeting point in case <a class=\"underline\" href=\"/en/visit/parking\">nearby parking</a> fills up.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
@@ -104,7 +104,7 @@
     "park": "Park Visit",
     "parkPrice": "Free admission",
     "parking": "Parking",
-    "parkingPrice": "Parking available nearby (paid)",
+    "parkingPrice": "Spaces are limited. Check signs for restrictions and charges.",
     "guided": "Guided Tours",
     "guidedPrice": "Self-guided"
   },
@@ -124,14 +124,13 @@
     "drivingDesc": "Limited parking in the area. Public transport or walking is recommended."
   },
   "route": {
-    "title": "Recommended Route",
-    "overview": "Take a leisurely stroll through the park and enjoy the scenery.",
+    "title": "How far to walk along the shore",
+    "overview": "Leave time for the climb back to street level.",
     "steps": [
-      "Start at the main entrance of the park",
-      "Admire the scenic lake and the Cascade Stairs",
-      "Walk along the shady alleys",
-      "Visit the green spaces and relaxation areas",
-      "Enjoy the peaceful atmosphere of the park"
+      "Save your entrance on the map.",
+      "Pick a landmark by the water, such as the foot of the Cascade Stairs.",
+      "For a short walk, turn back halfway through your walking time and retrace your steps.",
+      "For a full circuit, keep the lake on the same side until you reach your landmark again."
     ]
   },
   "photoSpots": {
@@ -231,16 +230,28 @@
     "subtitle": "Answers to the most common questions about Valley of the Mills Park",
     "items": [
       {
-        "q": "Where is Valley of the Mills Park located?",
-        "a": "Valley of the Mills Park (Parcul „Valea Morilor”) is located in Chișinău, Chișinău Municipality, Moldova, at Strada Grigore Alexandrescu."
+        "q": "Where can I enter the park?",
+        "a": "The city lists approaches from Grigore Alexandrescu Street, Alexei Mateevici Street and near Moldova State University. Send your group a pin for a specific entrance."
       },
       {
-        "q": "Is Mills' Valley Park free to visit?",
-        "a": "Yes, Valley of the Mills Park is a public space and is free to visit year-round."
+        "q": "How long does the lake loop take?",
+        "a": "At 4 km/h, the roughly 2.5 km circuit takes about 38 minutes. Allow extra time for stops and the walk from the street."
       },
       {
-        "q": "What are the main attractions near Valley of the Mills Park?",
-        "a": "When visiting Valley of the Mills Park, visitors can easily explore surrounding landmarks including Ștefan cel Mare Central Park and the Chișinău Dendrarium."
+        "q": "Do I need to climb all 218 steps?",
+        "a": "No. You can see the Cascade Stairs from the promenade below. Climbing to the Rotunda is an optional detour."
+      },
+      {
+        "q": "Is there a ramp at the granite stairs?",
+        "a": "Do not rely on a continuous ramp from Mateevici. For step-free access, check the Grigore Alexandrescu approach on the Moldexpo side first, including kerbs and the return gradient."
+      },
+      {
+        "q": "Where should we meet at the cascade?",
+        "a": "Specify the Rotunda at the top or the lakeside at the bottom. A pin on the staircase can leave you waiting at opposite ends."
+      },
+      {
+        "q": "Can I count on parking at the entrance?",
+        "a": "Spaces can fill up. Check markings and posted charges before leaving the car. If spaces are taken, use public transport or arrange a legal drop-off nearby."
       }
     ]
   },

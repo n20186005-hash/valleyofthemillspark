@@ -10,24 +10,24 @@ export const foodTopics: Topic[] = [
       en: 'Where to eat around Valea Morilor Park: a comparison by entrance and budget, with spots confirmed in the area.',
     },
     intro: {
-      ro: 'Zona parcului — în special străzile de lângă Bulevardul Dacia și Strada Anton Crihan — adăpostește câteva localuri potrivite pentru o masă înainte sau după plimbare. Deoarece meniurile și programul se schimbă, confirmă mereu înainte.',
-      en: 'The area around the park — especially the streets off Bulevardul Dacia and Anton Crihan Street — has a few spots good for a meal before or after a walk. Because menus and hours change, always confirm first.',
+      ro: 'Zona parcului — în special străzile de lângă strada Alexei Mateevici și Strada Anton Crihan — adăpostește câteva localuri potrivite pentru o masă înainte sau după plimbare. Deoarece meniurile și programul se schimbă, confirmă mereu înainte.',
+      en: 'The area around the park — especially the streets off Alexei Mateevici Street and Anton Crihan Street — has a few spots good for a meal before or after a walk. Because menus and hours change, always confirm first.',
     },
     sections: [
       {
         id: 'by-entrance',
         title: { ro: 'După intrare', en: 'By entrance' },
         content: {
-          ro: 'Dacă intri de pe Dacia, cele mai apropiate opțiuni sunt pe străzile adiacente și pe Strada A. Mateevici. Dinspre zona Anton Crihan găsești localuri mai apropiate de malul parcului.',
-          en: 'If you enter from Dacia, the closest options are on the side streets and A. Mateevici Street. From the Anton Crihan side you find spots nearer the park shore.',
+          ro: 'Alege localul în funcție de ieșirea din parc. Verifică distanța pe jos dinspre Mateevici înainte să rezervi.',
+          en: 'Choose a place near your planned exit. Check the walk from the Mateevici side before booking.',
         },
       },
       {
         id: 'by-budget',
         title: { ro: 'După buget', en: 'By budget' },
         content: {
-          ro: 'Pentru un buget mic, caută cafenele și localuri de cartier; pentru o masă așezată, restaurantele de pe A. Mateevici și din jurul Dacia sunt opțiuni solide. Vezi paginile noastre separate pentru mic dejun, buget și familii.',
-          en: 'For a small budget, look at cafés and neighbourhood spots; for a sit-down meal, the restaurants on A. Mateevici and around Dacia are solid options. See our separate pages for breakfast, budget and families.',
+          ro: 'Pentru un buget mic, caută cafenele și localuri de cartier; pentru o masă așezată, restaurantele de pe A. Mateevici sunt opțiuni solide. Vezi paginile noastre separate pentru mic dejun, buget și familii.',
+          en: 'For a small budget, look at cafés and neighbourhood spots; for a sit-down meal, the restaurants on A. Mateevici are solid options. See our separate pages for breakfast, budget and families.',
         },
       },
     ],
@@ -35,8 +35,8 @@ export const foodTopics: Topic[] = [
       {
         q: { ro: 'Unde mănânc lângă parc?', en: 'Where can I eat by the park?' },
         a: {
-          ro: 'Încearcă străzile de lângă Dacia și Strada A. Mateevici; La Sarkis și Siesta sunt două localuri confirmate în zonă (vezi paginile dedicate).',
-          en: 'Try the streets off Dacia and A. Mateevici Street; La Sarkis and Siesta are two spots confirmed in the area (see the dedicated pages).',
+          ro: 'Încearcă străzile de lângă Strada A. Mateevici; La Sarkis și Siesta sunt două localuri confirmate în zonă (vezi paginile dedicate).',
+          en: 'Try the streets off A. Mateevici Street; La Sarkis and Siesta are two spots confirmed in the area (see the dedicated pages).',
         },
       },
       {
@@ -75,8 +75,8 @@ export const foodTopics: Topic[] = [
         id: 'route',
         title: { ro: 'Cum ajungi de la parc', en: 'How to get there from the park' },
         content: {
-          ro: 'De la intrarea de pe Dacia, ieși spre Strada A. Mateevici și mergi pe jos câteva minute (distanță estimată). Confirmă adresa exactă și programul pe site-ul oficial înainte de a merge.',
-          en: 'From the Dacia entrance, head toward A. Mateevici Street and walk a few minutes (estimated distance). Confirm the exact address and hours on the official site before going.',
+          ro: 'Caută pe hartă adresa restaurantului și verifică traseul pietonal de la ieșirea aleasă.',
+          en: 'Find the restaurant address on the map and check the walking route from your chosen exit.',
         },
       },
     ],
@@ -165,16 +165,16 @@ export const foodTopics: Topic[] = [
       en: 'Where to have breakfast or brunch before Valea Morilor: areas, hours and suggestions.',
     },
     intro: {
-      ro: 'Dacă vrei să mănânci înainte de plimbare, caută cafenele și brutării pe străzile de lângă Dacia și A. Mateevici. Multe deschid devreme; confirmă programul în ziua respectivă.',
-      en: 'If you want to eat before the walk, look for cafés and bakeries on the streets off Dacia and A. Mateevici. Many open early; confirm the hours on the day.',
+      ro: 'Dacă vrei să mănânci înainte de plimbare, caută cafenele și brutării pe străzile de lângă A. Mateevici. Multe deschid devreme; confirmă programul în ziua respectivă.',
+      en: 'If you want to eat before the walk, look for cafés and bakeries on the streets off A. Mateevici. Many open early; confirm the hours on the day.',
     },
     sections: [
       {
         id: 'areas',
         title: { ro: 'Zone bune', en: 'Good areas' },
         content: {
-          ro: 'Strada A. Mateevici și bulevardele adiacente Dacia au câteva cafenele și brutării potrivite pentru un mic dejun rapid sau un brunch mai liniștit.',
-          en: 'A. Mateevici Street and the areas along Dacia have a few cafés and bakeries good for a quick breakfast or a calmer brunch.',
+          ro: 'Strada A. Mateevici și străzile din jur au câteva cafenele și brutării potrivite pentru un mic dejun rapid sau un brunch mai liniștit.',
+          en: 'A. Mateevici Street and nearby streets have a few cafés and bakeries good for a quick breakfast or a calmer brunch.',
         },
       },
       {
@@ -190,8 +190,8 @@ export const foodTopics: Topic[] = [
       {
         q: { ro: 'Unde iau micul dejun devreme?', en: 'Where do I get an early breakfast?' },
         a: {
-          ro: 'Caută brutăriile și cafenelele de pe A. Mateevici / Dacia; multe deschid dimineața devreme.',
-          en: 'Look at the bakeries and cafés on A. Mateevici / Dacia; many open early in the morning.',
+          ro: 'Caută brutăriile și cafenelele de pe A. Mateevici; multe deschid dimineața devreme.',
+          en: 'Look at the bakeries and cafés on A. Mateevici; many open early in the morning.',
         },
       },
     ],
@@ -223,8 +223,8 @@ export const foodTopics: Topic[] = [
         id: 'where',
         title: { ro: 'Unde le găsești', en: 'Where to find them' },
         content: {
-          ro: 'Restaurantele de pe A. Mateevici și din jurul Dacia, plus localuri din centru, servesc preparate moldovenești. Pentru o opțiune confirmată lângă parc, vezi pagina La Sarkis.',
-          en: 'Restaurants on A. Mateevici and around Dacia, plus central venues, serve Moldovan dishes. For a confirmed option by the park, see the La Sarkis page.',
+          ro: 'Restaurantele de pe A. Mateevici, plus localuri din centru, servesc preparate moldovenești. Pentru o opțiune confirmată lângă parc, vezi pagina La Sarkis.',
+          en: 'Restaurants on A. Mateevici, plus central venues, serve Moldovan dishes. For a confirmed option by the park, see the La Sarkis page.',
         },
       },
     ],
@@ -256,8 +256,8 @@ export const foodTopics: Topic[] = [
       en: 'Affordable eating options near Valea Morilor: where to eat cheaply and quickly.',
     },
     intro: {
-      ro: 'Pentru un buget mic, cele mai bune variante sunt brutăriile cu plăcinte, cafenelele cu prânz de zi și localurile de cartier de pe străzile adiacente Dacia. Prețurile exacte se verifică la fața locului.',
-      en: 'For a small budget, the best options are bakeries with plăcinte, cafés with daily lunch deals and neighbourhood spots on the side streets off Dacia. Exact prices are checked on site.',
+      ro: 'Pentru un buget mic, cele mai bune variante sunt brutăriile cu plăcinte, cafenelele cu prânz de zi și localurile de cartier de pe străzile din jurul parcului. Prețurile exacte se verifică la fața locului.',
+      en: 'For a small budget, the best options are bakeries with plăcinte, cafés with daily lunch deals and neighbourhood spots on the streets near the park. Exact prices are checked on site.',
     },
     sections: [
       {
@@ -298,8 +298,8 @@ export const foodTopics: Topic[] = [
       en: 'Where to eat with children near Valea Morilor: high chairs, kids’ menu and space.',
     },
     intro: {
-      ro: 'Pentru o masă cu copiii, alege localuri cu spațiu și un meniu simplu. Cele de pe A. Mateevici și din jurul Dacia sunt opțiuni accesibile; confirmă scaune pentru copii și opțiuni la fața locului.',
-      en: 'For a meal with children, choose venues with space and a simple menu. Those on A. Mateevici and around Dacia are accessible options; confirm high chairs and choices on site.',
+      ro: 'Pentru o masă cu copiii, alege localuri cu spațiu și un meniu simplu. Cele de pe A. Mateevici sunt opțiuni accesibile; confirmă scaune pentru copii și opțiuni la fața locului.',
+      en: 'For a meal with children, choose venues with space and a simple menu. Those on A. Mateevici are accessible options; confirm high chairs and choices on site.',
     },
     sections: [
       {

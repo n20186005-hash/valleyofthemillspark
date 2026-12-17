@@ -9,7 +9,7 @@ export const SITE_CONFIG = {
   longitude: 28.8193709,
   mapsShareUrl: 'https://maps.app.goo.gl/nLipr7g9VhagY7TQA',
   mapsEmbedSrc:
-    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4838.101444181921!2d28.819370899999996!3d47.0185658!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40c97dd38906c799%3A0x76d700055d8f840e!2sMills&#39;%20Valley%20Park!5e1!3m2!1sro!2s!4v1787901367459!5m2!1sro!2s',
+    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4838.101444181921!2d28.819370899999996!3d47.0185658!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40c97dd38906c799%3A0x76d700055d8f840e!2sValley%20of%20the%20Mills%20Park!5e1!3m2!1sro!2s!4v1787901367459!5m2!1sro!2s',
   govtTourismUrl: 'https://turism.gov.md/',
   countryCode: 'MD',
   postalCode: 'MD-2012',
@@ -67,12 +67,10 @@ export const LOCALE_INFO: Record<
     city: 'Chișinău',
     state: 'Municipiul Chișinău',
     country: 'Republica Moldova',
-    titleTemplate: 'Parcul „Valea Morilor” (Chișinău) - Ghid de vizitare și împrejurimi',
-    descTemplate:
-      'Ghid independent al Parcului „Valea Morilor” din Chișinău: cum ajungi, intrări, ce vezi în parc, unde mănânci și trasee. Include harta locației și ponturi practice.',
-    ogTitle: 'Parcul „Valea Morilor” - Ghid de vizitare Chișinău',
-    ogDesc:
-      'Ghid independent, non-oficial, al Parcului „Valea Morilor” din Chișinău, Republica Moldova.',
+    titleTemplate: 'Parcul Valea Morilor din Chișinău – lac, scări și intrări',
+    descTemplate: 'Turul lacului are circa 2,5 km. Află pe unde intri în Parcul Valea Morilor, cum vezi Scara Cascadelor de pe mal și ce să verifici dacă vii cu mașina.',
+    ogTitle: 'Parcul Valea Morilor din Chișinău – lac, scări și intrări',
+    ogDesc: 'Turul lacului are circa 2,5 km. Află pe unde intri în Parcul Valea Morilor, cum vezi Scara Cascadelor de pe mal și ce să verifici dacă vii cu mașina.',
     alternateName2: 'Chișinău Parcul „Valea Morilor”',
   },
   en: {
@@ -83,12 +81,10 @@ export const LOCALE_INFO: Record<
     city: 'Chișinău',
     state: 'Chișinău Municipality',
     country: 'Moldova',
-    titleTemplate: 'Valea Morilor Park (Chișinău) - Walks, Food & Visitor Guide',
-    descTemplate:
-      'An independent guide to Valea Morilor Park in Chișinău: how to get there, entrances, what to see, where to eat nearby and walking routes. Includes a location map and practical tips.',
-    ogTitle: 'Valea Morilor Park - Chișinău Visitor Guide',
-    ogDesc:
-      'An independent, non-official visitor guide to Valea Morilor Park in Chișinău, Moldova.',
+    titleTemplate: 'Valea Morilor Park, Chișinău – Lake Walk, Stairs & Entrances',
+    descTemplate: 'Walk the 2.5 km lake loop at Valea Morilor Park, see the Cascade Stairs from the shore and choose an entrance. Check slopes and parking before you set out.',
+    ogTitle: 'Valea Morilor Park, Chișinău – Lake Walk, Stairs & Entrances',
+    ogDesc: 'Walk the 2.5 km lake loop at Valea Morilor Park, see the Cascade Stairs from the shore and choose an entrance. Check slopes and parking before you set out.',
     alternateName2: 'Chișinău Valea Morilor Park',
   },
   zh: {
@@ -99,12 +95,10 @@ export const LOCALE_INFO: Record<
     city: '基希讷乌',
     state: '基希讷乌直辖市',
     country: '摩尔多瓦共和国',
-    titleTemplate: '风车谷公园 (基希讷乌) - 游览指南与位置地图',
-    descTemplate:
-      '摩尔多瓦首都基希讷乌的标志性地标风车谷公园（Parcul „Valea Morilor”）。查看位置地图、开放信息、周边景点与旅行实用建议。',
-    ogTitle: '风车谷公园 - 基希讷乌旅游指南',
-    ogDesc:
-      '摩尔多瓦共和国基希讷乌直辖市风车谷公园（Parcul „Valea Morilor”）游客指南。',
+    titleTemplate: '基希讷乌风车谷公园 Valea Morilor｜环湖步道、阶梯与入口',
+    descTemplate: '风车谷公园环湖一圈约 2.5 公里。了解怎样从湖边看瀑布阶梯、推童车前先核对哪侧入口，以及开车到访时如何安排停车和会合。',
+    ogTitle: '基希讷乌风车谷公园 Valea Morilor｜环湖步道、阶梯与入口',
+    ogDesc: '风车谷公园环湖一圈约 2.5 公里。了解怎样从湖边看瀑布阶梯、推童车前先核对哪侧入口，以及开车到访时如何安排停车和会合。',
     alternateName2: '基希讷乌风车谷公园',
   },
 };

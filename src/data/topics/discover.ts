@@ -18,16 +18,16 @@ export const discoverTopics: Topic[] = [
         id: 'location',
         title: { ro: 'Unde se află', en: 'Where it is' },
         content: {
-          ro: 'Se află la marginea lacului, la scurtă distanță de intrarea de pe Bulevardul Dacia. Urmează aleea de lângă apă spre centrul parcului și o vei recunoaște după treptele și apa care curge.',
-          en: 'It sits at the edge of the lake, a short walk from the Bulevardul Dacia entrance. Follow the waterside path toward the centre of the park and you will recognise it by its steps and flowing water.',
+          ro: 'Caută Rotonda pentru capătul de sus sau urmează promenada lacului până la baza celor 218 trepte.',
+          en: 'Look for the Rotunda at the top or follow the lakeside promenade to the foot of the 218 steps.',
         },
       },
       {
         id: 'what',
         title: { ro: 'Cum arată', en: 'What it looks like' },
         content: {
-          ro: 'Este o construcție în trepte cu apă care curge în cascadă, adesea iluminată seara. În jur sunt bănci și spații de stat, iar apa reflectă luminile parcului.',
-          en: 'It is a stepped structure with water cascading down, often lit in the evening. Around it are benches and seating areas, and the water reflects the park’s lights.',
+          ro: 'Este o construcție în trepte cu apă care curge în cascadă, cu trepte pe ambele laturi. În jur sunt bănci și spații de stat, iar apa reflectă luminile parcului.',
+          en: 'It is a stepped structure with water cascading down, with stairs on either side. Around it are benches and seating areas, and the water reflects the park’s lights.',
         },
       },
       {
@@ -43,16 +43,32 @@ export const discoverTopics: Topic[] = [
       {
         q: { ro: 'Este accesibil cu căruciorul?', en: 'Is it stroller accessible?' },
         a: {
-          ro: 'Alea de acces este pavată, dar treptele cascadei în sine nu sunt destinate circulației; te poți opri pe aleea de lângă.',
-          en: 'The access path is paved, but the cascade steps themselves are not for walking; you can stop on the path beside them.',
+          ro: 'Cu un cărucior, privește scara de pe mal. Verifică dinainte accesul la apă fără trepte.',
+          en: 'With a stroller, view the staircase from the shore. Check the step-free approach to the water first.',
         },
       },
       {
         q: { ro: 'Este iluminată seara?', en: 'Is it lit in the evening?' },
         a: {
-          ro: 'Adesea da, ceea ce o face un punct popular pentru plimbările de seară. Confirmă în timpul vizitei.',
-          en: 'Often yes, which makes it a popular spot for evening walks. Confirm during your visit.',
+          ro: 'Programul iluminatului nu este confirmat. Dacă vrei să vezi treptele clar, vino înainte de apus.',
+          en: 'Lighting hours are unconfirmed. Arrive before sunset if you need a clear view of the steps.',
         },
+      },
+      {
+        q: { ro: 'Câte trepte are scara?', en: 'How many steps are there?' },
+        a: { ro: 'Primăria Chișinău indică 218 trepte. Rezervă timp și pentru pauze la urcare.', en: 'The city lists 218 steps. Allow time for rests on the climb.' },
+      },
+      {
+        q: { ro: 'Cum găsesc capătul de sus?', en: 'How do I find the top?' },
+        a: { ro: 'Caută Rotonda pe hartă pentru a ajunge la nivelul de deasupra cascadei.', en: 'Search for the Rotunda on the map to reach the level above the cascade.' },
+      },
+      {
+        q: { ro: 'Pot continua turul lacului de aici?', en: 'Can I continue the lake circuit here?' },
+        a: { ro: 'Da. De la baza scării urmează malul în aceeași direcție în care ai venit.', en: 'Yes. At the foot of the stairs keep following the shore in your original direction.' },
+      },
+      {
+        q: { ro: 'Ce fotografiez dacă apa este oprită?', en: 'What can I photograph if the water is off?' },
+        a: { ro: 'De jos poți încadra simetria scării și Rotonda, iar de sus poți include lacul.', en: 'Frame the symmetry of the stairs and Rotunda from below, or include the lake from above.' },
       },
     ],
     related: ['lake-loop', 'photography-sunset', 'entrances-map'],

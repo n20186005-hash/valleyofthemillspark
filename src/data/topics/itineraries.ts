@@ -10,16 +10,16 @@ export const itinerariesTopics: Topic[] = [
       en: 'A half-day plan at Valea Morilor: what to see, where to eat and how much time to allow.',
     },
     intro: {
-      ro: 'O jumătate de zi este suficientă pentru a face bucla lacului, a vedea Scara Cascadelor și a sta la o masă în zonă. Iată un traseu simplu, de la intrarea de pe Dacia.',
-      en: 'A half-day is enough to loop the lake, see the Cascade Stairs and have a meal in the area. Here is a simple route from the Dacia entrance.',
+      ro: 'O jumătate de zi este suficientă pentru a face bucla lacului, a vedea Scara Cascadelor și a sta la o masă în zonă.',
+      en: 'A half-day is enough to loop the lake, see the Cascade Stairs and have a meal in the area.',
     },
     sections: [
       {
         id: 'plan',
         title: { ro: 'Traseul propus', en: 'Suggested route' },
         content: {
-          ro: '1) Intră de pe Dacia și mergi la lac (10 min). 2) Fă bucla lacului, oprește-te la Scara Cascadelor (45–60 min). 3) O pauză la cafenea sau un picnic (30–45 min). 4) Masă în zonă (La Sarkis / Siesta sau o cafenea). Timp total estimat: 3–4 ore.',
-          en: '1) Enter from Dacia and walk to the lake (10 min). 2) Loop the lake, stop at the Cascade Stairs (45–60 min). 3) A café break or picnic (30–45 min). 4) A meal in the area (La Sarkis / Siesta or a café). Total estimated time: 3–4 hours.',
+          ro: '1) Intră dinspre Grigore Alexandrescu și mergi la lac (10 min). 2) Fă bucla lacului, oprește-te la Scara Cascadelor (45–60 min). 3) O pauză la cafenea sau un picnic (30–45 min). 4) Masă în zonă (La Sarkis / Siesta sau o cafenea). Timp total estimat: 3–4 ore.',
+          en: '1) Enter from Grigore Alexandrescu Street and walk to the lake (10 min). 2) Loop the lake, stop at the Cascade Stairs (45–60 min). 3) A café break or picnic (30–45 min). 4) A meal in the area (La Sarkis / Siesta or a café). Total estimated time: 3–4 hours.',
         },
       },
       {
@@ -60,8 +60,8 @@ export const itinerariesTopics: Topic[] = [
         id: 'plan',
         title: { ro: 'Traseul propus', en: 'Suggested route' },
         content: {
-          ro: '1) Intră de pe Dacia și mergi la spațiul de joacă (10–15 min). 2) Caută statuia Micul Prinț (15 min). 3) Opțional: BeFly (lângă Strada Anton Crihan, verifică orarul). 4) Masă într-un local prietenos copiilor. Timp estimat: 3–4 ore.',
-          en: '1) Enter from Dacia and walk to the play area (10–15 min). 2) Find the Little Prince statue (15 min). 3) Optional: BeFly (near Anton Crihan Street, check hours). 4) A child-friendly meal. Estimated time: 3–4 hours.',
+          ro: '1) Intră dinspre Grigore Alexandrescu și mergi la spațiul de joacă (10–15 min). 2) Caută statuia Micul Prinț (15 min). 3) Opțional: BeFly (lângă Strada Anton Crihan, verifică orarul). 4) Masă într-un local prietenos copiilor. Timp estimat: 3–4 ore.',
+          en: '1) Enter from Grigore Alexandrescu Street and walk to the play area (10–15 min). 2) Find the Little Prince statue (15 min). 3) Optional: BeFly (near Anton Crihan Street, check hours). 4) A child-friendly meal. Estimated time: 3–4 hours.',
         },
       },
       {
@@ -219,24 +219,24 @@ export const itinerariesTopics: Topic[] = [
       en: 'How to walk or take transport from Valea Morilor to Chișinău’s historic centre.',
     },
     intro: {
-      ro: 'Centrul istoric (Piața Marii Adunări Naționale) este la 2,5–3 km de parc. Poți merge pe jos prin Bulevardul Dacia și Ștefan cel Mare, sau lua un troleibuz. Iată traseul pietonal.',
-      en: 'The historic centre (Great National Assembly Square) is 2.5–3 km from the park. You can walk via Bulevardul Dacia and Ștefan cel Mare, or take a trolleybus. Here is the walking route.',
+      ro: 'Pentru Piața Marii Adunări Naționale, compară mersul pe jos și transportul public de la ieșirea aleasă.',
+      en: 'For Great National Assembly Square, compare walking and public transport from your chosen exit.',
     },
     sections: [
       {
         id: 'walk',
         title: { ro: 'Pe jos', en: 'On foot' },
         content: {
-          ro: 'Ieși pe Dacia, mergi spre centru pe Bulevardul Dacia, apoi continuă pe Bulevardul Ștefan cel Mare până la piață. Durată estimată: 35–45 minute. Distanța este o estimare.',
-          en: 'Leave via Dacia, walk toward the centre on Bulevardul Dacia, then continue on Ștefan cel Mare Boulevard to the square. Estimated time: 35–45 minutes. Distance is an estimate.',
+          ro: 'Ieși spre Universitatea de Stat din Moldova și caută traseul pietonal până în Piața Marii Adunări Naționale. Include timpul de urcare de la apă.',
+          en: 'Head out toward Moldova State University and map the walk to Great National Assembly Square. Allow time for the climb from the water.',
         },
       },
       {
         id: 'transit',
         title: { ro: 'Cu transportul', en: 'By transport' },
         content: {
-          ro: 'Un troleibuz pe Dacia te duce spre centru; de acolo continui pe jos. Verifică linia în aplicația locală în ziua plecării.',
-          en: 'A trolleybus on Dacia takes you toward the centre; from there walk on. Check the line in the local app on the day.',
+          ro: 'Verifică pe hartă stațiile dinspre Mateevici și sensul spre centru înainte să ieși din parc.',
+          en: 'Before leaving the park, check stops on the Mateevici side and the direction toward the centre.',
         },
       },
     ],

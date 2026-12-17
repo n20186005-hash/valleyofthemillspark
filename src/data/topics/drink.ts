@@ -10,16 +10,16 @@ export const drinkTopics: Topic[] = [
       en: 'Cafés for a coffee before or after the park: areas, seating and route from the entrance.',
     },
     intro: {
-      ro: 'Zona parcului are cafenele pe străzile de lângă Dacia și A. Mateevici, potrivite pentru o pauză de cafea. Multe au și terasă sau spațiu de lucru.',
-      en: 'The park area has cafés on the streets off Dacia and A. Mateevici, good for a coffee break. Many have a terrace or workspace too.',
+      ro: 'Zona parcului are cafenele pe străzile de lângă A. Mateevici, potrivite pentru o pauză de cafea. Multe au și terasă sau spațiu de lucru.',
+      en: 'The park area has cafés on the streets off A. Mateevici, good for a coffee break. Many have a terrace or workspace too.',
     },
     sections: [
       {
         id: 'areas',
         title: { ro: 'Zone bune', en: 'Good areas' },
         content: {
-          ro: 'Strada A. Mateevici și bulevardele adiacente Dacia concentrează cele mai multe cafenele accesibile pe jos de la intrarea de pe Dacia.',
-          en: 'A. Mateevici Street and the areas along Dacia concentrate most cafés within walking distance of the Dacia entrance.',
+          ro: 'Caută o cafenea pe strada Alexei Mateevici și verifică distanța de la ieșirea aleasă.',
+          en: 'Look for a café on Alexei Mateevici Street and check the walk from your chosen exit.',
         },
       },
       {
@@ -35,8 +35,8 @@ export const drinkTopics: Topic[] = [
       {
         q: { ro: 'Unde iau o cafea lângă parc?', en: 'Where do I get a coffee by the park?' },
         a: {
-          ro: 'Pe străzile de lângă Dacia și A. Mateevici; sunt la câteva minute de mers pe jos de intrare.',
-          en: 'On the streets off Dacia and A. Mateevici; a few minutes’ walk from the entrance.',
+          ro: 'Pe străzile de lângă A. Mateevici; sunt la câteva minute de mers pe jos de intrare.',
+          en: 'On the streets off A. Mateevici; a few minutes’ walk from the entrance.',
         },
       },
     ],
@@ -60,8 +60,8 @@ export const drinkTopics: Topic[] = [
         id: 'bakeries',
         title: { ro: 'Patiserii', en: 'Bakeries' },
         content: {
-          ro: 'Brutăriile de pe A. Mateevici și Dacia vând plăcinte, cozoni și prăjituri la pachet — potrivite pentru un picnic în parc.',
-          en: 'Bakeries on A. Mateevici and Dacia sell plăcinte, coiled pastries and cakes to take away — good for a park picnic.',
+          ro: 'Brutăriile de pe A. Mateevici vând plăcinte, cozoni și prăjituri la pachet — potrivite pentru un picnic în parc.',
+          en: 'Bakeries on A. Mateevici sell plăcinte, coiled pastries and cakes to take away — good for a park picnic.',
         },
       },
       {
@@ -102,8 +102,8 @@ export const drinkTopics: Topic[] = [
         id: 'where',
         title: { ro: 'De unde iei', en: 'Where to get it' },
         content: {
-          ro: 'Brutăriile de pe A. Mateevici / Dacia vând plăcinte, sandvișuri și băuturi la pachet. Evită sticlele de sticlă fragilă dacă ai copii.',
-          en: 'Bakeries on A. Mateevici / Dacia sell plăcinte, sandwiches and drinks to go. Avoid fragile glass bottles if you have children.',
+          ro: 'Brutăriile de pe A. Mateevici vând plăcinte, sandvișuri și băuturi la pachet. Evită sticlele de sticlă fragilă dacă ai copii.',
+          en: 'Bakeries on A. Mateevici sell plăcinte, sandwiches and drinks to go. Avoid fragile glass bottles if you have children.',
         },
       },
       {
@@ -144,8 +144,8 @@ export const drinkTopics: Topic[] = [
         id: 'reach',
         title: { ro: 'Cum ajungi', en: 'How to get there' },
         content: {
-          ro: 'Din parc, mergi spre Bulevardul Dacia și continuă spre centru pe jos sau cu troleibuzul. Barurile de vin sunt concentrate în jurul Pieței Marii Adunări Naționale și pe străzile adiacente.',
-          en: 'From the park, head to Bulevardul Dacia and continue toward the centre on foot or by trolleybus. Wine bars cluster around the Great National Assembly Square and nearby streets.',
+          ro: 'Din parc, mergi spre strada Alexei Mateevici și continuă spre centru pe jos sau cu troleibuzul. Barurile de vin sunt concentrate în jurul Pieței Marii Adunări Naționale și pe străzile adiacente.',
+          en: 'From the park, head to Alexei Mateevici Street and continue toward the centre on foot or by trolleybus. Wine bars cluster around the Great National Assembly Square and nearby streets.',
         },
       },
       {

@@ -10,24 +10,24 @@ export const visitTopics: Topic[] = [
       en: 'How to reach Valea Morilor Park from central Chișinău and the airport: on foot, by public transport and by taxi.',
     },
     intro: {
-      ro: 'Parcul „Valea Morilor” se află în sectorul Buiucani din Chișinău, în partea de nord-vest a centrului, organizat în jurul unui lac mare. Indiferent de unde vii, cel mai simplu punct de referință este Bulevardul Dacia, artera principală care flanchează zona parcului.',
-      en: 'Valea Morilor Park sits in the Buiucani sector of Chișinău, north-west of the centre, built around a large lake. Whichever way you arrive, the easiest landmark is Bulevardul Dacia, the main avenue that runs alongside the park area.',
+      ro: 'Parcul Valea Morilor se află în sectorul Buiucani din Chișinău. Alege intrarea înainte de a calcula traseul spre lac.',
+      en: 'Valea Morilor Park is in Buiucani, Chișinău. Pick an entrance before planning your journey to the lake.',
     },
     sections: [
       {
         id: 'from-center',
         title: { ro: 'Din centrul Chișinăului', en: 'From central Chișinău' },
         content: {
-          ro: 'Centrul istoric (Piața Marii Adunări Naționale) este la aproximativ 2,5–3 km de parc. Poți merge pe jos în 35–45 de minute pe Bulevardul Ștefan cel Mare și apoi Bulevardul Dacia, sau lua un troleibuz / autobuz care circulă pe Dacia și coborî în apropierea intrărilor. Distanțele și timpii sunt estimări; verifică traseul în aplicația locală de transport în ziua plecării.',
-          en: 'The historic centre (Great National Assembly Square) is roughly 2.5–3 km from the park. You can walk in about 35–45 minutes via Ștefan cel Mare Boulevard and then Bulevardul Dacia, or take a trolleybus / bus that runs along Dacia and get off near the entrances. Distances and times are estimates; check the local transit app on the day of travel.',
+          ro: 'Din Piața Marii Adunări Naționale caută pe hartă accesul de lângă Universitatea de Stat din Moldova. Verifică separat coborârea spre lac.',
+          en: 'From Great National Assembly Square, map the approach near Moldova State University. Check the descent to the lake separately.',
         },
       },
       {
         id: 'from-airport',
         title: { ro: 'De la Aeroportul Internațional Chișinău', en: 'From Chișinău International Airport' },
         content: {
-          ro: 'Aeroportul este la aproximativ 15–18 km sud-est de parc. Cel mai practic este taxiul sau o aplicație de ride-hailing (30–45 minute, în funcție de trafic). Transportul public până în centru urmat de un troleibuz spre Dacia este o opțiune mai ieftină, dar mai lungă. Confirmă tariful înainte de a pleca.',
-          en: 'The airport is about 15–18 km south-east of the park. A taxi or ride-hailing app is the most practical option (30–45 minutes depending on traffic). Public transport to the centre followed by a trolleybus toward Dacia is cheaper but slower. Agree the fare before you set off.',
+          ro: 'De la aeroport, compară o cursă până la intrarea aleasă cu transportul public prin centru. Verifică legătura și tariful înainte de plecare.',
+          en: 'From the airport, compare a ride to your chosen entrance with public transport via the centre. Check connections and fares before leaving.',
         },
       },
       {
@@ -61,6 +61,18 @@ export const visitTopics: Topic[] = [
           en: 'During the week it can be convenient, but at weekends parking is limited. For a single visit, public transport or walking are more relaxed choices.',
         },
       },
+      {
+        q: { ro: 'Ce verific dacă evit treptele?', en: 'What if I need to avoid steps?' },
+        a: { ro: 'Urmărește separat drumul de la trotuar la lac. O alee pavată pe mal nu garantează o coborâre fără scări.', en: 'Check the street-to-lake section separately. Paving by the water tells you little about the descent.' },
+      },
+      {
+        q: { ro: 'Cum ajung direct la cascadă?', en: 'How do I head straight for the cascade?' },
+        a: { ro: 'Caută Scara Cascadelor pe hartă și alege capătul de sus sau de jos înainte să pornești.', en: 'Search for Scara Cascadelor and select its upper or lower end before setting off.' },
+      },
+      {
+        q: { ro: 'Ce destinație dau șoferului?', en: 'What should I tell the driver?' },
+        a: { ro: 'Indică strada și un reper, de exemplu intrarea dinspre Moldexpo pe Grigore Alexandrescu.', en: 'Name the street and landmark, such as the Moldexpo approach on Grigore Alexandrescu.' },
+      },
     ],
     related: ['public-transport', 'entrances-map', 'parking', 'practical-information'],
     updated: 'October 2026',
@@ -74,32 +86,32 @@ export const visitTopics: Topic[] = [
       en: 'The trolleybus and bus lines serving the Valea Morilor area, stops and how to walk to the entrance.',
     },
     intro: {
-      ro: 'Zona parcului este deservită de rețeaua de troleibuze și autobuze a Chișinăului, în special de-a lungul Bulevardului Dacia. Deoarece numerele de linii și traseele se modifică, folosește o aplicație de transport local sau panoul de la stație pentru informații actualizate.',
-      en: 'The park area is served by Chișinău’s trolleybus and bus network, especially along Bulevardul Dacia. Because line numbers and routes change, use a local transit app or the stop sign for up-to-date information.',
+      ro: 'Pentru Valea Morilor, caută o stație în funcție de intrare. Universitatea de Stat din Moldova și Moldexpo sunt repere pentru laturi diferite ale parcului.',
+      en: 'For Valea Morilor, choose a stop by entrance. Moldova State University and Moldexpo are landmarks on different sides of the park.',
     },
     sections: [
       {
         id: 'lines',
         title: { ro: 'Linii și stații', en: 'Lines and stops' },
         content: {
-          ro: 'Mai multe linii de troleibuz și autobuz trec pe Bulevardul Dacia și pe străzile adiacente (inclusiv Strada Valea Morilor și Strada Grigore Alexandrescu). Coboară la o stație apropiată de marginea parcului și mergi pe jos 5–10 minute până la intrare. Nu reproducem aici numere de linii fixe, deoarece acestea pot fi modificate de operator.',
-          en: 'Several trolleybus and bus lines run along Bulevardul Dacia and the adjacent streets (including Strada Valea Morilor and Strada Grigore Alexandrescu). Get off at a stop near the edge of the park and walk 5–10 minutes to the entrance. We do not list fixed line numbers here because operators may change them.',
+          ro: 'Compară traseele spre strada Alexei Mateevici și spre strada Grigore Alexandrescu. Verifică în ziua plecării linia, sensul și distanța de mers pe jos.',
+          en: 'Compare routes to Alexei Mateevici and Grigore Alexandrescu streets. Check the line, direction and walk from the stop on the day.',
         },
       },
       {
         id: 'ticket',
         title: { ro: 'Bilete și plată', en: 'Tickets and payment' },
         content: {
-          ro: 'În Chișinău plata se face de obicei prin card contactless sau prin aplicația de transport local; verifică metoda acceptată la bord sau pe site-ul oficial RTEC. Păstrează biletul / confirmarea pe toată călătoria.',
-          en: 'In Chișinău payment is usually by contactless card or the local transit app; check the accepted method on board or on the official RTEC site. Keep your ticket / confirmation for the whole journey.',
+          ro: 'Verifică opțiunile de plată afișate în vehicul. Nu presupune că poți plăti cu cardul pe orice linie.',
+          en: 'Check the payment methods posted on board. Card payment may not be available on every service.',
         },
       },
       {
         id: 'from-station',
         title: { ro: 'Din gara auto sau gară', en: 'From the bus / train station' },
         content: {
-          ro: 'Din zona gării (centru) poți lua un troleibuz spre Dacia sau merge pe jos. De la Autogara Nord există legături cu centru, de unde continui spre parc.',
-          en: 'From the station area (centre) you can take a trolleybus toward Dacia or walk. From the Northern Bus Station there are connections to the centre, from where you continue toward the park.',
+          ro: 'Selectează gara sau autogara exactă ca punct de plecare. Compară durata cu transferuri și mersul pe jos până la intrare.',
+          en: 'Select your exact railway or bus station. Compare journeys including transfers and walking time to the entrance.',
         },
       },
     ],
@@ -107,15 +119,15 @@ export const visitTopics: Topic[] = [
       {
         q: { ro: 'Care este stația cea mai apropiată de parc?', en: 'What is the closest stop to the park?' },
         a: {
-          ro: 'O stație pe Bulevardul Dacia, la câteva minute de mers pe jos de marginea parcului. Numele exact al stației și linia pot varia, așa că verifică pe aplicația locală.',
-          en: 'A stop on Bulevardul Dacia, a few minutes’ walk from the edge of the park. The exact stop name and line can vary, so check the local app.',
+          ro: 'Depinde de intrare. Folosește ca destinație strada de acces și verifică pe hartă ultimul segment pietonal.',
+          en: 'It depends on the entrance. Enter the approach street and inspect the final walk on the map.',
         },
       },
       {
         q: { ro: 'Pot ajunge cu troleibuzul direct?', en: 'Can I get there directly by trolleybus?' },
         a: {
-          ro: 'Troleibuzele care trec pe Dacia te lasă la scurtă distanță de parc; de acolo mergi pe jos până la intrare. Nu există o gară sau stație chiar la poartă.',
-          en: 'Trolleybuses along Dacia drop you a short distance away; from there you walk to the entrance. There is no station right at the gate.',
+          ro: 'Depinde de punctul de plecare. Caută o cursă fără schimbare și verifică unde se termină porțiunea pietonală.',
+          en: 'It depends on your starting point. Filter for a direct service and check where the walk from the stop ends.',
         },
       },
       {
@@ -124,6 +136,18 @@ export const visitTopics: Topic[] = [
           ro: 'Rețeaua de zi este limitată seara; după orele de vârf, taxiul sau ride-hailing sunt opțiunile mai sigure pentru întoarcere.',
           en: 'The daytime network is limited in the evening; after peak hours, a taxi or ride-hailing is the safer option for the return trip.',
         },
+      },
+      {
+        q: { ro: 'Cum verific plata?', en: 'How do I check payment details?' },
+        a: { ro: 'Citește instrucțiunile din vehicul și păstrează biletul până la coborâre.', en: 'Read the instructions on board and keep your ticket until you get off.' },
+      },
+      {
+        q: { ro: 'De unde iau cursa de întoarcere?', en: 'Where do I board for the return trip?' },
+        a: { ro: 'Verifică sensul spre destinația ta și marchează stația aferentă înainte de coborârea la lac.', en: 'Check the direction of travel and save the return stop before heading downhill.' },
+      },
+      {
+        q: { ro: 'Cum aleg între două stații?', en: 'How do I choose between two stops?' },
+        a: { ro: 'Compară traversările și panta ultimului segment, mai ales dacă vii cu bagaje.', en: 'Compare the crossings and the final slope, especially with luggage.' },
       },
     ],
     related: ['getting-here', 'entrances-map', 'parking'],
@@ -138,24 +162,24 @@ export const visitTopics: Topic[] = [
       en: 'Where the Valea Morilor Park entrances are, landmarks to orient by, and how to use the map.',
     },
     intro: {
-      ro: 'Parcul este deschis și are mai multe intrări de-a lungul marginilor sale, cea mai cunoscută fiind cea de pe Bulevardul Dacia, spre malul lacului. Adresa oficială de referință este Strada Grigore Alexandrescu.',
-      en: 'The park is open and has several entrances along its edges, the best known being the one off Bulevardul Dacia, toward the lake shore. The reference official address is Strada Grigore Alexandrescu.',
+      ro: 'Primăria indică intrări din străzile Grigore Alexandrescu și Alexei Mateevici și de lângă Universitatea de Stat din Moldova.',
+      en: 'The city lists entrances from Grigore Alexandrescu Street, Alexei Mateevici Street and near Moldova State University.',
     },
     sections: [
       {
         id: 'main',
-        title: { ro: 'Intrarea principală de pe Dacia', en: 'The main Dacia entrance' },
+        title: { ro: 'Accesul dinspre Mateevici', en: 'The Mateevici approach' },
         content: {
-          ro: 'Intrarea de pe Bulevardul Dacia te conduce rapid spre promenada lacului și spre Scara Cascadelor. Este punctul cel mai folosit de localnici și cel mai ușor de găsit cu transportul public.',
-          en: 'The Bulevardul Dacia entrance leads quickly to the lake promenade and the Cascade Stairs. It is the entrance most used by locals and the easiest to find by public transport.',
+          ro: 'Dinspre Mateevici, verifică dacă traseul propus trece pe la scările de granit. Dacă ai nevoie de acces fără trepte, compară varianta dinspre Moldexpo.',
+          en: 'From Mateevici, check whether your route uses the granite stairs. For a step-free approach, compare the Moldexpo side.',
         },
       },
       {
         id: 'landmarks',
         title: { ro: 'Puncte de referință', en: 'Orientation landmarks' },
         content: {
-          ro: 'Lacul central, insula cu punte pietonală și Scara Cascadelor (scara de c ascadă de lângă apă) sunt repere sigure. Dacă vii de pe Dacia, mergi spre apă; restul aleilor se desfășoară în jurul lacului.',
-          en: 'The central lake, the island with its footbridge and the Cascade Stairs (the waterside cascade) are reliable landmarks. If you come from Dacia, head toward the water; the rest of the paths fan out around the lake.',
+          ro: 'Rotonda se află sus, iar promenada trece pe la baza Scării Cascadelor. Alege nivelul potrivit când trimiți un punct de întâlnire.',
+          en: 'The Rotunda is above the Cascade Stairs and the promenade passes below. Specify which level you mean when sharing a meeting point.',
         },
       },
       {
@@ -178,8 +202,8 @@ export const visitTopics: Topic[] = [
       {
         q: { ro: 'Care intrare e cea mai bună?', en: 'Which entrance is best?' },
         a: {
-          ro: 'Intrarea de pe Bulevardul Dacia este cea mai accesibilă cu transportul public și cea mai apropiată de lac și de Scara Cascadelor.',
-          en: 'The Bulevardul Dacia entrance is the most accessible by public transport and closest to the lake and the Cascade Stairs.',
+          ro: 'Pentru panorama de sus caută Rotonda. Pentru plimbare pe mal compară accesul din Grigore Alexandrescu cu drumul de la stația ta.',
+          en: 'For the view from above, look for the Rotunda. For a lakeside walk, compare the Grigore Alexandrescu approach with the walk from your stop.',
         },
       },
       {
@@ -188,6 +212,18 @@ export const visitTopics: Topic[] = [
           ro: 'Folosește harta interactivă de pe această pagină sau linkul Google Maps. În parc există uneori panouri orientative la intrări.',
           en: 'Use the interactive map on this page or the Google Maps link. The park sometimes has orientation boards at the entrances.',
         },
+      },
+      {
+        q: { ro: 'Ce salvez pentru întoarcere?', en: 'What should I save for the return?' },
+        a: { ro: 'Marchează ieșirea spre strada de unde pleci și stația pentru sensul de întoarcere.', en: 'Pin the exit onto your departure street and the stop for your direction of travel.' },
+      },
+      {
+        q: { ro: 'Cum evit o urcare inutilă?', en: 'How do I avoid an extra climb?' },
+        a: { ro: 'Dacă ești deja pe mal, urmează promenada până la baza cascadei.', en: 'If you are already by the water, follow the promenade to the foot of the cascade.' },
+      },
+      {
+        q: { ro: 'Unde ne întâlnim sus?', en: 'Where can we meet at the top?' },
+        a: { ro: 'Alegeți Rotonda și precizați că vă vedeți deasupra cascadei.', en: 'Choose the Rotunda and specify that you mean above the cascade.' },
       },
     ],
     related: ['getting-here', 'public-transport', 'lake-loop', 'cascade-stairs'],
@@ -202,24 +238,24 @@ export const visitTopics: Topic[] = [
       en: 'Parking conditions near Valea Morilor and where a taxi can drop you off.',
     },
     intro: {
-      ro: 'Parcul însuși este un spațiu public liber, dar parcarea de pe străzile adiacente (Bulevardul Dacia, străzile laterale) este limitată și, pe alocuri, cu plată. În weekend și în zilele însorite, locurile se ocupă rapid.',
-      en: 'The park itself is a free public space, but parking on the surrounding streets (Bulevardul Dacia and side streets) is limited and in places paid. At weekends and on sunny days, spaces fill quickly.',
+      ro: 'Locurile de parcare lângă Valea Morilor sunt limitate. Alege o intrare și o alternativă pentru cazul în care nu găsești loc.',
+      en: 'Parking near Valea Morilor is limited. Pick an entrance and a backup plan in case spaces are taken.',
     },
     sections: [
       {
         id: 'street',
         title: { ro: 'Parcare pe stradă', en: 'On-street parking' },
         content: {
-          ro: 'Caută locuri pe străzile laterale liniștite de lângă Dacia. Unde este marcată, parcarea poate fi cu plată — verifică indicatoarele și taxa afișată. Nu lăsa mașina pe alveolă sau pe trotuar.',
-          en: 'Look for spaces on the quiet side streets off Dacia. Where marked, parking may be paid — check the signs and the displayed rate. Do not block driveways or pavements.',
+          ro: 'Pe străzile de acces caută marcajele de parcare și verifică semnele pentru restricții, program și taxe.',
+          en: 'On approach streets look for marked bays and check signs for restrictions, hours and fees.',
         },
       },
       {
         id: 'taxi',
         title: { ro: 'Coborârea cu taxiul', en: 'Taxi drop-off' },
         content: {
-          ro: 'Taxiul sau ride-hailing te pot lăsa chiar la marginea parcului, pe Bulevardul Dacia, de unde ajungi pe jos la intrare în 2–5 minute. Este cea mai comodă variantă dacă eviți parcarea.',
-          en: 'A taxi or ride-hailing can drop you right at the edge of the park on Bulevardul Dacia, from where it is a 2–5 minute walk to the entrance. This is the most convenient option if you want to avoid parking.',
+          ro: 'Trimite șoferului un reper de pe strada Grigore Alexandrescu sau Alexei Mateevici și conveniți unde poate opri legal.',
+          en: 'Share a landmark on Grigore Alexandrescu or Alexei Mateevici Street and agree on a legal stopping point.',
         },
       },
       {
@@ -235,15 +271,15 @@ export const visitTopics: Topic[] = [
       {
         q: { ro: 'Este parcarea scumpă?', en: 'Is parking expensive?' },
         a: {
-          ro: 'Pe străzile marcate poate fi cu plată, de obicei un tarif orar modest. Nu există o parcare oficială mare a parcului confirmată public.',
-          en: 'On marked streets it may be paid, usually a modest hourly rate. There is no large official park car park that we could confirm.',
+          ro: 'Tariful depinde de loc. Verifică panoul înainte să parchezi, inclusiv durata maximă permisă.',
+          en: 'Charges depend on the space. Check the sign before parking, including any time limit.',
         },
       },
       {
         q: { ro: 'Taxiul poate intra în parc?', en: 'Can a taxi enter the park?' },
         a: {
-          ro: 'Nu; taxiul te lasă la margine, pe Dacia, și de acolo mergi pe jos.',
-          en: 'No; the taxi drops you at the edge on Dacia, and from there you walk in.',
+          ro: 'Planifică o coborâre pe strada de acces. Alege un loc permis, fără a bloca trecerea pietonilor.',
+          en: 'Plan to get out on the approach street. Choose a permitted stop clear of pedestrian access.',
         },
       },
       {
@@ -252,6 +288,18 @@ export const visitTopics: Topic[] = [
           ro: 'Încearcă străzile laterale către centru sau folosește transportul public / taxiul.',
           en: 'Try the side streets toward the centre, or use public transport / a taxi.',
         },
+      },
+      {
+        q: { ro: 'Ce timp includ când plătesc parcarea?', en: 'How much parking time should I allow?' },
+        a: { ro: 'Adaugă la plimbare drumul de la mașină la lac și urcușul de la întoarcere.', en: 'Include the approach from the car and the uphill return as well as the walk itself.' },
+      },
+      {
+        q: { ro: 'Unde chem mașina la plecare?', en: 'Where should I request pickup?' },
+        a: { ro: 'Trimite un punct de pe strada unde este permisă oprirea și precizează partea carosabilului.', en: 'Send a legal roadside stopping point and specify your side of the street.' },
+      },
+      {
+        q: { ro: 'Pot folosi parcarea Moldexpo?', en: 'Can I use Moldexpo parking?' },
+        a: { ro: 'Verifică la intrarea în complex cine are acces. Reperul Moldexpo nu implică un loc pentru vizitatorii parcului.', en: 'Check eligibility at the complex entrance. Using Moldexpo as a landmark does not confer parking rights.' },
       },
     ],
     related: ['getting-here', 'entrances-map', 'practical-information'],
@@ -334,24 +382,24 @@ export const visitTopics: Topic[] = [
       en: 'Accessible paths, ramps, recommended entrances and what to avoid for wheelchair or stroller visitors.',
     },
     intro: {
-      ro: 'Parcul are alei pavate în jurul lacului, potrivite pentru cărucioare și scaune cu rotile, dar unele porțiuni (scări, maluri) au denivelări. Alege intrarea de pe Dacia pentru cel mai neted acces.',
-      en: 'The park has paved paths around the lake suitable for strollers and wheelchairs, but some sections (stairs, banks) have changes in level. Choose the Dacia entrance for the smoothest access.',
+      ro: 'Separă coborârea de la stradă de plimbarea pe mal. Pavajul de lângă lac nu garantează acces fără trepte de la fiecare intrare.',
+      en: 'Consider the descent from the street separately from the lakeside walk. Paving by the lake does not guarantee step-free access from every entrance.',
     },
     sections: [
       {
         id: 'paths',
         title: { ro: 'Aleile principale', en: 'Main paths' },
         content: {
-          ro: 'Promenada din jurul lacului este largă și pavată, accesibilă cu căruciorul și scaunul cu rotile. Evită traseele care coboară spre apă pe scări neamenajate.',
-          en: 'The promenade around the lake is wide and paved, accessible with a stroller or wheelchair. Avoid paths that step down to the water via unformed stairs.',
+          ro: 'Pe promenadă verifică suprafața și lățimea liberă înainte de a continua. Evită scurtăturile cu trepte.',
+          en: 'Check the promenade surface and clear width before continuing. Avoid shortcuts with steps.',
         },
       },
       {
         id: 'entrance',
         title: { ro: 'Intrare recomandată', en: 'Recommended entrance' },
         content: {
-          ro: 'Intrarea de pe Bulevardul Dacia are cel mai puțin de coborât și este cea mai apropiată de zona netedă a lacului.',
-          en: 'The Bulevardul Dacia entrance has the least descent and is closest to the flat lakeside area.',
+          ro: 'O evaluare din 2019 a identificat accesul din Grigore Alexandrescu, spre Moldexpo. Verifică starea actuală, bordurile și panta înainte să pornești.',
+          en: 'A 2019 access review identified the Grigore Alexandrescu approach by Moldexpo. Check current conditions, kerbs and slopes before setting out.',
         },
       },
       {
@@ -367,16 +415,32 @@ export const visitTopics: Topic[] = [
       {
         q: { ro: 'Este parcurs accesibil cu scaunul cu rotile?', en: 'Is the park wheelchair accessible?' },
         a: {
-          ro: 'Da, în mare parte — aleile pavate din jurul lacului sunt accesibile. Unele zone cu scări sau maluri accidentate nu sunt.',
-          en: 'Yes, for the most part — the paved lakeside paths are accessible. Some areas with stairs or uneven banks are not.',
+          ro: 'Depinde de traseu. Verifică legătura dintre trotuar și promenadă, inclusiv orice denivelare sau porțiune în lucru.',
+          en: 'It depends on the route. Check the link from the pavement to the promenade for changes in level and temporary works.',
         },
       },
       {
         q: { ro: 'Care intrare e mai bună pentru cărucior?', en: 'Which entrance is better for a stroller?' },
         a: {
-          ro: 'Intrarea de pe Dacia, fiind cea mai netedă și apropiată de promenadă.',
-          en: 'The Dacia entrance, being the flattest and closest to the promenade.',
+          ro: 'Verifică întâi intrarea dinspre Moldexpo și evită traseele care te obligă să ridici căruciorul pe scări.',
+          en: 'Check the Moldexpo approach first and avoid routes that require lifting the stroller on stairs.',
         },
+      },
+      {
+        q: { ro: 'Trebuie să fac turul complet?', en: 'Must I do the whole circuit?' },
+        a: { ro: 'Poți parcurge doar porțiunea pe care ai verificat-o și reveni pe aceeași alee.', en: 'You can stay on a section you have checked and return along the same path.' },
+      },
+      {
+        q: { ro: 'Cum aleg traseul de întoarcere?', en: 'How do I plan the return?' },
+        a: { ro: 'Verifică dacă poți urca panta pe care cobori. Dacă e prea abruptă, schimbă intrarea înainte de a coborî.', en: 'Check whether you can climb back up the slope. If it is too steep, change entrances before descending.' },
+      },
+      {
+        q: { ro: 'Este confirmată o rampă continuă din Mateevici?', en: 'Is a continuous ramp from Mateevici confirmed?' },
+        a: { ro: 'Nu avem confirmarea unei rampe pe tot traseul de la scările de granit la apă. Verifică înainte de plecare.', en: 'A continuous ramp from the granite stairs to the water is unconfirmed. Check before travelling.' },
+      },
+      {
+        q: { ro: 'Pot vedea cascada de jos?', en: 'Can I see the cascade from below?' },
+        a: { ro: 'Da, oprește-te pe promenada de la baza scării pentru a evita urcușul.', en: 'Yes. Stay on the promenade at the foot of the stairs to avoid the climb.' },
       },
     ],
     related: ['entrances-map', 'lake-loop', 'family-half-day'],
@@ -448,24 +512,24 @@ export const visitTopics: Topic[] = [
       en: 'A walking loop around Valea Morilor lake: start points, distance, rest stops and duration.',
     },
     intro: {
-      ro: 'Cel mai simplu traseu din parc este bucla de jurul lacului, pe aleile pavate de la mal. Este plată, potrivită pentru orice vârstă, și oferă vederi constante asupra apei, insulei și Scării Cascadelor.',
-      en: 'The simplest route in the park is the loop around the lake, on the paved paths by the shore. It is flat, suitable for all ages, and offers constant views of the water, the island and the Cascade Stairs.',
+      ro: 'Aleea de pe malul lacului Valea Morilor formează un circuit de aproximativ 2,5 km. Îl poți începe oriunde ajungi la apă.',
+      en: 'The shore path at Valea Morilor forms a loop of about 2.5 km. Start wherever you reach the water.',
     },
     sections: [
       {
         id: 'route',
         title: { ro: 'Descrierea traseului', en: 'Route description' },
         content: {
-          ro: 'Pornește de la intrarea de pe Dacia, mergi pe promenada lacului și urmează malul în sensul acelor de ceasornic. Vei trece pe lângă insulă, Scara Cascadelor și zona de joacă, revenind la punctul de start. Distanța este estimată la 2–3 km; confirmă pe hartă în ziua vizitei.',
-          en: 'Start at the Dacia entrance, take the lake promenade and follow the shore clockwise. You pass the island, the Cascade Stairs and the play area before returning to the start. The distance is estimated at 2–3 km; confirm on the map on the day.',
+          ro: 'Alege un reper, de exemplu baza Scării Cascadelor. Ține lacul pe aceeași parte și păstrează aleea de pe mal când alte poteci urcă în parc.',
+          en: 'Pick a landmark such as the foot of the Cascade Stairs. Keep the lake on one side and stay by the water where paths branch uphill.',
         },
       },
       {
         id: 'rest',
         title: { ro: 'Puncte de odihnă', en: 'Rest stops' },
         content: {
-          ro: 'De-a lungul traseului sunt bănci și porțiuni umbrite. Cele mai bune locuri de pauză sunt promenada centrală și zona insulei.',
-          en: 'Along the route there are benches and shaded stretches. The best pause spots are the central promenade and the island area.',
+          ro: 'Caută o bancă la umbră pe promenadă. Dacă te întorci pe același drum, include pauza în timpul rămas.',
+          en: 'Look for a shaded bench on the promenade. If you are retracing your steps, include the break in your remaining time.',
         },
       },
       {
@@ -481,8 +545,8 @@ export const visitTopics: Topic[] = [
       {
         q: { ro: 'Cât de lung este traseul?', en: 'How long is the loop?' },
         a: {
-          ro: 'Estimativ 2–3 km de jurul lacului, pe alei pavate și plate.',
-          en: 'Roughly 2–3 km around the lake, on paved flat paths.',
+          ro: 'Aproximativ 2,5 km pe mal, fără drumul până la intrare.',
+          en: 'About 2.5 km along the shore, excluding the approach.',
         },
       },
       {
@@ -491,6 +555,22 @@ export const visitTopics: Topic[] = [
           ro: 'Da, aleile late și plate sunt potrivite și pentru alergat; vezi pagina noastră despre alergare.',
           en: 'Yes, the wide flat paths suit running too; see our running page.',
         },
+      },
+      {
+        q: { ro: 'Cum recunosc locul de plecare?', en: 'How do I recognise my starting point?' },
+        a: { ro: 'Salvează pe hartă intersecția aleii de acces cu promenada, mai ales dacă ai venit prin pădure.', en: 'Pin the junction of your approach path and the promenade, especially if you came through the trees.' },
+      },
+      {
+        q: { ro: 'Am doar 20 de minute la lac. Ce aleg?', en: 'What if I have only 20 minutes at the lake?' },
+        a: { ro: 'Mergi cel mult zece minute de-a lungul apei și revino pe același drum.', en: 'Walk along the shore for up to ten minutes and retrace your steps.' },
+      },
+      {
+        q: { ro: 'Trebuie să urc la Rotondă?', en: 'Must I climb to the Rotunda?' },
+        a: { ro: 'Nu. Continuă pe mal la baza Scării Cascadelor pentru a rămâne pe circuit.', en: 'No. Keep to the shore at the foot of the Cascade Stairs to stay on the circuit.' },
+      },
+      {
+        q: { ro: 'De unde măsor distanța?', en: 'Where does the distance start?' },
+        a: { ro: 'Începe la mal. Adaugă separat drumul dintre stradă și promenadă.', en: 'Start at the shore. Count the approach from the street separately.' },
       },
     ],
     related: ['running', 'photography-sunset', 'cascade-stairs'],
