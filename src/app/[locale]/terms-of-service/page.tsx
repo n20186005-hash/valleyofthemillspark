@@ -1,34 +1,5 @@
 import { setRequestLocale } from 'next-intl/server';
 import { useTranslations, useLocale, useMessages } from 'next-intl';
-import type { Metadata } from 'next';
-
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}): Promise<Metadata> {
-  const { locale } = await params;
-  const baseUrl = 'https://valleyofthemillspark.com';
-  const zhUrl = `${baseUrl}/zh/terms-of-service`;
-  const enUrl = `${baseUrl}/en/terms-of-service`;
-  const roUrl = `${baseUrl}/ro/terms-of-service`;
-  
-  let selfUrl = zhUrl;
-  if (locale === 'en') selfUrl = enUrl;
-  if (locale === 'ro') selfUrl = roUrl;
-
-  return {
-    alternates: {
-      canonical: selfUrl,
-      languages: {
-        'zh': zhUrl,
-        'en': enUrl,
-        'ro': roUrl,
-        'x-default': zhUrl,
-      },
-    },
-  };
-}
 
 function TermsContent() {
   const t = useTranslations('terms');

@@ -1,34 +1,5 @@
 import { setRequestLocale } from 'next-intl/server';
 import { useTranslations, useLocale, useMessages } from 'next-intl';
-import type { Metadata } from 'next';
-
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}): Promise<Metadata> {
-  const { locale } = await params;
-  const baseUrl = 'https://valleyofthemillspark.com';
-  const zhUrl = `${baseUrl}/zh/privacy-policy`;
-  const enUrl = `${baseUrl}/en/privacy-policy`;
-  const roUrl = `${baseUrl}/ro/privacy-policy`;
-  
-  let selfUrl = zhUrl;
-  if (locale === 'en') selfUrl = enUrl;
-  if (locale === 'ro') selfUrl = roUrl;
-
-  return {
-    alternates: {
-      canonical: selfUrl,
-      languages: {
-        'zh': zhUrl,
-        'en': enUrl,
-        'ro': roUrl,
-        'x-default': zhUrl,
-      },
-    },
-  };
-}
 
 function PrivacyContent() {
   const t = useTranslations('privacy');
