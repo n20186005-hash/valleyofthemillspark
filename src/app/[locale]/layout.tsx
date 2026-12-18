@@ -8,6 +8,9 @@ import HrefLangs from '@/components/HrefLangs';
 
 export { SITE_CONFIG, LOCALE_INFO };
 
+// Only the configured locale segments can render this layout.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
